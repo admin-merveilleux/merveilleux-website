@@ -1,0 +1,52 @@
+/* =========================================================
+   merveilleUX — tokens (reprise de la charte Figma)
+   Dark par défaut, light via [data-theme="light"]
+   ========================================================= */
+:root {
+  /* Primitives de marque */
+  --nocturne: #000E29;
+  --fond: #000817;
+  --chartreuse: #7FFF00;
+  --rose: #E3007C;
+  --sel-de-mer: #EDEFEE;
+  --cyan: #00FFFF;
+  --citron: #DEFF00;
+
+  /* Compagnes pour fond clair */
+  --chlorophylle: #2F7000;
+  --lagon: #006C73;
+  --rose-profond: #C2006A;
+  --danger: #E5333F;
+
+  --sans: "Plus Jakarta Sans", Helvetica, Arial, sans-serif;
+  --serif: "Instrument Serif", Georgia, serif;
+
+  --r-sm: 10px; --r-md: 12px; --r-lg: 16px; --r-xl: 24px; --r-2xl: 32px; --r-full: 999px;
+  --gutter: 24px;
+  --max: 1200px;
+}
+
+:root, [data-theme="dark"] {
+  --bg: #000817;
+  --surface: rgba(255,255,255,.035);
+  --surface-2: rgba(255,255,255,.06);
+  --surface-raised: #0F1725;
+  --glass: rgba(255,255,255,.06);
+  --glass-grad: linear-gradient(135deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+  --border: rgba(255,255,255,.08);
+  --border-strong: rgba(255,255,255,.16);
+  --text: #EDEFEE;
+  --text-2: #BBC0C1;
+  --text-3: #8A93A0;
+  --accent: #E3007C;
+  --accent-hover: #FF3D9A;
+  --on-accent: #FFFFFF;
+  --highlight: #7FFF00;
+  --highlight-hover: #A3FF47;
+  --on-highlight: #000817;
+  --text-highlight: #7FFF00;
+  --halo-highlight: rgba(127,255,0,.16);
+  --shadow: 0 20px 60px rgba(0,0,0,.45);
+  color-scheme: dark;
+}
+
