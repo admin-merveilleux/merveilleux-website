@@ -1,0 +1,168 @@
+{
+  "meta.title": "Agence Design System : créer celui de votre SaaS | merveilleUX",
+  "meta.description": "Un Design System pour que vos développeurs, et leurs outils d’IA, livrent plus vite des écrans cohérents. Conçu avec votre équipe, prêt à intégrer. Au forfait, la plupart entre 2 500 et 8 000 € HT.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/ameliorer-un-produit\">Améliorer un produit</a> / <span>Design System</span>",
+  "s1.span": "Améliorer un produit · Design System",
+  "s1.h1": "Un Design System pour que votre produit <span class=\"serif\">reste simple en grandissant.</span>",
+  "s1.p": "Sans base commune, chaque nouvelle fonctionnalité ajoute ses propres boutons, couleurs et règles. Un Design System, c’est la bibliothèque des éléments d’interface de votre produit, avec leurs règles d’usage. On le crée pour que vos développeurs, et les outils d’IA qu’ils utilisent, livrent plus vite des écrans cohérents.",
+  "s1.a_t": "Réserver mes 30 minutes",
+  "s1.a": "Voir les tarifs",
+  "s1.li": "Audit d’un parcours 990 € HT",
+  "s1.li_2": "Devis sous 48 h",
+  "s1.li_3": "Premières livraisons sous 5 jours",
+  "s1.li_4": "Sans coupure de service",
+  "s1.p_2": "Chez Katech et Social Box, un Design System livré aux développeurs.",
+  "s2.span": "<b>01</b> · Ce que vous vivez",
+  "s2.h2": "Vous vous reconnaissez ?",
+  "s2.h3": "Dix versions du même bouton",
+  "s2.p": "Chaque écran a été construit à sa façon, souvent dans l’urgence et pour de bonnes raisons. Le produit perd un peu de cohérence à chaque mise à jour. Avec les outils d’IA, ça va encore plus vite, car chaque développeur génère sa propre variante.",
+  "s2.blockquote": "« On a trois bleus différents, et personne ne sait lequel est le bon. »",
+  "s2.h3_2": "Des développeurs qui improvisent",
+  "s2.p_2": "Sans règles claires, votre équipe technique fait des choix d’interface au cas par cas.",
+  "s2.h3_3": "Des nouveautés de plus en plus lentes",
+  "s2.p_3": "Chaque fonctionnalité demande de redessiner des éléments qui existent déjà ailleurs.",
+  "s3.span": "<b>02</b> · Notre approche",
+  "s3.h2": "Un Design System utile, pas une bibliothèque de luxe.",
+  "s3.p": "On part des composants que votre produit utilise vraiment (boutons, champs, tableaux…) et de la façon dont votre équipe code. Le Design System doit vous faire gagner du temps dès la prochaine fonctionnalité. Il sert aussi de garde-fou aux outils d’IA de vos développeurs. Ce n’est pas un projet à part.",
+  "s3.h3": "Ce qu’on fait d’abord",
+  "s3.li": "L’inventaire des composants réellement utilisés",
+  "s3.li_2": "Les couleurs, typographies et règles d’usage",
+  "s3.li_3": "Des composants prêts à intégrer, documentés pour vos développeurs et leurs outils d’IA",
+  "s3.h3_2": "Ce qu’on laisse de côté",
+  "s3.li_4": "Les composants « au cas où » jamais utilisés",
+  "s3.li_5": "La documentation encyclopédique que personne ne lit",
+  "s3.li_6": "La migration de tout le produit d’un coup",
+  "s4.span": "<b>03</b> · Comment ça se passe",
+  "s4.h2": "Un Design System utilisable dès la prochaine fonctionnalité.",
+  "s4.strong": "Appel de 30 min",
+  "s4.span_2": "On regarde votre produit",
+  "s4.strong_2": "Inventaire",
+  "s4.span_3": "Les composants réellement utilisés",
+  "s4.strong_3": "Premières livraisons",
+  "s4.span_4": "Sous 5 jours",
+  "s4.strong_4": "Intégration",
+  "s4.span_5": "Dans vos nouveaux écrans d’abord",
+  "s4.strong_5": "Le reste suit",
+  "s4.span_6": "Par étapes",
+  "s5.span": "<b>04</b> · Exemple réel",
+  "s5.h2": "Des Design System livrés aux développeurs de nos clients.",
+  "s5.img@alt": "Écrans de Propale, le SaaS de Katech, construits à partir du Design System conçu par merveilleUX",
+  "s5.span_2": "Nouveau SaaS · Design System & UI kit",
+  "s5.h3": "Katech",
+  "s5.p": "Les développeurs de Katech construisaient Propale en parallèle. On leur a livré un Design System et un UI kit, les maquettes de tous les éléments d’interface. Ils avaient toutes les informations pour construire sans deviner.",
+  "s5.img@alt_2": "Extrait du Design System de Social Box, en thème clair et en thème sombre",
+  "s5.span_3": "Produit en ligne · Navigation & Design System",
+  "s5.h3_2": "Social Box",
+  "s5.p_2": "On a remis à plat la navigation et créé un Design System complet, en clair et en sombre. Leurs développeurs s’appuient sur une bibliothèque de composants commune.",
+  "s5.blockquote": "« Après avoir spécifié les fonctions clés de la solution, ils ont beaucoup simplifié le parcours utilisateur de la plateforme en privilégiant des actions simples et en proposant des écrans épurés. Ils ont fourni à nos équipes de développement toutes les informations nécessaires pour prévoir et exécuter correctement les maquettes qu’ils avaient créées. »",
+  "s5.strong": "Ahmed Kanté",
+  "s5.span_4": "CEO, Katech",
+  "s5.span_5": "Note donnée : 4,8 / 5 · enquête réalisée par nos soins en fin de projet",
+  "s6.span": "Combien ça coûte",
+  "s6.h2": "Un Design System au forfait, prêt à intégrer.",
+  "s6.p": "Créer un Design System, c’est le plus souvent une mission au forfait. Pour le faire vivre ensuite avec votre équipe, l’abonnement Partenaires Produit prend le relais, sans engagement.",
+  "s6.a_t": "Voir tous les tarifs",
+  "s6.a": "Audit d’un parcours clé",
+  "s6.strong": "990 € HT",
+  "s6.span_2": "Mission ponctuelle au forfait <em class=\"price-tag\">Le plus courant ici</em>",
+  "s6.strong_2": "2 500 à 8 000 € HT",
+  "s6.span_3": "Abonnement Partenaires Produit",
+  "s6.strong_3": "dès 1 900 € HT / mois",
+  "faq.span": "<b>05</b> · Questions fréquentes",
+  "faq.h2": "Ce qu’on nous demande souvent.",
+  "faq.a_t": "Toutes les questions",
+  "faq.summary": "Combien coûte un Design System ?",
+  "faq.p_t": "C’est le plus souvent une mission au forfait, la plupart entre 2 500 et 8 000 € HT selon la taille du produit. Pour le faire évoluer ensuite avec votre équipe, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois.",
+  "faq.a_t_2": "Voir les tarifs",
+  "faq.summary_2": "Avec l’IA, a-t-on encore besoin d’un Design System ?",
+  "faq.p": "Encore plus qu’avant. Vos développeurs génèrent des écrans en quelques minutes. Sans règles communes, chacun produit sa propre variante. Le Design System donne à vos équipes, et à leurs outils d’IA, les mêmes composants et les mêmes règles. Le produit reste cohérent.",
+  "faq.summary_3": "Le Design System est-il livré dans Figma ou en code ?",
+  "faq.p_2": "Les deux sont possibles. Une bibliothèque Figma pour la conception et, selon les technologies de votre produit, des composants prêts à intégrer.",
+  "faq.summary_4": "Peut-on l’appliquer progressivement ?",
+  "faq.p_3": "Oui. On l’applique d’abord aux nouveaux écrans et aux parcours prioritaires. Le reste suit, étape par étape.",
+  "faq.summary_5": "Combien de temps faut-il ?",
+  "faq.p_4": "Vous voyez les premières livraisons sous 5 jours après la validation du devis. Un premier socle est utilisable en quelques semaines, avec les couleurs, les typographies et les composants les plus utilisés. Le reste s’enrichit au fil des nouvelles fonctionnalités.",
+  "faq.summary_6": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+  "faq.p_5": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct.",
+  "s8.span": "<b>06</b> · Vos autres besoins",
+  "s8.h2": "Ce n’est pas tout à fait votre situation ?",
+  "s8.h3": "Refonte UX d’un SaaS",
+  "s8.p": "Votre interface n’a pas suivi la croissance du produit. On la reprend parcours par parcours, sans tout casser.",
+  "s8.span_t": "Voir",
+  "s8.h3_2": "Simplifier la prise en main",
+  "s8.p_2": "Vos nouveaux clients se perdent et n’utilisent qu’une fraction du produit.",
+  "s8.span_t_2": "Voir",
+  "s8.h3_3": "Convaincre en démo",
+  "s8.p_3": "Vos commerciaux évitent certains écrans devant les prospects.",
+  "s8.span_t_3": "Voir",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Montrez-nous votre produit et ses dix versions du même bouton.",
+  "contact.p": "Montrez-nous votre produit en partage d’écran : le parcours qui bloque, la démo qui coince, ce qui vous coûte du support. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "contact.span_t": "Pas encore de produit en ligne ?",
+  "contact.a_t_2": "Voir Créer un logiciel",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte un Design System ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C’est le plus souvent une mission au forfait, la plupart entre 2 500 et 8 000 € HT selon la taille du produit. Pour le faire évoluer ensuite avec votre équipe, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Avec l’IA, a-t-on encore besoin d’un Design System ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Encore plus qu’avant. Vos développeurs génèrent des écrans en quelques minutes. Sans règles communes, chacun produit sa propre variante. Le Design System donne à vos équipes, et à leurs outils d’IA, les mêmes composants et les mêmes règles. Le produit reste cohérent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le Design System est-il livré dans Figma ou en code ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les deux sont possibles. Une bibliothèque Figma pour la conception et, selon les technologies de votre produit, des composants prêts à intégrer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on l’appliquer progressivement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. On l’applique d’abord aux nouveaux écrans et aux parcours prioritaires. Le reste suit, étape par étape."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps faut-il ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous voyez les premières livraisons sous 5 jours après la validation du devis. Un premier socle est utilisable en quelques semaines, avec les couleurs, les typographies et les composants les plus utilisés. Le reste s’enrichit au fil des nouvelles fonctionnalités."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct."
+          }
+        }
+      ]
+    }
+  ]
+}

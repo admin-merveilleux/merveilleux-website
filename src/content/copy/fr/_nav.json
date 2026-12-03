@@ -1,0 +1,20 @@
+{
+  "s1.nav@aria-label": "Navigation principale",
+  "s1.a@aria-label": "merveilleUX — accueil",
+  "nav-links.a": "Créer un logiciel",
+  "nav-links.a_2": "Améliorer un produit",
+  "nav-links.a_3": "Réalisations",
+  "nav-links.a_4": "Tarifs",
+  "nav-links.a_5": "Notre studio",
+  "nav-links.a_6": "Espace client",
+  "nav-links.p": "Studio produit · Lyon, Paris & à distance",
+  "s1.a": "Espace client",
+  "s1.a_2": "Réserver 30 min",
+  "s1.button@aria-label": "Ouvrir le menu",
+  "nav.lang@aria-label": "Changer de langue",
+  "nav.button@data-label-close": "Fermer le menu",
+  "geo.region@aria-label": "Version du site adaptée à votre pays",
+  "geo.text": "Vous êtes {place} ?",
+  "geo.cta": "Voir nos prix et conditions {place}",
+  "geo.stay": "Rester ici"
+}

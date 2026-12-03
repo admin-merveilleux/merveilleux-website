@@ -1,0 +1,165 @@
+{
+  "meta.title": "Build a web app to sell your service online | merveilleUX",
+  "meta.description": "Turn your know-how into a web app that takes payments from your customers: accounts, customer journey, online payment and delivery of the service. Set price, turnkey.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/creer-un-logiciel\">Build software</a> / <span>Sell online</span>",
+  "s1.span": "Build software · Sell online",
+  "s1.h1": "Turn your know‑how into an online service <span class=\"serif\">your customers pay for.</span>",
+  "s1.p": "You have expertise, a method, mockups or a prototype made with Lovable or Claude. That’s a good start. We turn it into a real web app. Your customers create an account, follow their journey, pay online and receive what you sell.",
+  "s1.a_t": "Book my 30 minutes",
+  "s1.a": "See pricing",
+  "s1.li": "Prototype from €1,500 excl. VAT",
+  "s1.li_2": "First version from €7,800 excl. VAT",
+  "s1.li_3": "Quote within 48 h",
+  "s1.li_4": "You own 100% of the code",
+  "s2.span": "<b>01</b> · Where you are now",
+  "s2.h2": "Sound familiar?",
+  "s2.h3": "Everything goes through you",
+  "s2.p": "Every customer needs a call, a quote or something sent by hand. Your days are full, and your business can’t grow.",
+  "s2.blockquote": "“I spend more time sending documents than doing my actual job.”",
+  "s2.h3_2": "An idea that stays on paper",
+  "s2.p_2": "You know what your customers want. But nothing is online, and you don’t have a developer.",
+  "s2.h3_3": "A prototype that’s hitting its limits",
+  "s2.p_3": "Your mockups or your Lovable or Claude prototype show the idea well. But as soon as real customers pay, the bugs show up.",
+  "s3.span": "<b>02</b> · Our approach",
+  "s3.h2": "We start with the journey that gets you paid.",
+  "s3.p": "Before drawing a single screen, we find the shortest path from a customer arriving to that customer paying. Everything else waits. You open sooner, and your real customers show you what comes next.",
+  "s3.h3": "What we build first",
+  "s3.li": "Account creation and the main customer journey",
+  "s3.li_2": "Online payment (Stripe) and invoices",
+  "s3.li_3": "Delivering the service: document, access, appointment…",
+  "s3.h3_2": "What we leave out",
+  "s3.li_4": "Advanced options no one has asked for yet",
+  "s3.li_5": "Mobile apps, as long as the web is enough",
+  "s3.li_6": "Detailed statistics dashboards",
+  "s4.span": "<b>03</b> · How it works",
+  "s4.h2": "From your idea to your first paying customer, in as little as 4 weeks.",
+  "s4.strong": "30-min call",
+  "s4.span_2": "We look at your idea or your prototype",
+  "s4.strong_2": "Second call",
+  "s4.span_3": "Quote within 48 h",
+  "s4.strong_3": "First deliveries",
+  "s4.span_4": "Within 5 days",
+  "s4.strong_4": "Opening",
+  "s4.span_5": "Your first customers pay",
+  "s4.strong_5": "Maintenance",
+  "s4.span_6": "No minimum term",
+  "s5.span": "<b>04</b> · Real example",
+  "s5.h2": "Expertise turned into a service that gets paid.",
+  "s5.img@alt": "Screens of the ADEMOVA app, designed and built by merveilleUX",
+  "s5.span_2": "Build software · Strategy, development & maintenance",
+  "s5.h3": "ADEMOVA",
+  "s5.p": "ADEMOVA is an online compliance service that started from mockups made with Claude. Companies use it to prepare their French risk assessment (DUERP) or their VSME report, pay online and download their document. Live in 10 weeks.",
+  "s5.a_t": "Open the case study",
+  "s5.span_3": "What we delivered",
+  "s5.strong": "10 wks",
+  "s5.span_4": "from kick-off to launch",
+  "s5.strong_2": "Stripe",
+  "s5.span_5": "for online payment, built into the journey",
+  "s5.strong_3": "3 in 1",
+  "s5.span_6": "design, development and maintenance",
+  "s6.span": "What it costs",
+  "s6.h2": "Start small, get paid fast.",
+  "s6.p": "First a prototype to test your idea with real customers. Then a first version that takes payments. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s6.a_t": "See all pricing",
+  "s6.span_2": "Prototype to test the idea",
+  "s6.strong": "€1,500 excl. VAT",
+  "s6.span_3": "First version that takes your customers’ payments",
+  "s6.strong_2": "from €7,800 excl. VAT",
+  "s6.span_4": "Full app",
+  "s6.strong_3": "around €15,000 excl. VAT",
+  "s7.span": "<b>05</b> · FAQ",
+  "s7.h2": "What people often ask us.",
+  "s7.a_t": "All questions",
+  "s7.summary": "How much does a platform to sell my service online cost?",
+  "s7.p_t": "A prototype to test your idea starts at €1,500 excl. VAT. The first version, with customer accounts, the main journey and online payment, starts at €7,800 excl. VAT. A full app costs around €15,000 excl. VAT. Everything is at a set price, and you know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s7.a_t_2": "See pricing",
+  "s7.summary_2": "How soon can my first customer pay?",
+  "s7.p": "Allow 4 weeks or more for a first version. We start with the journey that gets you paid. So you can open to your first customers as soon as it’s ready, without waiting for the rest. You get the quote within 48 h of the second call, with the exact timeline. It also depends on how quickly you give feedback.",
+  "s7.summary_3": "I already have mockups or a prototype made with Lovable or Claude: do we start from scratch?",
+  "s7.p_2": "No, not for your screens or your journey. We keep what works. Underneath, we usually rebuild a solid foundation, properly connected to your data. It holds up with real customers and real payments.",
+  "s7.summary_4": "Who handles Stripe and its fees?",
+  "s7.p_3": "The Stripe account is in your name, and the money goes straight to you. We set it up and connect it to the software. Stripe takes its own fees on each payment, according to its pricing. We take no commission.",
+  "s7.summary_5": "Can I offer subscriptions?",
+  "s7.p_4": "Yes. One-off payments, monthly or yearly subscriptions, promo codes. We choose together what fits your offer.",
+  "s7.summary_6": "Do I need a mobile app?",
+  "s7.p_5": "Not at first. Your service works in the browser, on a computer or a phone. An app to install makes sense later, if your customers use it every day.",
+  "s8.span": "<b>06</b> · Other needs",
+  "s8.h2": "Not quite your situation?",
+  "s8.h3": "Replace an Excel file",
+  "s8.p": "Your spreadsheet has grown too big, and your teams lose hours on it every week.",
+  "s8.span_t": "See",
+  "s8.h3_2": "Business software",
+  "s8.p_2": "Off-the-shelf software is too rigid, or your homemade tool has become hard to change.",
+  "s8.span_t_2": "See",
+  "s8.h3_3": "Hosting & maintenance",
+  "s8.p_3": "Your software stays online, backed up and up to date, without you having to deal with it.",
+  "s8.span_t_3": "See",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Let’s talk about the service you want to sell.",
+  "contact.p": "Show us where you are: an idea, mockups or a prototype. In 30 minutes, we’ll tell you honestly what we would simplify first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a platform to sell my service online cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A prototype to test your idea starts at €1,500 excl. VAT. The first version, with customer accounts, the main journey and online payment, starts at €7,800 excl. VAT. A full app costs around €15,000 excl. VAT. Everything is at a set price, and you know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon can my first customer pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Allow 4 weeks or more for a first version. We start with the journey that gets you paid. So you can open to your first customers as soon as it’s ready, without waiting for the rest. You get the quote within 48 h of the second call, with the exact timeline. It also depends on how quickly you give feedback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I already have mockups or a prototype made with Lovable or Claude: do we start from scratch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, not for your screens or your journey. We keep what works. Underneath, we usually rebuild a solid foundation, properly connected to your data. It holds up with real customers and real payments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles Stripe and its fees?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Stripe account is in your name, and the money goes straight to you. We set it up and connect it to the software. Stripe takes its own fees on each payment, according to its pricing. We take no commission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I offer subscriptions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. One-off payments, monthly or yearly subscriptions, promo codes. We choose together what fits your offer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a mobile app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at first. Your service works in the browser, on a computer or a phone. An app to install makes sense later, if your customers use it every day."
+          }
+        }
+      ]
+    }
+  ]
+}

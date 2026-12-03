@@ -1,0 +1,363 @@
+{
+  "meta.title": "FAQ: pricing, timelines, code ownership | merveilleUX",
+  "meta.description": "How much does custom software cost? Is it cheaper with AI? How long does it take? Do you own the code? Our answers, sorted by topic.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <span>FAQ</span>",
+  "s1.span": "FAQ",
+  "s1.h1": "Pricing, timelines, code ownership: <span class=\"serif\">our answers.</span>",
+  "s1.p": "Everything people ask us before building custom software or improving an existing product. Sorted by topic.",
+  "s1.ul@aria-label": "Topics",
+  "s1.a": "Pricing & funding",
+  "s1.a_2": "Timelines & process",
+  "s1.a_3": "Build software",
+  "s1.a_4": "Improve an existing product",
+  "s1.a_5": "Take over a product you built yourself",
+  "s1.a_6": "Ownership, tech & security",
+  "s1.a_7": "Working with us",
+  "prix.h2": "Pricing & funding",
+  "prix.summary": "How much does custom software cost?",
+  "prix.p": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit costs €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. <a href=\"/tarifs\">See pricing</a>.",
+  "prix.summary_2": "With AI, shouldn’t custom software cost less?",
+  "prix.p_2": "Yes, and that’s good news. Today’s tools, AI included, have lowered the cost and time of development. Custom software is no longer just for large companies. It’s a good time to get started. What makes the difference today is no longer the time spent coding. It’s deciding what to build, and what to leave out.",
+  "prix.summary_3": "How does payment work?",
+  "prix.p_3": "A deposit at kick-off, then the balance according to the schedule written in the quote. The first two calls are free.",
+  "prix.summary_4": "Can the price go up along the way?",
+  "prix.p_4": "Not for set-price projects. The price and what we deliver, written in the quote, don’t change. If new requests come up during the project, we estimate them separately, and you decide. An app that takes payments is built in stages. In that case we start from an estimate, and approve each stage with you before starting it.",
+  "prix.summary_5": "Can France’s Innovation Tax Credit (CII) fund my software?",
+  "prix.p_5": "Partly, yes. merveilleUX is CII-approved. If your company is a French SME and your project is innovative (a new product or a new feature), part of our invoices can count towards your CII. We give you the documents you need. Your accountant confirms exact eligibility.",
+  "delais.h2": "Timelines & process",
+  "delais.summary": "How soon can my software be ready?",
+  "delais.p": "You get your quote within 48 h of the second call. First deliveries arrive within 5 days of approving it. Allow at least 2 weeks for business software, and 4 weeks for the first version of an app you sell online. These timelines also depend on how quickly you give feedback.",
+  "delais.summary_2": "How does a project work?",
+  "delais.p_2": "First, a free 30-minute call with Célestin. If we can help, a second call with Jessy and Célestin to clarify your needs, then your quote. After the deposit, we show you the first screens within a few days. The software then moves forward step by step, until launch.",
+  "delais.summary_3": "What if I don’t sign after the first call?",
+  "delais.p_3": "No problem. You leave with concrete ideas, whether we work together or not. And if we’re not the right people for you, we’ll tell you.",
+  "delais.summary_4": "I don’t have a specification. Is that a problem?",
+  "delais.p_4": "No. That’s exactly what the first two calls are for: understanding your business, what the software needs to do and who it’s for. You don’t need to write anything. Just show us how you work today.",
+  "creer.h2": "Build software",
+  "creer.summary": "Why not build it myself with Lovable or Claude?",
+  "creer.p": "For a prototype, it’s often a great idea. You see things more clearly, and you can show it. The trouble starts when real customers or your teams use it every day: user accounts, payments, data to protect, bugs that come back with every change. That’s where we step in, starting from what you’ve already done.",
+  "creer.summary_2": "I already have mockups or a prototype. Do we have to throw it all away?",
+  "creer.p_2": "Not at all. What you’ve prepared shows how your business works, and what you expect on screen. We keep what holds up in your logic and your screens. We replace what’s fragile behind the scenes: account security, database, payments.",
+  "creer.summary_3": "Will my teams actually use it?",
+  "creer.p_3": "That’s our first concern. We design the screens with you, on real cases, before any code is written. They make sense from the first login. Software nobody uses is failed software, whatever its code.",
+  "creer.summary_4": "Can we bring over the data from our current files?",
+  "creer.p_4": "Yes. We bring over your existing data (spreadsheets, exports from other tools) at launch, after cleaning it up with you.",
+  "ameliorer.h2": "Improve an existing product",
+  "ameliorer.summary": "Will you break what works today?",
+  "ameliorer.p": "No. We work one journey at a time, on your live product, with no downtime. Each change is approved with you, then rolled out gradually, by your developers if you have them, by us if not.",
+  "ameliorer.summary_2": "Why not one big redesign all at once?",
+  "ameliorer.p_2": "Because we’ve done it, and it didn’t go well. We once delivered a complete redesign in one go. The tech team had to keep the product running at the same time, and building it in took far too long. Since then, we deliver one journey at a time. Each part goes live before we move to the next, and you see the effects from the first weeks.",
+  "ameliorer.summary_3": "How do you work with our product team and developers?",
+  "ameliorer.p_3": "As an extension of your team. We share mockups in Figma, follow the rhythm of your sprints, and hand your developers finished screens and documented components, ready to build. Your team stays in charge of its code.",
+  "ameliorer.summary_4": "Your team already moves fast with AI. What do you add?",
+  "ameliorer.p_4": "AI speeds up production, not decisions. When you build faster, inconsistent screens and longer journeys pile up faster too. We help you decide what to build or remove, and go and talk to your users. Then we set up a Design System, a library of interface components that serves as the reference for your developers and their AI tools.",
+  "ameliorer.summary_5": "Do we need to redo everything?",
+  "ameliorer.p_5": "Rarely. We start with the journey that costs you the most: a demo that stalls, a failed onboarding, a screen that creates support tickets. Then we move at your pace.",
+  "ameliorer.summary_6": "How will we know it worked?",
+  "ameliorer.p_6": "Before we start, we pick the metrics to move with you: activation of new accounts, demos that convert, support tickets on a journey… We track them with you after launch.",
+  "ameliorer.summary_7": "How does the Product Partners subscription work?",
+  "ameliorer.p_7": "Each month, you get a volume of work based on your plan, from €1,900 excl. VAT. Each request is estimated in credits before it starts. You approve, we deliver, and nothing is counted until you’ve approved the result. You can stop any month, and you get your files back clean and documented.",
+  "reprise.h2": "Take over a product you built yourself",
+  "reprise.summary": "My product built with Lovable, Claude or Supabase is reaching its limits. Can you take it over?",
+  "reprise.p": "Yes. We look together at what holds up in your product, your code and your database. Most often, we then rebuild on a solid base, connected to your existing data. Your users keep their accounts and history, with no downtime. After that, we can host and maintain it.",
+  "reprise.summary_2": "How much does a takeover cost?",
+  "reprise.p_2": "It depends on what your product does. Build prices apply, taking into account what we can reuse: from €7,800 excl. VAT for a first version, around €15,000 excl. VAT for a complete app. The exact price is set after the first two calls.",
+  "technique.h2": "Ownership, tech & security",
+  "technique.summary": "Do I own the code?",
+  "technique.p": "Yes, 100%. The code, the data and the mockups are yours as soon as the project is paid. No per-user subscription, and nothing that locks you in technically.",
+  "technique.summary_2": "Will I become dependent on you?",
+  "technique.p_2": "No. We use very widespread technologies (React, TypeScript, PostgreSQL). If you hire a developer tomorrow, they can take over without starting from scratch.",
+  "technique.summary_3": "What technologies do you use?",
+  "technique.p_3": "Modern, widespread and lasting web technologies: Next.js and React, TypeScript, PostgreSQL or Supabase, and Stripe for payments. We pick them for your project, for speed, security and ease of handover.",
+  "technique.summary_4": "Is my data, and my customers’ data, safe?",
+  "technique.p_4": "Yes. Accounts are secure, backups are daily, and payments go through Stripe. Card numbers never pass through your software. Before we start, we explain where and how your data is hosted.",
+  "technique.summary_5": "How much does maintenance cost once it’s live?",
+  "technique.p_5": "From €330 excl. VAT per month for software, depending on the technologies used, and €90 excl. VAT per month for a website. It covers hosting, backups, security and fixes. It’s never mandatory. <a href=\"/creer-un-logiciel/maintenance\">See hosting and maintenance</a>.",
+  "technique.summary_6": "Our product is confidential. Will you sign an NDA?",
+  "technique.p_6": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time.",
+  "studio.h2": "Working with us",
+  "studio.summary": "Agency or freelancer: which should I choose?",
+  "studio.p": "A freelancer often costs less, and handles strategy, design, code and maintenance alone. With us, you work directly with two complementary partners: strategy and business on one side, product design on the other. Both of us also code. Nobody in between.",
+  "studio.summary_2": "Where are you based?",
+  "studio.p_2": "In Lyon (Célestin) and Paris (Jessy). We work remotely across Europe. For workshops, we welcome you in our meeting rooms in Lyon and Paris, or we come to you. <a href=\"/agence\">Discover our studio</a>.",
+  "studio.summary_3": "Can you also create our website or visual identity?",
+  "studio.p_3": "Yes, alongside your software. A custom website starts at €1,500 excl. VAT, and branding (logo, visual identity) is on quote. Our core work remains your software.",
+  "studio.summary_4": "There are only two of you. Is that a risk for my project?",
+  "studio.p_4": "That’s why we limit how many projects we run at once: every client really gets our attention. When a project needs it (usage analytics, branding…), we work with trusted partners we know and have worked with before. And the code, data and files are yours, on very widespread technologies. Your product never depends on us alone.",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Another question? Ask us directly.",
+  "contact.p": "Show us where you are: an idea, mockups, the way you work today or your live product. In 30 minutes, we’ll tell you honestly what we would simplify first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does custom software cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit costs €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. See pricing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "With AI, shouldn’t custom software cost less?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and that’s good news. Today’s tools, AI included, have lowered the cost and time of development. Custom software is no longer just for large companies. It’s a good time to get started. What makes the difference today is no longer the time spent coding. It’s deciding what to build, and what to leave out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does payment work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A deposit at kick-off, then the balance according to the schedule written in the quote. The first two calls are free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the price go up along the way?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for set-price projects. The price and what we deliver, written in the quote, don’t change. If new requests come up during the project, we estimate them separately, and you decide. An app that takes payments is built in stages. In that case we start from an estimate, and approve each stage with you before starting it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can France’s Innovation Tax Credit (CII) fund my software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partly, yes. merveilleUX is CII-approved. If your company is a French SME and your project is innovative (a new product or a new feature), part of our invoices can count towards your CII. We give you the documents you need. Your accountant confirms exact eligibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon can my software be ready?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You get your quote within 48 h of the second call. First deliveries arrive within 5 days of approving it. Allow at least 2 weeks for business software, and 4 weeks for the first version of an app you sell online. These timelines also depend on how quickly you give feedback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a project work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First, a free 30-minute call with Célestin. If we can help, a second call with Jessy and Célestin to clarify your needs, then your quote. After the deposit, we show you the first screens within a few days. The software then moves forward step by step, until launch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I don’t sign after the first call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No problem. You leave with concrete ideas, whether we work together or not. And if we’re not the right people for you, we’ll tell you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I don’t have a specification. Is that a problem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. That’s exactly what the first two calls are for: understanding your business, what the software needs to do and who it’s for. You don’t need to write anything. Just show us how you work today."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not build it myself with Lovable or Claude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a prototype, it’s often a great idea. You see things more clearly, and you can show it. The trouble starts when real customers or your teams use it every day: user accounts, payments, data to protect, bugs that come back with every change. That’s where we step in, starting from what you’ve already done."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I already have mockups or a prototype. Do we have to throw it all away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at all. What you’ve prepared shows how your business works, and what you expect on screen. We keep what holds up in your logic and your screens. We replace what’s fragile behind the scenes: account security, database, payments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my teams actually use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That’s our first concern. We design the screens with you, on real cases, before any code is written. They make sense from the first login. Software nobody uses is failed software, whatever its code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we bring over the data from our current files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We bring over your existing data (spreadsheets, exports from other tools) at launch, after cleaning it up with you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you break what works today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We work one journey at a time, on your live product, with no downtime. Each change is approved with you, then rolled out gradually, by your developers if you have them, by us if not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not one big redesign all at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because we’ve done it, and it didn’t go well. We once delivered a complete redesign in one go. The tech team had to keep the product running at the same time, and building it in took far too long. Since then, we deliver one journey at a time. Each part goes live before we move to the next, and you see the effects from the first weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you work with our product team and developers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As an extension of your team. We share mockups in Figma, follow the rhythm of your sprints, and hand your developers finished screens and documented components, ready to build. Your team stays in charge of its code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Your team already moves fast with AI. What do you add?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI speeds up production, not decisions. When you build faster, inconsistent screens and longer journeys pile up faster too. We help you decide what to build or remove, and go and talk to your users. Then we set up a Design System, a library of interface components that serves as the reference for your developers and their AI tools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need to redo everything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rarely. We start with the journey that costs you the most: a demo that stalls, a failed onboarding, a screen that creates support tickets. Then we move at your pace."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How will we know it worked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before we start, we pick the metrics to move with you: activation of new accounts, demos that convert, support tickets on a journey… We track them with you after launch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the Product Partners subscription work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each month, you get a volume of work based on your plan, from €1,900 excl. VAT. Each request is estimated in credits before it starts. You approve, we deliver, and nothing is counted until you’ve approved the result. You can stop any month, and you get your files back clean and documented."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My product built with Lovable, Claude or Supabase is reaching its limits. Can you take it over?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We look together at what holds up in your product, your code and your database. Most often, we then rebuild on a solid base, connected to your existing data. Your users keep their accounts and history, with no downtime. After that, we can host and maintain it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a takeover cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on what your product does. Build prices apply, taking into account what we can reuse: from €7,800 excl. VAT for a first version, around €15,000 excl. VAT for a complete app. The exact price is set after the first two calls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I own the code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, 100%. The code, the data and the mockups are yours as soon as the project is paid. No per-user subscription, and nothing that locks you in technically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I become dependent on you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We use very widespread technologies (React, TypeScript, PostgreSQL). If you hire a developer tomorrow, they can take over without starting from scratch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What technologies do you use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modern, widespread and lasting web technologies: Next.js and React, TypeScript, PostgreSQL or Supabase, and Stripe for payments. We pick them for your project, for speed, security and ease of handover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data, and my customers’ data, safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Accounts are secure, backups are daily, and payments go through Stripe. Card numbers never pass through your software. Before we start, we explain where and how your data is hosted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does maintenance cost once it’s live?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From €330 excl. VAT per month for software, depending on the technologies used, and €90 excl. VAT per month for a website. It covers hosting, backups, security and fixes. It’s never mandatory. See hosting and maintenance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Our product is confidential. Will you sign an NDA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Agency or freelancer: which should I choose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A freelancer often costs less, and handles strategy, design, code and maintenance alone. With us, you work directly with two complementary partners: strategy and business on one side, product design on the other. Both of us also code. Nobody in between."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are you based?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Lyon (Célestin) and Paris (Jessy). We work remotely across Europe. For workshops, we welcome you in our meeting rooms in Lyon and Paris, or we come to you. Discover our studio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you also create our website or visual identity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, alongside your software. A custom website starts at €1,500 excl. VAT, and branding (logo, visual identity) is on quote. Our core work remains your software."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "There are only two of you. Is that a risk for my project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That’s why we limit how many projects we run at once: every client really gets our attention. When a project needs it (usage analytics, branding…), we work with trusted partners we know and have worked with before. And the code, data and files are yours, on very widespread technologies. Your product never depends on us alone."
+          }
+        }
+      ]
+    }
+  ]
+}

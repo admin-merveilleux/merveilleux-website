@@ -12,7 +12,7 @@
   const set = (open) => {
     nav.classList.toggle('is-open', open);
     btn.setAttribute('aria-expanded', String(open));
-    btn.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    btn.setAttribute('aria-label', (open ? btn.dataset.labelClose : btn.dataset.labelOpen) || '');
   };
   btn.addEventListener('click', () => set(!nav.classList.contains('is-open')));
   nav.querySelector('.nav-links').addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
@@ -38,4 +38,58 @@
     new ResizeObserver(() => place(seg, false)).observe(seg);
     document.fonts && document.fonts.ready.then(() => place(seg, false));
   });
+})();
+
+/* Sélecteurs de langue (haut) et de pays (footer) : menus déroulants. */
+[['.lang-switch', '.lang-switch-btn', '.lang-switch-menu'], ['.country-switch', '.country-switch-btn', '.country-switch-menu']].forEach(([r, b, m]) => {
+  const root = document.querySelector(r);
+  const btn = root && root.querySelector(b);
+  const menu = root && root.querySelector(m);
+  if (!btn || !menu) return;
+  const set = (open) => { menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(menu.hidden));
+  document.addEventListener('click', (e) => { if (!root.contains(e.target)) set(false); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
+});
+
+/* Bandeau de suggestion de pays : on propose la bonne version du site, on ne redirige jamais. */
+(() => {
+  const bar = document.querySelector('.geo-banner');
+  if (!bar) return;
+  const current = bar.dataset.market;
+  const KEY = 'mx-market';
+  let data; try { data = JSON.parse(bar.dataset.geo); } catch { return; }
+  const remember = (m) => { try { localStorage.setItem(KEY, m); } catch {} document.cookie = `${KEY}=${m};path=/;max-age=31536000;samesite=lax`; };
+  // Un choix explicite (bandeau, sélecteur de langue ou de pays) est retenu et n'est plus jamais contredit.
+  document.querySelectorAll('[data-market]').forEach((a) => a.tagName === 'A' && a.addEventListener('click', () => remember(a.dataset.market)));
+  let chosen; try { chosen = localStorage.getItem(KEY); } catch {}
+  if (chosen) return;
+  const speaksFr = (navigator.languages || [navigator.language]).some((l) => /^fr\b/i.test(l || ''));
+  const pick = ({ country, region }) => {
+    switch (country) {
+      case 'FR': case 'MC': return speaksFr ? 'fr-FR' : 'en';
+      case 'BE': return speaksFr ? 'fr-BE' : 'en';
+      case 'CH': return speaksFr ? 'fr-CH' : 'en';
+      case 'CA': return region === 'QC' || speaksFr ? 'fr-CA' : 'en-CA';
+      case 'US': return 'en-US';
+      case '': return null;
+      default: return speaksFr ? 'fr-FR' : 'en';
+    }
+  };
+  const test = new URLSearchParams(location.search);
+  const qs = test.get('geo') ? `?country=${encodeURIComponent(test.get('geo'))}&region=${encodeURIComponent(test.get('region') || '')}` : '';
+  fetch('/geo' + qs).then((r) => r.json()).then((geo) => {
+    const target = pick(geo);
+    if (!target || target === current || !data[target]) return;
+    const d = data[target];
+    bar.lang = d.lang;
+    bar.querySelector('.geo-banner-text').textContent = d.text;
+    const cta = bar.querySelector('.geo-banner-cta');
+    cta.textContent = d.cta; cta.href = d.href; cta.hreflang = d.lang;
+    cta.addEventListener('click', () => remember(target));
+    const stay = bar.querySelector('.geo-banner-stay');
+    stay.textContent = d.stay;
+    stay.addEventListener('click', () => { remember(current); bar.hidden = true; });
+    bar.hidden = false;
+  }).catch(() => {});
 })();

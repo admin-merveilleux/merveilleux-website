@@ -1,0 +1,83 @@
+<section class="contact-section">
+    <div class="container contact-layout">
+      <div class="contact-intro">
+        <span class="eyebrow">{{s1.span}}</span>
+        <h1>{{s1.h1}}</h1>
+        <p class="contact-lead">{{s1.p}}</p>
+        <div class="contact-host">
+          <img src="/home/assets/celestin.png" alt="{{s1.img@alt}}" />
+          <div><strong>{{s1.strong}}</strong><span>{{s1.span_2}}</span></div>
+        </div>
+        <div class="contact-prep">
+          <h2>{{s1.h2}}</h2>
+          <ul>
+            <li>{{s1.li}}</li>
+            <li>{{s1.li_2}}</li>
+            <li>{{s1.li_3}}</li>
+          </ul>
+        </div>
+        <div class="contact-alt">
+          <p><strong>{{s1.strong_2}}</strong></p>
+          <p>{{s1.p_2}}</p>
+        </div>
+      </div>
+      <div class="contact-form-box">
+        <ol class="contact-steps" aria-label="{{s1.ol@aria-label}}">
+          <li id="ind1" class="is-active">{{ind1.li}}</li>
+          <li id="ind2">{{ind2.li}}</li>
+        </ol>
+        <form id="step1" onsubmit="event.preventDefault(); this.style.display='none'; document.getElementById('step2').style.display='block'; document.getElementById('ind1').classList.remove('is-active'); document.getElementById('ind2').classList.add('is-active');">
+          <fieldset class="form-group">
+            <legend class="form-label">{{step1.legend}}</legend>
+            <div class="choice-list">
+              <label class="radio-option"><input type="radio" name="situation" required /><span>{{step1.span}}</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>{{step1.span_2}}</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>{{step1.span_3}}</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>{{step1.span_4}}</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>{{step1.span_5}}</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="form-group">
+            <legend class="form-label">{{step1.legend_2}}</legend>
+            <div class="choice-chips">
+              <label class="radio-option"><input type="radio" name="budget" /><span>{{step1.span_6}}</span></label>
+              <label class="radio-option"><input type="radio" name="budget" /><span>{{step1.span_7}}</span></label>
+              <label class="radio-option"><input type="radio" name="budget" /><span>{{step1.span_8}}</span></label>
+              <label class="radio-option"><input type="radio" name="budget" /><span>{{step1.span_9}}</span></label>
+            </div>
+          </fieldset>
+          <div class="form-group">
+            <label class="form-label" for="c-msg">{{step1.label}}</label>
+            <textarea id="c-msg" class="text-input" rows="3" placeholder="{{c-msg.textarea@placeholder}}"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label">{{step1.label_2}}</label>
+            <div class="input-row" style="margin-bottom: 10px;">
+              <input type="text" class="text-input" placeholder="{{step1.input@placeholder}}" aria-label="{{step1.input@aria-label}}" required />
+              <input type="email" class="text-input" placeholder="{{step1.input@placeholder_2}}" aria-label="{{step1.input@aria-label_2}}" required />
+            </div>
+            <input type="text" class="text-input" placeholder="{{step1.input@placeholder_3}}" aria-label="{{step1.input@aria-label_3}}" />
+          </div>
+          <button type="submit" class="btn btn--primary contact-submit">{{step1.button_t}} <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          <p class="contact-note">{{step1.p}}</p>
+        </form>
+        <div id="step2" style="display: none;">
+          <p class="form-label">{{step2.p}}</p>
+          <div class="slot-grid">
+            <button type="button" class="slot">{{step2.button}}</button>
+            <button type="button" class="slot">{{step2.button_2}}</button>
+            <button type="button" class="slot">{{step2.button_3}}</button>
+            <button type="button" class="slot">{{step2.button_4}}</button>
+            <button type="button" class="slot">{{step2.button_5}}</button>
+            <button type="button" class="slot">{{step2.button_6}}</button>
+          </div>
+          <p class="contact-note">{{step2.p_2}}</p>
+        </div>
+        <div id="step3" class="contact-confirm" style="display: none;">
+          <span class="pill">{{step3.span_t}} <svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <h2>{{step3.h2}}</h2>
+          <p>{{step3.p}}</p>
+        </div>
+      </div>
+    </div>
+  </section>

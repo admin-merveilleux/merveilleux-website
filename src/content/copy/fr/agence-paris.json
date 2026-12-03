@@ -1,0 +1,155 @@
+{
+  "meta.title": "Agence développement logiciel sur mesure à Paris | merveilleUX",
+  "meta.description": "Conception et développement de logiciels sur mesure à Paris. Vous travaillez en direct avec Jessy Nankou, associé de merveilleUX. Au forfait, dès 1 500 € HT.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/agence\">Notre studio</a> / <span>Agence à Paris</span>",
+  "s1.span": "Agence à Paris",
+  "s1.h1": "Agence de conception et développement de logiciels <span class=\"serif\">à Paris.</span>",
+  "s1.p": "merveilleUX, c’est deux associés. À Paris, Jessy anime les ateliers et conçoit votre logiciel avec vous. Célestin mène le premier appel en visio et suit le projet. Personne entre vous et votre logiciel.",
+  "s1.a_t": "Réserver 30 minutes",
+  "s1.li": "Dès 1 500 € HT",
+  "s1.li_2": "Devis sous 48 h",
+  "s1.li_3": "Premières livraisons sous 5 jours",
+  "s1.li_4": "Code 100 % à vous",
+  "s2.p": "Ils nous ont fait confiance",
+  "s2.img@alt": "ADEMOVA",
+  "s2.img@alt_2": "Geolid",
+  "s2.img@alt_3": "Social Box",
+  "s2.span": "Katech",
+  "s2.a_t": "Voir nos réalisations",
+  "s3.span": "<b>01</b> · Ce qu’on fait à Paris",
+  "s3.h2": "Deux façons de travailler ensemble.",
+  "s3.span_2": "Créer un logiciel sur mesure",
+  "s3.p": "Pour les dirigeants et fondateurs d’Île-de-France, sans équipe technique. Une idée, votre façon de travailler ou une application faite avec Lovable ou Claude devient un vrai logiciel. Vous connaissez le prix avant de commencer.",
+  "s3.p_2": "Logiciel métier dès 3 900 € HT",
+  "s3.a_t": "Créer un logiciel",
+  "s3.span_3": "Améliorer un produit existant",
+  "s3.p_3": "Pour les entreprises dont le produit est déjà en ligne, même si vous l’avez construit vous-même. Plus de ventes, une meilleure adoption, des nouveautés livrées plus vite. Avec votre équipe technique, ou à sa place si vous n’en avez pas.",
+  "s3.p_4": "Audit d’un parcours 990 € HT",
+  "s3.a_t_2": "Améliorer un produit",
+  "s3.p_5": "On est aussi à <a href=\"/agence-lyon\">Lyon</a>. Voir <a href=\"/realisations\">nos réalisations</a> et <a href=\"/tarifs\">nos tarifs</a>.",
+  "nous-rencontrer.figcaption": "À fournir : photo d’une salle Mitwit à Paris<code>assets/salle-paris.webp</code>",
+  "nous-rencontrer.span": "Qui vous rencontrez, et où",
+  "nous-rencontrer.h2": "On vous reçoit pour vos ateliers, au plus près de chez vous à Paris.",
+  "nous-rencontrer.img@alt": "Jessy Nankou",
+  "nous-rencontrer.strong": "Jessy Nankou",
+  "nous-rencontrer.span_2": "Basé à Paris · ateliers et conception",
+  "nous-rencontrer.img@alt_2": "Célestin Lebéhot",
+  "nous-rencontrer.strong_2": "Célestin Lebéhot",
+  "nous-rencontrer.span_3": "Premier appel en visio et suivi du projet",
+  "nous-rencontrer.p": "Pour les moments importants (cadrage, ateliers avec vos équipes, présentation des maquettes), on réserve une salle de réunion dans l’espace Mitwit le plus proche de vous. Il y en a dans les 3<sup>e</sup>, 8<sup>e</sup>, 9<sup>e</sup>, 10<sup>e</sup>, 11<sup>e</sup>, 12<sup>e</sup>, 14<sup>e</sup>, 15<sup>e</sup> et 17<sup>e</sup> arrondissements. Ou on vient dans vos locaux, si c’est plus simple. Le reste du temps, on avance à distance.",
+  "faq.span": "<b>02</b> · Questions fréquentes",
+  "faq.h2": "Travailler avec un studio à Paris.",
+  "faq.summary": "Faut-il être à Paris pour travailler avec vous ?",
+  "faq.p": "Non. L’essentiel du travail avance à distance, et on travaille avec des clients partout en France et en Europe. Être à Paris permet simplement de se voir facilement pour les moments importants.",
+  "faq.summary_2": "Où se passent les ateliers à Paris ?",
+  "faq.p_2": "Dans l’espace Mitwit le plus proche de vous, ou directement dans vos locaux, à Paris et en Île-de-France. C’est Jessy qui les anime, sur place.",
+  "faq.summary_3": "Combien coûte un logiciel sur mesure à Paris ?",
+  "faq.p_t": "Pas de tarif parisien, les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un ",
+  "faq.strong": "logiciel métier dès 3 900 € HT",
+  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "faq.a_t": "Voir tous les tarifs",
+  "faq.summary_4": "Pourquoi le premier appel se fait-il avec Célestin, qui est à Lyon ?",
+  "faq.p_3": "Célestin mène tous les premiers appels, en visio. Il comprend votre activité et vérifie avec vous ce qui vous rapportera le plus. Si on peut vous aider, le second appel se fait avec Jessy. Il vous suit ensuite à Paris, pour les ateliers et la conception.",
+  "faq.summary_5": "Notre projet est confidentiel : signez-vous un accord de confidentialité ?",
+  "faq.p_4": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct.",
+  "faq.p_t_3": "D’autres questions ?",
+  "faq.a_t_2": "Voir toutes les questions fréquentes",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Rencontrons-nous à Paris.",
+  "contact.p": "Montrez-nous où vous en êtes : une idée, des maquettes, un prototype, votre façon de travailler ou votre produit. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, qui vous suivra à Paris, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.merveilleux.design/agence-paris/#agence",
+          "name": "merveilleUX, Agence à Paris",
+          "url": "https://www.merveilleux.design/agence-paris/",
+          "description": "Conception et développement de logiciels sur mesure à Paris.",
+          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "priceRange": "dès 1 500 € HT",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Paris",
+            "addressCountry": "FR"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Paris"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Île-de-France"
+            }
+          ],
+          "employee": {
+            "@type": "Person",
+            "name": "Jessy Nankou",
+            "sameAs": "https://www.linkedin.com/in/jessy-nankou/"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "merveilleUX",
+            "url": "https://www.merveilleux.design/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Faut-il être à Paris pour travailler avec vous ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. L’essentiel du travail avance à distance, et on travaille avec des clients partout en France et en Europe. Être à Paris permet simplement de se voir facilement pour les moments importants."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Où se passent les ateliers à Paris ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Dans l’espace Mitwit le plus proche de vous, ou directement dans vos locaux, à Paris et en Île-de-France. C’est Jessy qui les anime, sur place."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien coûte un logiciel sur mesure à Paris ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pas de tarif parisien, les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Pourquoi le premier appel se fait-il avec Célestin, qui est à Lyon ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Célestin mène tous les premiers appels, en visio. Il comprend votre activité et vérifie avec vous ce qui vous rapportera le plus. Si on peut vous aider, le second appel se fait avec Jessy. Il vous suit ensuite à Paris, pour les ateliers et la conception."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Notre projet est confidentiel : signez-vous un accord de confidentialité ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,42 +1,33 @@
-import { readFileSync } from 'node:fs'
-import path from 'node:path'
 import type { Metadata } from 'next'
 import Script from 'next/script'
+import { jsonLd, pageMetadata, renderTemplate } from '@/i18n/copy'
+import { defaultMarket, type MarketId } from '@/i18n/markets'
 import { SiteFooter, SiteNav } from './SiteChrome'
 
 /**
- * Pages de contenu du site (offres, réalisations, tarifs, studio…).
- * Le texte de chaque page vit dans src/content/pages/<route>.html,
- * ses métadonnées (title, description, canonical, JSON-LD) dans meta.json.
+ * Pages du site (accueil, offres, réalisations, tarifs, studio…).
+ * Structure : src/content/templates/<page>.html — texte : src/content/copy/<lang>/<page>.json.
  */
-const dir = path.join(process.cwd(), 'src/content/pages')
-
-type PageMeta = { title: string; description: string; canonical: string; jsonLd: unknown[] }
-
-const readMeta = (slug: string): PageMeta =>
-  (JSON.parse(readFileSync(path.join(dir, 'meta.json'), 'utf8')) as Record<string, PageMeta>)[slug]
-
-export function contentMetadata(slug: string): Metadata {
-  const m = readMeta(slug)
-  return {
-    title: m.title,
-    description: m.description,
-    alternates: m.canonical ? { canonical: m.canonical } : undefined,
-  }
+export function contentMetadata(slug: string, market: MarketId = defaultMarket): Metadata {
+  return pageMetadata(slug, market)
 }
 
-export function ContentPage({ slug }: { slug: string }) {
-  const html = readFileSync(path.join(dir, `${slug}.html`), 'utf8')
-  const { jsonLd } = readMeta(slug)
+export function ContentPage({ slug, market = defaultMarket }: { slug: string; market?: MarketId }) {
+  const html = renderTemplate(slug, market)
+  const isHome = slug === 'home'
   return (
     <>
-      <SiteNav />
-      <main className="pg" data-page={slug} dangerouslySetInnerHTML={{ __html: html }} />
-      {jsonLd.map((data, i) => (
+      <SiteNav market={market} page={slug} />
+      {isHome ? (
+        <div dangerouslySetInnerHTML={{ __html: html }} />
+      ) : (
+        <main className="pg" data-page={slug} dangerouslySetInnerHTML={{ __html: html }} />
+      )}
+      {jsonLd(slug, market).map((data, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
       ))}
-      <SiteFooter />
-      <Script src="/home/js/pages.js" strategy="afterInteractive" />
+      <SiteFooter market={market} page={slug} />
+      <Script src={isHome ? '/home/js/home.js' : '/home/js/pages.js'} strategy="afterInteractive" />
     </>
   )
 }

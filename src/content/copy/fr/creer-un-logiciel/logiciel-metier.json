@@ -1,0 +1,161 @@
+{
+  "meta.title": "Logiciel métier sur mesure pour PME | merveilleUX",
+  "meta.description": "Un logiciel interne qui suit vos étapes, vos règles et vos équipes, sans abonnement par utilisateur. Logiciel métier sur mesure dès 3 900 € HT, au forfait, à Lyon et Paris.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/creer-un-logiciel\">Créer un logiciel</a> / <span>Logiciel métier</span>",
+  "s1.span": "Créer un logiciel · Logiciel métier",
+  "s1.h1": "Un logiciel métier qui suit vos règles, <span class=\"serif\">pas l’inverse.</span>",
+  "s1.p": "Les logiciels du marché vous demandent de changer votre façon de travailler. Ou bien vous jonglez entre cinq outils. On conçoit un logiciel interne qui réunit vos données, vos règles et vos étapes au même endroit.",
+  "s1.a_t": "Réserver mes 30 minutes",
+  "s1.a": "Voir les tarifs",
+  "s1.li": "Dès 3 900 € HT",
+  "s1.li_2": "Devis sous 48 h",
+  "s1.li_3": "Premières livraisons sous 5 jours",
+  "s1.li_4": "Sans abonnement par utilisateur",
+  "s2.span": "<b>01</b> · Ce que vous vivez",
+  "s2.h2": "Vous vous reconnaissez ?",
+  "s2.h3": "Des outils qui ne se parlent pas",
+  "s2.p": "Un CRM, un tableur, un outil de facturation, des mails. L’information se perd entre chacun, et vos équipes passent leur temps à recopier.",
+  "s2.blockquote": "« Le client est dans le CRM, le devis dans un tableur, la facture ailleurs. »",
+  "s2.h3_2": "Un logiciel du marché trop rigide",
+  "s2.p_2": "Vous payez chaque utilisateur pour un outil dont vous ne servez qu’une petite partie. Et il ne connaît pas vos règles.",
+  "s2.h3_3": "Un outil maison devenu difficile à modifier",
+  "s2.p_3": "Il fait tourner votre activité depuis des années, et il marche encore. Mais chaque modification devient un risque.",
+  "s3.span": "<b>02</b> · Notre approche",
+  "s3.h2": "On part de votre métier, pas d’une liste de fonctionnalités.",
+  "s3.p": "On passe du temps avec les personnes qui utiliseront l’outil chaque jour. Leurs gestes répétés et leurs blocages décident de ce qu’on construit en premier.",
+  "s3.h3": "Ce qu’on construit d’abord",
+  "s3.li": "Les étapes de votre processus, dans l’ordre réel",
+  "s3.li_2": "Les règles métier qui évitent les erreurs",
+  "s3.li_3": "Les connexions aux outils que vous gardez, comme la facturation ou les mails",
+  "s3.h3_2": "Ce qu’on laisse de côté",
+  "s3.li_4": "Les fonctionnalités reprises d’autres logiciels par habitude",
+  "s3.li_5": "Les cas exceptionnels qui arrivent une fois par an",
+  "s3.li_6": "Le « tant qu’on y est »",
+  "s4.span": "<b>03</b> · Comment ça se passe",
+  "s4.h2": "De vos processus à votre logiciel, dès 2 semaines.",
+  "s4.strong": "Appel de 30 min",
+  "s4.span_2": "On regarde vos outils actuels",
+  "s4.strong_2": "Second appel",
+  "s4.span_3": "Devis sous 48 h",
+  "s4.strong_3": "Premières livraisons",
+  "s4.span_4": "Sous 5 jours",
+  "s4.strong_4": "Mise en ligne",
+  "s4.span_5": "Connecté à vos outils",
+  "s4.strong_5": "Maintenance",
+  "s4.span_6": "Sans durée minimale",
+  "s5.span": "<b>04</b> · Exemple réel",
+  "s5.h2": "Un seul outil à la place de plusieurs. On l’a d’abord fait pour nous.",
+  "s5.figcaption": "À fournir : capture de l’Espace client merveilleUX<code>assets/espace-client.webp</code>",
+  "s5.span_2": "Création de logiciels internes · Outil métier",
+  "s5.h3": "Nos outils internes, réunis en un seul",
+  "s5.p": "Notre <em>Espace client merveilleUX</em> et notre outil de gestion réunissent le suivi des clients, des projets et de la facturation. Avant, tout était éparpillé entre plusieurs logiciels et tableurs.",
+  "s5.span_3": "Ce que ça a changé",
+  "s5.span_4": "seul outil pour suivre clients, projets et facturation",
+  "s5.span_5": "ressaisie entre nos outils",
+  "s5.span_6": "abonnement payé par utilisateur",
+  "s6.span": "Combien ça coûte",
+  "s6.h2": "Un prix annoncé avant de commencer, sans coût par utilisateur.",
+  "s6.p": "Le prix dépend du nombre d’étapes, de règles et de connexions à vos outils. Vous le recevez par écrit avec le devis. Ensuite, le logiciel vous appartient, sans aucun coût par utilisateur. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "s6.a_t": "Voir tous les tarifs",
+  "s6.span_2": "Prototype pour valider l’idée",
+  "s6.strong": "1 500 € HT",
+  "s6.span_3": "Logiciel métier sur mesure",
+  "s6.strong_2": "dès 3 900 € HT",
+  "s6.span_4": "Hébergement & maintenance",
+  "s6.strong_3": "dès 330 € HT / mois",
+  "s7.span": "<b>05</b> · Questions fréquentes",
+  "s7.h2": "Ce qu’on nous demande souvent.",
+  "s7.a_t": "Toutes les questions",
+  "s7.summary": "Combien coûte un logiciel métier sur mesure ?",
+  "s7.p_t": "Un logiciel métier démarre à 3 900 € HT, au forfait. Le prix dépend du nombre d’étapes, de règles et de connexions à vos outils. Ensuite, vous ne payez rien par utilisateur, car le logiciel vous appartient. Face à un logiciel du marché facturé à chaque utilisateur, le calcul change vite. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "s7.a_t_2": "Voir les tarifs",
+  "s7.summary_2": "En combien de temps le logiciel sera-t-il prêt ?",
+  "s7.p": "Comptez à partir de 2 semaines pour un premier logiciel métier. Vous recevez votre devis sous 48 h après le second appel. Les premières livraisons arrivent sous 5 jours après sa validation. Le délai exact est écrit dans le devis. Il dépend aussi de la rapidité de vos retours.",
+  "s7.summary_3": "Le logiciel peut-il se connecter à nos outils actuels ?",
+  "s7.p_2": "Oui, quand ces outils le permettent. La plupart des logiciels de facturation, de comptabilité, d’e-mail ou de paiement proposent une connexion. On vérifie dès le premier appel ce qui est possible avec les vôtres.",
+  "s7.summary_4": "Où sont hébergées nos données ?",
+  "s7.p_3": "Sur des serveurs situés dans l’Union européenne, avec une sauvegarde chaque jour et un accès sécurisé. Les données vous appartiennent, et vous pouvez les récupérer à tout moment.",
+  "s7.summary_5": "Combien d’utilisateurs le logiciel peut-il accueillir ?",
+  "s7.p_4": "Autant que nécessaire. Le logiciel vous appartient, donc vous ne payez pas par utilisateur.",
+  "s7.summary_6": "Pouvez-vous reprendre notre vieil outil interne ?",
+  "s7.p_5": "Oui, mais en général on ne modifie pas l’ancien code. Il revient le plus souvent moins cher de reconstruire proprement les tâches essentielles. On reprend toutes vos données, et tout ce que l’outil vous a appris sur votre métier.",
+  "s8.span": "<b>06</b> · Vos autres besoins",
+  "s8.h2": "Ce n’est pas tout à fait votre situation ?",
+  "s8.h3": "Remplacer un fichier Excel",
+  "s8.p": "Votre tableur a trop grandi, et vos équipes y perdent des heures chaque semaine.",
+  "s8.span_t": "Voir",
+  "s8.h3_2": "Vendre en ligne",
+  "s8.p_2": "Vous voulez faire de votre savoir-faire un service que vos clients paient en ligne.",
+  "s8.span_t_2": "Voir",
+  "s8.h3_3": "Hébergement & maintenance",
+  "s8.p_3": "Votre logiciel reste en ligne, sauvegardé et à jour, sans que vous ayez à vous en occuper.",
+  "s8.span_t_3": "Voir",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Parlons de votre façon de travailler.",
+  "contact.p": "Montrez-nous vos outils actuels, vos tableurs ou un prototype. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte un logiciel métier sur mesure ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un logiciel métier démarre à 3 900 € HT, au forfait. Le prix dépend du nombre d’étapes, de règles et de connexions à vos outils. Ensuite, vous ne payez rien par utilisateur, car le logiciel vous appartient. Face à un logiciel du marché facturé à chaque utilisateur, le calcul change vite. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En combien de temps le logiciel sera-t-il prêt ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comptez à partir de 2 semaines pour un premier logiciel métier. Vous recevez votre devis sous 48 h après le second appel. Les premières livraisons arrivent sous 5 jours après sa validation. Le délai exact est écrit dans le devis. Il dépend aussi de la rapidité de vos retours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le logiciel peut-il se connecter à nos outils actuels ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, quand ces outils le permettent. La plupart des logiciels de facturation, de comptabilité, d’e-mail ou de paiement proposent une connexion. On vérifie dès le premier appel ce qui est possible avec les vôtres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Où sont hébergées nos données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sur des serveurs situés dans l’Union européenne, avec une sauvegarde chaque jour et un accès sécurisé. Les données vous appartiennent, et vous pouvez les récupérer à tout moment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien d’utilisateurs le logiciel peut-il accueillir ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Autant que nécessaire. Le logiciel vous appartient, donc vous ne payez pas par utilisateur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pouvez-vous reprendre notre vieil outil interne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, mais en général on ne modifie pas l’ancien code. Il revient le plus souvent moins cher de reconstruire proprement les tâches essentielles. On reprend toutes vos données, et tout ce que l’outil vous a appris sur votre métier."
+          }
+        }
+      ]
+    }
+  ]
+}

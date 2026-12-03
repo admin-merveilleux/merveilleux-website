@@ -1,0 +1,363 @@
+{
+  "meta.title": "Questions fréquentes : prix, délais, propriété du code | merveilleUX",
+  "meta.description": "Combien coûte un logiciel sur mesure ? Avec l’IA, est-ce moins cher ? En combien de temps ? Le code vous appartient-il ? Nos réponses, classées par thème.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <span>Questions fréquentes</span>",
+  "s1.span": "Questions fréquentes",
+  "s1.h1": "Prix, délais, propriété du code : <span class=\"serif\">nos réponses.</span>",
+  "s1.p": "Tout ce qu’on nous demande avant de créer un logiciel sur mesure ou d’améliorer un produit existant. Classé par thème.",
+  "s1.ul@aria-label": "Thèmes",
+  "s1.a": "Prix & financement",
+  "s1.a_2": "Délais & déroulé",
+  "s1.a_3": "Créer un logiciel",
+  "s1.a_4": "Améliorer un produit existant",
+  "s1.a_5": "Reprendre un produit construit seul",
+  "s1.a_6": "Propriété, technique & sécurité",
+  "s1.a_7": "Travailler avec nous",
+  "prix.h2": "Prix & financement",
+  "prix.summary": "Combien coûte un logiciel sur mesure ?",
+  "prix.p": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours coûte 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. <a href=\"/tarifs\">Voir les tarifs</a>.",
+  "prix.summary_2": "Avec l’IA, un logiciel sur mesure ne devrait-il pas coûter moins cher ?",
+  "prix.p_2": "Si, et c’est une bonne nouvelle. Les outils actuels, IA comprise, ont fait baisser le coût et le temps de développement. Un logiciel sur mesure n’est plus réservé aux grandes entreprises. C’est le bon moment pour se lancer. Ce qui fait la différence aujourd’hui, ce n’est plus le temps passé à coder. C’est de décider ce qu’il faut construire, et ce qu’il faut laisser de côté.",
+  "prix.summary_3": "Comment se passe le paiement ?",
+  "prix.p_3": "Un acompte au démarrage, puis le solde selon le calendrier écrit dans le devis. Les deux premiers appels sont gratuits.",
+  "prix.summary_4": "Le prix peut-il augmenter en cours de route ?",
+  "prix.p_4": "Non, pour les missions au forfait. Le prix et ce qu’on livre, écrits dans le devis, ne bougent pas. Si de nouvelles demandes arrivent pendant le projet, on les estime à part, et c’est vous qui décidez. Une application qui doit encaisser se construit par étapes. On part alors d’une estimation, et on valide chaque étape avec vous avant de la lancer.",
+  "prix.summary_5": "Le Crédit d’Impôt Innovation peut-il financer mon logiciel ?",
+  "prix.p_5": "En partie, oui. merveilleUX est agréé CII. Si votre entreprise est une PME et que votre projet est innovant (un nouveau produit ou une nouvelle fonctionnalité), une partie de nos factures peut entrer dans votre CII. On vous fournit les documents nécessaires. Votre expert-comptable confirme l’éligibilité exacte.",
+  "delais.h2": "Délais & déroulé",
+  "delais.summary": "En combien de temps mon logiciel peut-il être prêt ?",
+  "delais.p": "Vous recevez votre devis sous 48 h après le second appel. Les premières livraisons arrivent dans les 5 jours qui suivent sa validation. Comptez au moins 2 semaines pour un logiciel métier, et 4 semaines pour la première version d’une application à vendre en ligne. Ces délais dépendent aussi de la rapidité de vos retours.",
+  "delais.summary_2": "Comment se déroule un projet ?",
+  "delais.p_2": "D’abord, un appel de 30 minutes avec Célestin, gratuit. Si on peut vous aider, un second appel avec Jessy et Célestin pour préciser vos besoins, puis votre devis. Après l’acompte, on vous montre les premiers écrans en quelques jours. Le logiciel avance ensuite étape par étape, jusqu’à sa mise en ligne.",
+  "delais.summary_3": "Et si je ne signe pas après le premier appel ?",
+  "delais.p_3": "Aucun problème. Vous repartez avec des pistes concrètes, qu’on travaille ensemble ou non. Et si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "delais.summary_4": "Je n’ai pas de cahier des charges. Est-ce un problème ?",
+  "delais.p_4": "Non. C’est justement le rôle des deux premiers appels : comprendre votre activité, ce que le logiciel doit faire et pour qui. Vous n’avez rien à rédiger. Il suffit de nous montrer comment vous travaillez aujourd’hui.",
+  "creer.h2": "Créer un logiciel",
+  "creer.summary": "Pourquoi ne pas le faire moi-même avec Lovable ou Claude ?",
+  "creer.p": "Pour un prototype, c’est souvent une très bonne idée. Vous y voyez plus clair, et vous pouvez le montrer. Les difficultés arrivent quand de vrais clients ou vos équipes s’en servent tous les jours : comptes utilisateurs, paiements, données à protéger, bugs qui reviennent à chaque modification. C’est là qu’on intervient, en repartant de ce que vous avez déjà fait.",
+  "creer.summary_2": "J’ai déjà des maquettes ou un prototype : est-ce qu’on doit tout jeter ?",
+  "creer.p_2": "Surtout pas. Ce que vous avez préparé montre comment fonctionne votre activité, et ce que vous attendez à l’écran. On garde ce qui tient dans votre logique et vos écrans. On remplace ce qui est fragile en coulisses : sécurité des comptes, base de données, paiement.",
+  "creer.summary_3": "Mes équipes vont-elles vraiment l’utiliser ?",
+  "creer.p_3": "C’est notre première préoccupation. On conçoit les écrans avec vous, sur des cas concrets, avant de coder. Ils se comprennent dès la première connexion. Un logiciel que personne n’utilise est un logiciel raté, quel que soit son code.",
+  "creer.summary_4": "Peut-on récupérer les données de nos fichiers actuels ?",
+  "creer.p_4": "Oui. On reprend vos données existantes (tableurs, exports d’autres outils) au moment de la mise en ligne, après les avoir nettoyées avec vous.",
+  "ameliorer.h2": "Améliorer un produit existant",
+  "ameliorer.summary": "Allez-vous casser ce qui marche aujourd’hui ?",
+  "ameliorer.p": "Non. On avance un parcours après l’autre, sur votre produit en ligne, sans coupure de service. Chaque changement est validé avec vous, puis déployé progressivement, par vos développeurs si vous en avez, par nous sinon.",
+  "ameliorer.summary_2": "Pourquoi pas une grande refonte d’un seul coup ?",
+  "ameliorer.p_2": "Parce qu’on l’a déjà fait, et que ça a mal marché. On avait livré une refonte complète d’un bloc. L’équipe technique devait faire tourner le produit en même temps, et l’intégrer a pris beaucoup trop de temps. Depuis, on livre parcours par parcours. Chaque partie est mise en ligne avant de passer à la suivante, et vous voyez les effets dès les premières semaines.",
+  "ameliorer.summary_3": "Comment travaillez-vous avec notre équipe produit et nos développeurs ?",
+  "ameliorer.p_3": "Comme une extension de votre équipe. On partage les maquettes dans Figma, on se cale sur le rythme de vos sprints, et on livre à vos développeurs des écrans finis et des composants documentés, prêts à intégrer. Vos équipes restent maîtres de leur code.",
+  "ameliorer.summary_4": "Votre équipe avance déjà vite avec l’IA : qu’apportez-vous de plus ?",
+  "ameliorer.p_4": "L’IA accélère la production, pas les décisions. Quand on construit plus vite, les écrans incohérents et les parcours qui s’allongent s’accumulent aussi plus vite. On vous aide à décider quoi construire ou retirer, et à aller voir vos utilisateurs. Puis on pose un Design System, une bibliothèque d’éléments d’interface qui sert de référence à vos développeurs comme à leurs outils d’IA.",
+  "ameliorer.summary_5": "Faut-il tout refaire ?",
+  "ameliorer.p_5": "Rarement. On commence par le parcours qui vous coûte le plus : une démo qui bloque, une prise en main ratée, un écran qui génère du support. Puis on avance à votre rythme.",
+  "ameliorer.summary_6": "Comment saurons-nous que ça a marché ?",
+  "ameliorer.p_6": "Avant de démarrer, on choisit avec vous les indicateurs à faire bouger : activation des nouveaux comptes, démos qui aboutissent, tickets de support sur un parcours… On les suit avec vous après la mise en ligne.",
+  "ameliorer.summary_7": "Comment fonctionne l’abonnement Partenaires Produit ?",
+  "ameliorer.p_7": "Chaque mois, vous disposez d’un volume de travail selon la formule choisie, à partir de 1 900 € HT. Chaque demande est estimée en crédits avant de démarrer. Vous validez, on réalise, et rien n’est décompté avant que vous ayez validé le résultat. Vous pouvez arrêter chaque mois, et vous récupérez vos fichiers propres et documentés.",
+  "reprise.h2": "Reprendre un produit construit seul",
+  "reprise.summary": "Mon produit fait avec Lovable, Claude ou Supabase atteint ses limites. Pouvez-vous le reprendre ?",
+  "reprise.p": "Oui. On regarde ensemble ce qui tient dans votre produit, votre code et votre base de données. Le plus souvent, on repart ensuite sur une base solide, branchée à vos données existantes. Vos utilisateurs retrouvent leur compte et leur historique, sans coupure. Ensuite, on peut l’héberger et le maintenir.",
+  "reprise.summary_2": "Combien coûte une reprise ?",
+  "reprise.p_2": "Cela dépend de ce que fait votre produit. Les prix de création s’appliquent, en tenant compte de ce qu’on peut reprendre : dès 7 800 € HT pour une première version, autour de 15 000 € HT pour une application complète. Le prix exact est fixé après les deux premiers appels.",
+  "technique.h2": "Propriété, technique & sécurité",
+  "technique.summary": "Le code m’appartient-il ?",
+  "technique.p": "Oui, à 100 %. Le code, les données et les maquettes sont à vous dès que la mission est réglée. Pas d’abonnement par utilisateur, et rien qui vous enferme techniquement.",
+  "technique.summary_2": "Est-ce que je deviens dépendant de vous ?",
+  "technique.p_2": "Non. On utilise des technologies très répandues (React, TypeScript, PostgreSQL). Si vous recrutez un développeur demain, il peut reprendre la main sans repartir de zéro.",
+  "technique.summary_3": "Quelles technologies utilisez-vous ?",
+  "technique.p_3": "Des technologies web modernes, répandues et durables : Next.js et React, TypeScript, PostgreSQL ou Supabase, et Stripe pour les paiements. On les choisit selon votre projet, pour la rapidité, la sécurité et la facilité de reprise.",
+  "technique.summary_4": "Mes données et celles de mes clients sont-elles en sécurité ?",
+  "technique.p_4": "Oui. Les comptes sont sécurisés, les sauvegardes quotidiennes, et les paiements passent par Stripe. Les numéros de carte ne transitent jamais par votre logiciel. Avant de démarrer, on vous explique où et comment vos données sont hébergées.",
+  "technique.summary_5": "Combien coûte la maintenance une fois en ligne ?",
+  "technique.p_5": "À partir de 330 € HT par mois pour un logiciel, selon les technologies utilisées, et 90 € HT par mois pour un site internet. Cela couvre l’hébergement, les sauvegardes, la sécurité et les corrections. Elle n’est jamais imposée. <a href=\"/creer-un-logiciel/maintenance\">Voir l’hébergement et la maintenance</a>.",
+  "technique.summary_6": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+  "technique.p_6": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct.",
+  "studio.h2": "Travailler avec nous",
+  "studio.summary": "Agence ou freelance : que choisir ?",
+  "studio.p": "Un freelance coûte souvent moins cher, et il porte seul la stratégie, la conception, le code et la maintenance. Avec nous, vous travaillez en direct avec deux associés complémentaires : la stratégie et le métier d’un côté, la conception produit de l’autre. Tous les deux développent aussi. Personne entre nous.",
+  "studio.summary_2": "Où êtes-vous basés ?",
+  "studio.p_2": "À Lyon (Célestin) et à Paris (Jessy). On travaille à distance partout en Europe. Pour vos ateliers, on vous accueille dans nos salles de réunion à Lyon et à Paris, ou on vient chez vous. <a href=\"/agence\">Découvrir notre studio</a>.",
+  "studio.summary_3": "Pouvez-vous aussi créer notre site internet ou notre identité visuelle ?",
+  "studio.p_3": "Oui, en complément de votre logiciel. Un site internet sur mesure démarre à 1 500 € HT, et le branding (logo, identité visuelle) se fait sur devis. Notre cœur de métier reste votre logiciel.",
+  "studio.summary_4": "Vous n’êtes que deux : est-ce un risque pour mon projet ?",
+  "studio.p_4": "C’est pour ça qu’on limite le nombre de projets en parallèle : chaque client a vraiment notre attention. Quand un projet le demande (analyse des données d’usage, branding…), on travaille avec des partenaires de confiance, qu’on connaît et avec qui on a déjà collaboré. Et le code, les données et les fichiers sont à vous, sur des technologies très répandues. Votre produit ne dépend jamais de nous seuls.",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Une autre question ? Posez-la directement.",
+  "contact.p": "Montrez-nous où vous en êtes : une idée, des maquettes, votre façon de travailler ou votre produit en ligne. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte un logiciel sur mesure ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours coûte 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. Voir les tarifs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Avec l’IA, un logiciel sur mesure ne devrait-il pas coûter moins cher ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si, et c’est une bonne nouvelle. Les outils actuels, IA comprise, ont fait baisser le coût et le temps de développement. Un logiciel sur mesure n’est plus réservé aux grandes entreprises. C’est le bon moment pour se lancer. Ce qui fait la différence aujourd’hui, ce n’est plus le temps passé à coder. C’est de décider ce qu’il faut construire, et ce qu’il faut laisser de côté."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment se passe le paiement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un acompte au démarrage, puis le solde selon le calendrier écrit dans le devis. Les deux premiers appels sont gratuits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le prix peut-il augmenter en cours de route ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, pour les missions au forfait. Le prix et ce qu’on livre, écrits dans le devis, ne bougent pas. Si de nouvelles demandes arrivent pendant le projet, on les estime à part, et c’est vous qui décidez. Une application qui doit encaisser se construit par étapes. On part alors d’une estimation, et on valide chaque étape avec vous avant de la lancer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le Crédit d’Impôt Innovation peut-il financer mon logiciel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En partie, oui. merveilleUX est agréé CII. Si votre entreprise est une PME et que votre projet est innovant (un nouveau produit ou une nouvelle fonctionnalité), une partie de nos factures peut entrer dans votre CII. On vous fournit les documents nécessaires. Votre expert-comptable confirme l’éligibilité exacte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En combien de temps mon logiciel peut-il être prêt ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous recevez votre devis sous 48 h après le second appel. Les premières livraisons arrivent dans les 5 jours qui suivent sa validation. Comptez au moins 2 semaines pour un logiciel métier, et 4 semaines pour la première version d’une application à vendre en ligne. Ces délais dépendent aussi de la rapidité de vos retours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment se déroule un projet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "D’abord, un appel de 30 minutes avec Célestin, gratuit. Si on peut vous aider, un second appel avec Jessy et Célestin pour préciser vos besoins, puis votre devis. Après l’acompte, on vous montre les premiers écrans en quelques jours. Le logiciel avance ensuite étape par étape, jusqu’à sa mise en ligne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et si je ne signe pas après le premier appel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aucun problème. Vous repartez avec des pistes concrètes, qu’on travaille ensemble ou non. Et si on n’est pas les bons interlocuteurs, on vous le dit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Je n’ai pas de cahier des charges. Est-ce un problème ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. C’est justement le rôle des deux premiers appels : comprendre votre activité, ce que le logiciel doit faire et pour qui. Vous n’avez rien à rédiger. Il suffit de nous montrer comment vous travaillez aujourd’hui."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi ne pas le faire moi-même avec Lovable ou Claude ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pour un prototype, c’est souvent une très bonne idée. Vous y voyez plus clair, et vous pouvez le montrer. Les difficultés arrivent quand de vrais clients ou vos équipes s’en servent tous les jours : comptes utilisateurs, paiements, données à protéger, bugs qui reviennent à chaque modification. C’est là qu’on intervient, en repartant de ce que vous avez déjà fait."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "J’ai déjà des maquettes ou un prototype : est-ce qu’on doit tout jeter ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Surtout pas. Ce que vous avez préparé montre comment fonctionne votre activité, et ce que vous attendez à l’écran. On garde ce qui tient dans votre logique et vos écrans. On remplace ce qui est fragile en coulisses : sécurité des comptes, base de données, paiement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mes équipes vont-elles vraiment l’utiliser ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C’est notre première préoccupation. On conçoit les écrans avec vous, sur des cas concrets, avant de coder. Ils se comprennent dès la première connexion. Un logiciel que personne n’utilise est un logiciel raté, quel que soit son code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on récupérer les données de nos fichiers actuels ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. On reprend vos données existantes (tableurs, exports d’autres outils) au moment de la mise en ligne, après les avoir nettoyées avec vous."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Allez-vous casser ce qui marche aujourd’hui ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. On avance un parcours après l’autre, sur votre produit en ligne, sans coupure de service. Chaque changement est validé avec vous, puis déployé progressivement, par vos développeurs si vous en avez, par nous sinon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi pas une grande refonte d’un seul coup ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parce qu’on l’a déjà fait, et que ça a mal marché. On avait livré une refonte complète d’un bloc. L’équipe technique devait faire tourner le produit en même temps, et l’intégrer a pris beaucoup trop de temps. Depuis, on livre parcours par parcours. Chaque partie est mise en ligne avant de passer à la suivante, et vous voyez les effets dès les premières semaines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment travaillez-vous avec notre équipe produit et nos développeurs ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comme une extension de votre équipe. On partage les maquettes dans Figma, on se cale sur le rythme de vos sprints, et on livre à vos développeurs des écrans finis et des composants documentés, prêts à intégrer. Vos équipes restent maîtres de leur code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Votre équipe avance déjà vite avec l’IA : qu’apportez-vous de plus ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L’IA accélère la production, pas les décisions. Quand on construit plus vite, les écrans incohérents et les parcours qui s’allongent s’accumulent aussi plus vite. On vous aide à décider quoi construire ou retirer, et à aller voir vos utilisateurs. Puis on pose un Design System, une bibliothèque d’éléments d’interface qui sert de référence à vos développeurs comme à leurs outils d’IA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il tout refaire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rarement. On commence par le parcours qui vous coûte le plus : une démo qui bloque, une prise en main ratée, un écran qui génère du support. Puis on avance à votre rythme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment saurons-nous que ça a marché ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Avant de démarrer, on choisit avec vous les indicateurs à faire bouger : activation des nouveaux comptes, démos qui aboutissent, tickets de support sur un parcours… On les suit avec vous après la mise en ligne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment fonctionne l’abonnement Partenaires Produit ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chaque mois, vous disposez d’un volume de travail selon la formule choisie, à partir de 1 900 € HT. Chaque demande est estimée en crédits avant de démarrer. Vous validez, on réalise, et rien n’est décompté avant que vous ayez validé le résultat. Vous pouvez arrêter chaque mois, et vous récupérez vos fichiers propres et documentés."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mon produit fait avec Lovable, Claude ou Supabase atteint ses limites. Pouvez-vous le reprendre ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. On regarde ensemble ce qui tient dans votre produit, votre code et votre base de données. Le plus souvent, on repart ensuite sur une base solide, branchée à vos données existantes. Vos utilisateurs retrouvent leur compte et leur historique, sans coupure. Ensuite, on peut l’héberger et le maintenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien coûte une reprise ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cela dépend de ce que fait votre produit. Les prix de création s’appliquent, en tenant compte de ce qu’on peut reprendre : dès 7 800 € HT pour une première version, autour de 15 000 € HT pour une application complète. Le prix exact est fixé après les deux premiers appels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le code m’appartient-il ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, à 100 %. Le code, les données et les maquettes sont à vous dès que la mission est réglée. Pas d’abonnement par utilisateur, et rien qui vous enferme techniquement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-ce que je deviens dépendant de vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. On utilise des technologies très répandues (React, TypeScript, PostgreSQL). Si vous recrutez un développeur demain, il peut reprendre la main sans repartir de zéro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles technologies utilisez-vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Des technologies web modernes, répandues et durables : Next.js et React, TypeScript, PostgreSQL ou Supabase, et Stripe pour les paiements. On les choisit selon votre projet, pour la rapidité, la sécurité et la facilité de reprise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mes données et celles de mes clients sont-elles en sécurité ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les comptes sont sécurisés, les sauvegardes quotidiennes, et les paiements passent par Stripe. Les numéros de carte ne transitent jamais par votre logiciel. Avant de démarrer, on vous explique où et comment vos données sont hébergées."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien coûte la maintenance une fois en ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "À partir de 330 € HT par mois pour un logiciel, selon les technologies utilisées, et 90 € HT par mois pour un site internet. Cela couvre l’hébergement, les sauvegardes, la sécurité et les corrections. Elle n’est jamais imposée. Voir l’hébergement et la maintenance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Agence ou freelance : que choisir ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un freelance coûte souvent moins cher, et il porte seul la stratégie, la conception, le code et la maintenance. Avec nous, vous travaillez en direct avec deux associés complémentaires : la stratégie et le métier d’un côté, la conception produit de l’autre. Tous les deux développent aussi. Personne entre nous."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Où êtes-vous basés ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "À Lyon (Célestin) et à Paris (Jessy). On travaille à distance partout en Europe. Pour vos ateliers, on vous accueille dans nos salles de réunion à Lyon et à Paris, ou on vient chez vous. Découvrir notre studio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pouvez-vous aussi créer notre site internet ou notre identité visuelle ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, en complément de votre logiciel. Un site internet sur mesure démarre à 1 500 € HT, et le branding (logo, identité visuelle) se fait sur devis. Notre cœur de métier reste votre logiciel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vous n’êtes que deux : est-ce un risque pour mon projet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C’est pour ça qu’on limite le nombre de projets en parallèle : chaque client a vraiment notre attention. Quand un projet le demande (analyse des données d’usage, branding…), on travaille avec des partenaires de confiance, qu’on connaît et avec qui on a déjà collaboré. Et le code, les données et les fichiers sont à vous, sur des technologies très répandues. Votre produit ne dépend jamais de nous seuls."
+          }
+        }
+      ]
+    }
+  ]
+}

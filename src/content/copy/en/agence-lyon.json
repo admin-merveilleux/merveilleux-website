@@ -1,0 +1,192 @@
+{
+  "meta.title": "Custom software development studio in Lyon | merveilleUX",
+  "meta.description": "Custom software design and development in Lyon. You work directly with Célestin Lebéhot, partner at merveilleUX. Set prices, from €1,500 excl. VAT.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/agence\">Our studio</a> / <span>Studio in Lyon</span>",
+  "s1.span": "Studio in Lyon",
+  "s1.h1": "Custom software design and development <span class=\"serif\">in Lyon.</span>",
+  "s1.p": "merveilleUX is two partners. In Lyon, Célestin follows you from the first call to launch. Jessy joins you for the design workshops. Nobody between you and your software.",
+  "s1.a_t": "Book 30 minutes",
+  "s1.li": "From €1,500 excl. VAT",
+  "s1.li_2": "Quote within 48 h",
+  "s1.li_3": "First deliveries within 5 days",
+  "s1.li_4": "You own 100% of the code",
+  "s2.p": "They trusted us",
+  "s2.img@alt": "ADEMOVA",
+  "s2.img@alt_2": "Geolid",
+  "s2.img@alt_3": "Social Box",
+  "s2.span": "Katech",
+  "s2.a_t": "See our work",
+  "s3.span": "<b>01</b> · What we do in Lyon",
+  "s3.h2": "Two ways to work together.",
+  "s3.span_2": "Build custom software",
+  "s3.p": "For business owners and founders in the Lyon area, without a tech team. An idea, the way you work or an app made with Lovable or Claude becomes real software. You know the price before we start.",
+  "s3.p_2": "Business software from €3,900 excl. VAT",
+  "s3.a_t": "Build software",
+  "s3.span_3": "Improve an existing product",
+  "s3.p_3": "For companies whose product is already live, even if you built it yourself. More sales, better adoption, new features shipped faster. Alongside your tech team, or in its place if you don’t have one.",
+  "s3.p_4": "Single-journey audit €990 excl. VAT",
+  "s3.a_t_2": "Improve a product",
+  "s3.p_5": "We’re also in <a href=\"/agence-paris\">Paris</a>. See <a href=\"/realisations\">our work</a> and <a href=\"/tarifs\">our pricing</a>.",
+  "nous-rencontrer.figcaption": "To supply: photo of the Mitwit room in Lyon, or a static map of both rooms<code>assets/salle-lyon.webp</code>",
+  "nous-rencontrer.span": "Who you meet, and where",
+  "nous-rencontrer.h2": "We host your workshops, at Bellecour or Part-Dieu.",
+  "nous-rencontrer.img@alt": "Célestin Lebéhot",
+  "nous-rencontrer.strong": "Célestin Lebéhot",
+  "nous-rencontrer.span_2": "Based in Lyon · first call and project follow-up",
+  "nous-rencontrer.img@alt_2": "Jessy Nankou",
+  "nous-rencontrer.strong_2": "Jessy Nankou",
+  "nous-rencontrer.span_3": "Comes from Paris for the design workshops",
+  "nous-rencontrer.p": "For the important moments (scoping, workshops with your teams, mockup reviews), we book a meeting room at Mitwit, wherever is easiest for you:",
+  "nous-rencontrer.strong_3": "Bellecour:",
+  "nous-rencontrer.span_t": "8 place Antonin Poncet, Lyon 2",
+  "nous-rencontrer.sup": "e",
+  "nous-rencontrer.span_t_2": ". Bellecour metro (lines A and D).",
+  "nous-rencontrer.a_t": "Directions",
+  "nous-rencontrer.strong_4": "Part-Dieu:",
+  "nous-rencontrer.span_t_3": "27 rue Maurice Flandin, Lyon 3",
+  "nous-rencontrer.sup_2": "e",
+  "nous-rencontrer.span_t_4": ", a short walk from Part-Dieu station.",
+  "nous-rencontrer.a_t_2": "Directions",
+  "nous-rencontrer.p_2": "Or we come to your offices, if that’s easier. The rest of the time, we work remotely.",
+  "faq.span": "<b>02</b> · FAQ",
+  "faq.h2": "Working with a studio in Lyon.",
+  "faq.summary": "Do I need to be in Lyon to work with you?",
+  "faq.p": "No. Most of the work happens remotely, and we work with clients across France and Europe. Being in Lyon just makes it easy to meet for the important moments.",
+  "faq.summary_2": "Do you come to our offices, in and around Lyon?",
+  "faq.p_2": "Yes. For a workshop, Célestin comes to your offices in Lyon and the metropolitan area. Jessy also travels for the design workshops. Elsewhere in Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), we discuss it on the first call.",
+  "faq.summary_3": "How much does custom software cost in Lyon?",
+  "faq.p_t": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, ",
+  "faq.strong": "business software from €3,900 excl. VAT",
+  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "faq.a_t": "See all pricing",
+  "faq.summary_4": "Can we also work with Jessy, who’s in Paris?",
+  "faq.p_3": "Yes. Jessy designs your software’s screens. He joins the second call by video, then comes to Lyon to run the design workshops with your teams. You work with both of us, whatever your city.",
+  "faq.summary_5": "Our project is confidential. Will you sign an NDA?",
+  "faq.p_4": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time.",
+  "faq.p_t_3": "Other questions?",
+  "faq.a_t_2": "See all FAQs",
+  "contact.span": "30 minutes with Célestin · By video or in Lyon",
+  "contact.h2": "Let’s meet in Lyon.",
+  "contact.p": "Show us where you are: an idea, mockups, a prototype, the way you work or your product. In 30 minutes, we’ll tell you honestly what we would simplify first. By video, or over a coffee in Lyon.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video or in Lyon · No commitment",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.merveilleux.design/en/lyon#agence",
+          "name": "merveilleUX, studio in Lyon",
+          "url": "https://www.merveilleux.design/en/lyon",
+          "description": "Custom software design and development in Lyon.",
+          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "priceRange": "from €1,500 excl. VAT",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "8 place Antonin Poncet",
+            "addressLocality": "Lyon",
+            "postalCode": "69002",
+            "addressCountry": "FR"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Lyon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Auvergne-Rhône-Alpes"
+            }
+          ],
+          "employee": {
+            "@type": "Person",
+            "name": "Célestin Lebéhot",
+            "sameAs": "https://www.linkedin.com/in/celestin-lebehot/"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "merveilleUX",
+            "url": "https://www.merveilleux.design/"
+          },
+          "location": [
+            {
+              "@type": "Place",
+              "name": "Mitwit Bellecour",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "8 place Antonin Poncet",
+                "addressLocality": "Lyon",
+                "postalCode": "69002",
+                "addressCountry": "FR"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Mitwit Part-Dieu",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "27 rue Maurice Flandin",
+                "addressLocality": "Lyon",
+                "postalCode": "69003",
+                "addressCountry": "FR"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need to be in Lyon to work with you?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Most of the work happens remotely, and we work with clients across France and Europe. Being in Lyon just makes it easy to meet for the important moments."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you come to our offices, in and around Lyon?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For a workshop, Célestin comes to your offices in Lyon and the metropolitan area. Jessy also travels for the design workshops. Elsewhere in Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), we discuss it on the first call."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does custom software cost in Lyon?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can we also work with Jessy, who’s in Paris?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Jessy designs your software’s screens. He joins the second call by video, then comes to Lyon to run the design workshops with your teams. You work with both of us, whatever your city."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Our project is confidential. Will you sign an NDA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
