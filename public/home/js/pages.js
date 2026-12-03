@@ -1,5 +1,17 @@
 /* Pages de contenu : onglets de la page Tarifs, étapes du formulaire Contact. */
 (() => {
+  /*
+   * Rubrique qui intéresse le visiteur (« creer » ou « ameliorer »), pour ouvrir le bon onglet
+   * sur l'accueil et les tarifs. Gardée dans le navigateur le temps de la visite seulement
+   * (sessionStorage), jamais envoyée au serveur ni aux statistiques : pas de consentement à demander.
+   */
+  const PATH = 'mx-path';
+  const savePath = (v) => { try { sessionStorage.setItem(PATH, v); } catch {} };
+  const savedPath = () => { try { return sessionStorage.getItem(PATH); } catch { return null; } };
+  const page = document.querySelector('main[data-page]')?.dataset.page || '';
+  if (page.startsWith('creer-un-logiciel')) savePath('creer');
+  if (page.startsWith('ameliorer-un-produit')) savePath('ameliorer');
+
   // Tarifs : Créer un logiciel / Améliorer un produit
   const tabs = document.querySelectorAll('.price-switch [data-tab]');
   if (tabs.length) {
@@ -9,8 +21,9 @@
       panels.forEach((p) => { p.hidden = p.dataset.panel !== name; });
       if (updateHash) history.replaceState(null, '', '#' + name);
     };
-    tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab, true)));
-    const fromHash = () => (location.hash === '#ameliorer' ? 'ameliorer' : 'creer');
+    tabs.forEach((t) => t.addEventListener('click', () => { show(t.dataset.tab, true); savePath(t.dataset.tab); }));
+    // Le lien (#ameliorer) passe en premier, puis la rubrique visitée, sinon « Créer ».
+    const fromHash = () => (location.hash === '#ameliorer' ? 'ameliorer' : location.hash === '#creer' ? 'creer' : savedPath() === 'ameliorer' ? 'ameliorer' : 'creer');
     show(fromHash(), false);
     addEventListener('hashchange', () => { if (['#creer', '#ameliorer'].includes(location.hash)) show(fromHash(), false); });
   }

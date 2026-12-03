@@ -1,4 +1,5 @@
 import React from 'react'
+import { fontClasses } from '@/components/site/fonts'
 import './blog.css'
 import { SiteFooter, SiteNav, siteStyles } from '@/components/site/SiteChrome'
 
@@ -9,14 +10,8 @@ export const metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" data-theme="dark">
+    <html lang="fr" data-theme="dark" className={fontClasses}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
         {siteStyles.map((s) => (
           <link key={s} rel="stylesheet" href={`/home/css/${s}.css`} />
         ))}

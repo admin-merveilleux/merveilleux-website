@@ -41,8 +41,14 @@
     t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
     document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
   });
+  // Rubrique visitée pendant la visite (voir pages.js) : on ouvre « J'ai déjà un produit » si c'est elle.
+  const PATH = 'mx-path';
+  const savePath = (v) => { try { sessionStorage.setItem(PATH, v); } catch {} };
+  let saved; try { saved = sessionStorage.getItem(PATH); } catch {}
+  const produit = tabs.find(t => t.id === 't-produit');
+  if (saved === 'ameliorer' && produit) select(produit);
   tabs.forEach((t, i) => {
-    t.addEventListener('click', () => select(t));
+    t.addEventListener('click', () => { select(t); savePath(t.id === 't-produit' ? 'ameliorer' : 'creer'); });
     t.addEventListener('keydown', e => {
       if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
       const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
