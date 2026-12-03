@@ -616,3 +616,22 @@
 .pg .contact-error a { text-decoration: underline; text-underline-offset: 3px; }
 .pg .contact-submit:disabled { opacity: .45; cursor: not-allowed; }
 @media (max-width: 480px) { .pg .slot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Réservation compacte : calendrier à gauche, horaires à droite, tout visible sur un écran d'ordinateur */
+@media (min-width: 1100px) {
+  .pg .booking.booking { padding: 0; }
+  .pg .contact-form-box { padding: var(--sp-28) var(--sp-32); }
+  .pg .contact-steps { margin-bottom: var(--sp-24); }
+  .pg .booking-back { margin: 0 0 var(--sp-16); }
+  .pg .booking > .form-label { margin: 0 0 var(--sp-16); }
+  .pg .booking-pick { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--sp-24); align-items: start; margin-bottom: var(--sp-16); }
+  .pg .booking-pick .cal { margin-bottom: 0; }
+  .pg .cal-head { margin-bottom: var(--sp-8); }
+  .pg .cal-nav { width: 30px; height: 30px; }
+  .pg .cal-day { aspect-ratio: auto; height: 36px; font-size: var(--fs-13); border-radius: var(--r-sm, 8px); }
+  .pg .booking-times { display: flex; flex-direction: column; min-height: 0; }
+  .pg .booking-times .cal-day-label { margin: 0 0 var(--sp-8); }
+  .pg .booking-times .slot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-6); margin: 0; max-height: 340px; overflow-y: auto; padding-right: 2px; }
+  .pg .booking-times .slot { padding: var(--sp-8) var(--sp-10); font-size: var(--fs-13); }
+  .pg .booking .contact-submit { height: 46px; }
+}

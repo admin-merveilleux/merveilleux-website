@@ -78,6 +78,7 @@
           data-empty="{{booking.empty@data}}">
           <button type="button" class="booking-back" data-booking-back><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg> {{booking.back}}</button>
           <p class="form-label" data-slot-title>{{step2.p}}</p>
+          <div class="booking-pick">
           <div class="cal" data-cal aria-live="polite">
             <div class="cal-head">
               <button type="button" class="cal-nav cal-prev" aria-label="{{booking.prev@aria-label}}" data-cal-prev><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
@@ -87,8 +88,11 @@
             <div class="cal-dow" aria-hidden="true"><span>{{booking.dow_1}}</span><span>{{booking.dow_2}}</span><span>{{booking.dow_3}}</span><span>{{booking.dow_4}}</span><span>{{booking.dow_5}}</span><span>{{booking.dow_6}}</span><span>{{booking.dow_7}}</span></div>
             <div class="cal-grid" data-cal-grid></div>
           </div>
-          <p class="form-label cal-day-label" data-day-label></p>
-          <div class="slot-grid" data-slots></div>
+          <div class="booking-times">
+            <p class="form-label cal-day-label" data-day-label></p>
+            <div class="slot-grid" data-slots></div>
+          </div>
+          </div>
           <p class="contact-error" data-booking-error role="alert" hidden></p>
           <button type="button" class="btn btn--primary contact-submit" data-booking-confirm disabled>{{booking.confirm@data}}</button>
           <p class="contact-note">{{step1.p}}</p>
