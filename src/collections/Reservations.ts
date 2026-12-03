@@ -13,7 +13,7 @@ export const Reservations: CollectionConfig = {
   admin: {
     group: 'Réservations',
     useAsTitle: 'name',
-    defaultColumns: ['startAt', 'name', 'email', 'company', 'meetLink'],
+    defaultColumns: ['startAt', 'host', 'name', 'email', 'company', 'meetLink'],
     description: 'Rendez-vous pris depuis la page Contact du site.',
   },
   defaultSort: '-startAt',
@@ -40,6 +40,7 @@ export const Reservations: CollectionConfig = {
         { name: 'email', type: 'email', label: 'E-mail', required: true, admin: { width: '50%' } },
       ],
     },
+    { name: 'host', type: 'text', label: 'Rendez-vous avec', admin: { readOnly: true, description: 'Identifiant de la personne (celestin, jessy…).' } },
     { name: 'company', type: 'text', label: 'Entreprise ou produit' },
     {
       type: 'row',

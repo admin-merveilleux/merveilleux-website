@@ -17,13 +17,13 @@ import { Authors } from '@/collections/Authors'
 import { Services } from '@/collections/Services'
 import { CaseStudies } from '@/collections/CaseStudies'
 import { ArticleCTAs } from '@/collections/ArticleCTAs'
+import { BookingHosts } from '@/collections/BookingHosts'
 import { Reservations } from '@/collections/Reservations'
 
 // Globals
 import { SiteSettings } from '@/globals/SiteSettings'
 import { Navigation } from '@/globals/Navigation'
 import { Footer } from '@/globals/Footer'
-import { BookingSettings } from '@/globals/BookingSettings'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -64,6 +64,7 @@ export default buildConfig({
     ArticleCTAs,
     Services,
     CaseStudies,
+    BookingHosts,
     Reservations,
   ],
 
@@ -71,7 +72,6 @@ export default buildConfig({
     SiteSettings,
     Navigation,
     Footer,
-    BookingSettings,
   ],
 
   editor: lexicalEditor(),

@@ -4,6 +4,7 @@ import config from '@payload-config'
 import { getPayload } from 'payload'
 
 import { createEvent, notifyHost } from '@/lib/booking/google'
+import { UnknownHostError } from '@/lib/booking/hosts'
 import { getBookingConfig } from '@/lib/booking/settings'
 import { invalidateAvailability, resolveSlot } from '@/lib/booking/slots'
 
@@ -42,6 +43,7 @@ export async function POST(request: Request) {
   // Champ piège : un humain ne le remplit jamais. On répond « ok » pour ne rien révéler.
   if (clean(body.website, 200)) return NextResponse.json({ ok: true })
 
+  const host = clean(body.host, 40)
   const date = clean(body.date, 10)
   const time = clean(body.time, 5)
   const name = oneLine(body.name, 120)
@@ -51,7 +53,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    const cfg = await getBookingConfig()
+    const cfg = await getBookingConfig(host)
     const slot = await resolveSlot(cfg, date, time)
     if (!slot) {
       invalidateAvailability()
@@ -118,6 +120,7 @@ export async function POST(request: Request) {
           message,
           meetLink: event.meetLink ?? undefined,
           googleEventId: event.id,
+          host: host || 'celestin',
         },
       })
     } catch (error) {
@@ -131,6 +134,7 @@ export async function POST(request: Request) {
       meetLink: event.meetLink ?? null,
     })
   } catch (error) {
+    if (error instanceof UnknownHostError) return NextResponse.json({ error: 'unknown_host' }, { status: 404 })
     console.error('[booking] réservation impossible', error instanceof Error ? error.message : error)
     return NextResponse.json({ error: 'unavailable' }, { status: 503 })
   }

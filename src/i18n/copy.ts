@@ -37,6 +37,20 @@ type Copy = Record<string, unknown>
 const readJson = (file: string): Copy | undefined =>
   existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as Copy) : undefined
 
+/**
+ * Pages d'une même famille (ex. rdv/celestin, rdv/jessy) : un seul gabarit (templates/rdv.html)
+ * et une copy commune (copy/<lang>/rdv.json), complétée par la copy propre à chaque page.
+ */
+const familyOf = (id: string) => (id.startsWith('rdv/') ? 'rdv' : undefined)
+
+/** Copy d'un dossier : celle de la famille, puis celle de la page elle-même. */
+function readCopy(dir: string, id: string): Copy | undefined {
+  const family = familyOf(id)
+  const shared = family ? readJson(path.join(COPY, dir, `${family}.json`)) : undefined
+  const own = readJson(path.join(COPY, dir, `${id}.json`))
+  return shared || own ? { ...shared, ...own } : undefined
+}
+
 /** Une page existe sur un marché si sa copy existe dans la langue de ce marché. */
 export const hasPage = (id: string, market: MarketId) =>
   id in routes && existsSync(path.join(COPY, markets[market].lang, `${id}.json`))
@@ -57,15 +71,15 @@ function localizeDeep(v: unknown, market: MarketId, page: string, swaps: Map<str
 
 export function loadCopy(id: string, market: MarketId): Copy {
   const { lang } = markets[market]
-  const fr = readJson(path.join(COPY, 'fr', `${id}.json`)) ?? {}
-  const own = lang === 'fr' ? fr : (readJson(path.join(COPY, lang, `${id}.json`)) ?? {})
-  const local = readJson(path.join(COPY, '_markets', market, `${id}.json`)) ?? {}
+  const fr = readCopy('fr', id) ?? {}
+  const own = lang === 'fr' ? fr : (readCopy(lang, id) ?? {})
+  const local = readCopy(path.join('_markets', market), id) ?? {}
   if (lang !== 'fr' && process.env.NODE_ENV !== 'production') {
     const missing = Object.keys(fr).filter((k) => !(k in own))
     if (missing.length) console.warn(`[copy] ${lang}/${id}.json : ${missing.length} texte(s) manquant(s), repli sur le français :`, missing.slice(0, 5))
   }
   const orig = { ...fr, ...own }
-  const remote = markets[market].remote ? (readJson(path.join(COPY, '_remote', lang, `${id}.json`)) ?? {}) : {}
+  const remote = markets[market].remote ? (readCopy(path.join('_remote', lang), id) ?? {}) : {}
   if (!needsLocalizing(market) && !Object.keys(local).length && !Object.keys(remote).length) return orig
   const base = { ...orig, ...remote }
   // Les textes réécrits (marchés lointains, marché) remplacent aussi leur double dans le JSON-LD (questions de FAQ).
@@ -150,7 +164,7 @@ export function renderTemplate(name: string, market: MarketId, page: string = na
     '$geo.data': () => geoData(page),
     '$market': () => market,
   }
-  const html = readFileSync(path.join(TEMPLATES, `${name}.html`), 'utf8').replace(/\{\{([^}$]+)\}\}/g, (_, key: string) => {
+  const html = readFileSync(path.join(TEMPLATES, `${familyOf(name) ?? name}.html`), 'utf8').replace(/\{\{([^}$]+)\}\}/g, (_, key: string) => {
     const value = copy[key]
     if (typeof value !== 'string') {
       if (process.env.NODE_ENV !== 'production') console.warn(`[copy] clé absente : ${name} → ${key}`)
@@ -183,4 +197,10 @@ export function pageMetadata(id: string, market: MarketId): Metadata {
     // Pages à partager par lien (ex. /rdv) : hors des moteurs de recherche.
     ...(copy['meta.noindex'] === true ? { robots: { index: false, follow: false } } : {}),
   }
+}
+
+/** Icônes SVG partagées (définies dans le gabarit de navigation), pour les pages sans en-tête. */
+export function renderSprite(): string {
+  const nav = readFileSync(path.join(TEMPLATES, '_nav.html'), 'utf8')
+  return nav.match(/<svg[^>]*aria-hidden="true">[\s\S]*?<\/svg>/)?.[0] ?? ''
 }

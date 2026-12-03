@@ -166,7 +166,7 @@
       prev.disabled = true; next.disabled = true;
       updateConfirm();
       try {
-        const res = await fetch('/api/booking/slots', { cache: 'no-store' });
+        const res = await fetch('/api/booking/slots' + (T.host ? '?host=' + encodeURIComponent(T.host) : ''), { cache: 'no-store' });
         if (!res.ok) throw new Error('slots');
         const payload = await res.json();
         days = payload.days;
@@ -222,7 +222,7 @@
         const res = await fetch('/api/booking/create', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ ...data, date: picked, time }),
+          body: JSON.stringify({ ...data, host: T.host || '', date: picked, time }),
         });
         if (res.ok) {
           step3.querySelector('[data-confirm-when]').textContent = fill(T.when, { day: fmtDay(picked), time: fmtTime(time) });

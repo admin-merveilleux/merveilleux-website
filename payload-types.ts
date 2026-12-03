@@ -62,16 +62,16 @@ export type SupportedTimezones =
   | 'Pacific/Fiji';
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "LexicalNodes_31CD0CD5".
+ * via the `definition` "LexicalNodes_5E529696".
  */
-export type LexicalNodes_31CD0CD5 =
+export type LexicalNodes_5E529696 =
   | SerializedTextNode
   | SerializedTabNode
   | SerializedLineBreakNode
-  | SerializedParagraphNode<LexicalNodes_31CD0CD5>
+  | SerializedParagraphNode<LexicalNodes_5E529696>
   | SerializedHorizontalRuleNode
   | SerializedUploadNode<'media'>
-  | SerializedQuoteNode<LexicalNodes_31CD0CD5>
+  | SerializedQuoteNode<LexicalNodes_5E529696>
   | SerializedRelationshipNode<
       | 'users'
       | 'pages'
@@ -82,30 +82,31 @@ export type LexicalNodes_31CD0CD5 =
       | 'article-ctas'
       | 'services'
       | 'case-studies'
+      | 'booking-hosts'
       | 'reservations'
       | 'payload-kv'
       | 'payload-locked-documents'
       | 'payload-preferences'
       | 'payload-migrations'
     >
-  | SerializedAutoLinkNode<LexicalNodes_31CD0CD5, LexicalLinkFields>
-  | SerializedLinkNode<LexicalNodes_31CD0CD5, LexicalLinkFields>
-  | SerializedListNode<LexicalNodes_31CD0CD5>
-  | SerializedListItemNode<LexicalNodes_31CD0CD5>
-  | SerializedHeadingNode<LexicalNodes_31CD0CD5>;
+  | SerializedAutoLinkNode<LexicalNodes_5E529696, LexicalLinkFields>
+  | SerializedLinkNode<LexicalNodes_5E529696, LexicalLinkFields>
+  | SerializedListNode<LexicalNodes_5E529696>
+  | SerializedListItemNode<LexicalNodes_5E529696>
+  | SerializedHeadingNode<LexicalNodes_5E529696>;
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "LexicalNodes_318B38B0".
+ * via the `definition` "LexicalNodes_20C959C8".
  */
-export type LexicalNodes_318B38B0 =
+export type LexicalNodes_20C959C8 =
   | SerializedTextNode
   | SerializedTabNode
   | SerializedLineBreakNode
-  | SerializedParagraphNode<LexicalNodes_318B38B0>
+  | SerializedParagraphNode<LexicalNodes_20C959C8>
   | SerializedHorizontalRuleNode
-  | SerializedHeadingNode<LexicalNodes_318B38B0, 'h2' | 'h3' | 'h4'>
+  | SerializedHeadingNode<LexicalNodes_20C959C8, 'h2' | 'h3' | 'h4'>
   | SerializedUploadNode<'media'>
-  | SerializedQuoteNode<LexicalNodes_318B38B0>
+  | SerializedQuoteNode<LexicalNodes_20C959C8>
   | SerializedRelationshipNode<
       | 'users'
       | 'pages'
@@ -116,16 +117,17 @@ export type LexicalNodes_318B38B0 =
       | 'article-ctas'
       | 'services'
       | 'case-studies'
+      | 'booking-hosts'
       | 'reservations'
       | 'payload-kv'
       | 'payload-locked-documents'
       | 'payload-preferences'
       | 'payload-migrations'
     >
-  | SerializedAutoLinkNode<LexicalNodes_318B38B0, LexicalLinkFields>
-  | SerializedLinkNode<LexicalNodes_318B38B0, LexicalLinkFields>
-  | SerializedListNode<LexicalNodes_318B38B0>
-  | SerializedListItemNode<LexicalNodes_318B38B0>;
+  | SerializedAutoLinkNode<LexicalNodes_20C959C8, LexicalLinkFields>
+  | SerializedLinkNode<LexicalNodes_20C959C8, LexicalLinkFields>
+  | SerializedListNode<LexicalNodes_20C959C8>
+  | SerializedListItemNode<LexicalNodes_20C959C8>;
 /**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "LexicalNodes_3DE324E4".
@@ -155,6 +157,7 @@ export interface Config {
     'article-ctas': ArticleCta;
     services: Service;
     'case-studies': CaseStudy;
+    'booking-hosts': BookingHost;
     reservations: Reservation;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -174,6 +177,7 @@ export interface Config {
     'article-ctas': ArticleCtasSelect<false> | ArticleCtasSelect<true>;
     services: ServicesSelect<false> | ServicesSelect<true>;
     'case-studies': CaseStudiesSelect<false> | CaseStudiesSelect<true>;
+    'booking-hosts': BookingHostsSelect<false> | BookingHostsSelect<true>;
     reservations: ReservationsSelect<false> | ReservationsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -189,13 +193,11 @@ export interface Config {
     'site-settings': SiteSetting;
     navigation: Navigation;
     footer: Footer;
-    'booking-settings': BookingSetting;
   };
   globalsSelect: {
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
     navigation: NavigationSelect<false> | NavigationSelect<true>;
     footer: FooterSelect<false> | FooterSelect<true>;
-    'booking-settings': BookingSettingsSelect<false> | BookingSettingsSelect<true>;
   };
   locale: 'fr' | 'en';
   widgets: {
@@ -362,7 +364,7 @@ export interface Page {
     ctaLabel?: string | null;
     ctaLink?: string | null;
   };
-  content?: LexicalRichText<LexicalNodes_31CD0CD5> | null;
+  content?: LexicalRichText<LexicalNodes_5E529696> | null;
   meta?: {
     title?: string | null;
     description?: string | null;
@@ -419,7 +421,7 @@ export interface Article {
   intro?: string | null;
   mainImage?: (number | null) | Media;
   altImage?: string | null;
-  content?: LexicalRichText<LexicalNodes_318B38B0> | null;
+  content?: LexicalRichText<LexicalNodes_20C959C8> | null;
   /**
    * Si aucun article n’est sélectionné, la sélection automatique par tags/catégorie prendra le relais.
    */
@@ -570,7 +572,7 @@ export interface Service {
   shortDescription?: string | null;
   icon?: (number | null) | Media;
   heroImage?: (number | null) | Media;
-  content?: LexicalRichText<LexicalNodes_31CD0CD5> | null;
+  content?: LexicalRichText<LexicalNodes_5E529696> | null;
   benefits?:
     | {
         title: string;
@@ -627,9 +629,9 @@ export interface CaseStudy {
         id?: string | null;
       }[]
     | null;
-  challenge?: LexicalRichText<LexicalNodes_31CD0CD5> | null;
-  solution?: LexicalRichText<LexicalNodes_31CD0CD5> | null;
-  results?: LexicalRichText<LexicalNodes_31CD0CD5> | null;
+  challenge?: LexicalRichText<LexicalNodes_5E529696> | null;
+  solution?: LexicalRichText<LexicalNodes_5E529696> | null;
+  results?: LexicalRichText<LexicalNodes_5E529696> | null;
   testimonialQuote?: string | null;
   testimonialAuthor?: string | null;
   testimonialRole?: string | null;
@@ -660,6 +662,65 @@ export interface CaseStudy {
   createdAt: string;
 }
 /**
+ * Horaires et durée des rendez-vous proposés, pour chaque personne. Les indisponibilités (vacances, réunions…) se gèrent directement dans Google Agenda : tout événement « Occupé » retire les créneaux concernés.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "booking-hosts".
+ */
+export interface BookingHost {
+  id: number;
+  name: string;
+  /**
+   * Le lien à partager est /rdv/<identifiant>. Une page existe pour « celestin » et « jessy » ; une nouvelle personne demande aussi sa page sur le site.
+   */
+  slug: string;
+  /**
+   * Adresse Google Workspace. Le compte de service du site agit au nom de cette personne : ses événements « Occupé » bloquent les créneaux, et elle reçoit un e-mail à chaque rendez-vous.
+   */
+  calendarOwner: string;
+  /**
+   * Décoche pour fermer la page.
+   */
+  active?: boolean | null;
+  /**
+   * Ex. 30 pour des rendez-vous d’une demi-heure.
+   */
+  slotMinutes: number;
+  /**
+   * Pas de réservation à moins de X heures.
+   */
+  minNoticeHours?: number | null;
+  /**
+   * Jusqu’à combien de jours à l’avance.
+   */
+  horizonDays?: number | null;
+  /**
+   * Format HH:MM, heure de Paris.
+   */
+  dayStart: string;
+  /**
+   * Le dernier rendez-vous se termine à cette heure.
+   */
+  dayEnd: string;
+  monday?: boolean | null;
+  tuesday?: boolean | null;
+  wednesday?: boolean | null;
+  thursday?: boolean | null;
+  friday?: boolean | null;
+  saturday?: boolean | null;
+  sunday?: boolean | null;
+  createdBy?: {
+    relationTo: 'users';
+    value: number | User;
+  } | null;
+  updatedBy?: {
+    relationTo: 'users';
+    value: number | User;
+  } | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * Rendez-vous pris depuis la page Contact du site.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -671,6 +732,10 @@ export interface Reservation {
   endAt: string;
   name: string;
   email: string;
+  /**
+   * Identifiant de la personne (celestin, jessy…).
+   */
+  host?: string | null;
   company?: string | null;
   situation?: string | null;
   budget?: string | null;
@@ -751,6 +816,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'case-studies';
         value: number | CaseStudy;
+      } | null)
+    | ({
+        relationTo: 'booking-hosts';
+        value: number | BookingHost;
       } | null)
     | ({
         relationTo: 'reservations';
@@ -1145,6 +1214,32 @@ export interface CaseStudiesSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "booking-hosts_select".
+ */
+export interface BookingHostsSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  calendarOwner?: T;
+  active?: T;
+  slotMinutes?: T;
+  minNoticeHours?: T;
+  horizonDays?: T;
+  dayStart?: T;
+  dayEnd?: T;
+  monday?: T;
+  tuesday?: T;
+  wednesday?: T;
+  thursday?: T;
+  friday?: T;
+  saturday?: T;
+  sunday?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "reservations_select".
  */
 export interface ReservationsSelect<T extends boolean = true> {
@@ -1152,6 +1247,7 @@ export interface ReservationsSelect<T extends boolean = true> {
   endAt?: T;
   name?: T;
   email?: T;
+  host?: T;
   company?: T;
   situation?: T;
   budget?: T;
@@ -1307,57 +1403,6 @@ export interface Footer {
   createdAt?: string | null;
 }
 /**
- * Horaires et durée des rendez-vous proposés sur le site. Les indisponibilités (vacances, réunions…) se gèrent directement dans Google Agenda : tout événement « Occupé » retire les créneaux concernés.
- *
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "booking-settings".
- */
-export interface BookingSetting {
-  id: number;
-  /**
-   * Ex. 30 pour des rendez-vous d’une demi-heure.
-   */
-  slotMinutes: number;
-  hostName?: string | null;
-  /**
-   * Format HH:MM, heure de Paris.
-   */
-  dayStart: string;
-  /**
-   * Le dernier rendez-vous se termine à cette heure.
-   */
-  dayEnd: string;
-  monday?: boolean | null;
-  tuesday?: boolean | null;
-  wednesday?: boolean | null;
-  thursday?: boolean | null;
-  friday?: boolean | null;
-  saturday?: boolean | null;
-  sunday?: boolean | null;
-  /**
-   * Pas de réservation à moins de X heures.
-   */
-  minNoticeHours?: number | null;
-  /**
-   * Jusqu’à combien de jours à l’avance.
-   */
-  horizonDays?: number | null;
-  /**
-   * Adresse Google Workspace. Le compte de service du site agit au nom de cette personne : ses événements « Occupé » bloquent les créneaux.
-   */
-  calendarOwner?: string | null;
-  createdBy?: {
-    relationTo: 'users';
-    value: number | User;
-  } | null;
-  updatedBy?: {
-    relationTo: 'users';
-    value: number | User;
-  } | null;
-  updatedAt?: string | null;
-  createdAt?: string | null;
-}
-/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "site-settings_select".
  */
@@ -1432,31 +1477,6 @@ export interface FooterSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "booking-settings_select".
- */
-export interface BookingSettingsSelect<T extends boolean = true> {
-  slotMinutes?: T;
-  hostName?: T;
-  dayStart?: T;
-  dayEnd?: T;
-  monday?: T;
-  tuesday?: T;
-  wednesday?: T;
-  thursday?: T;
-  friday?: T;
-  saturday?: T;
-  sunday?: T;
-  minNoticeHours?: T;
-  horizonDays?: T;
-  calendarOwner?: T;
-  createdBy?: T;
-  updatedBy?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  globalType?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "welcome_widget".
  */
 export interface WelcomeWidget {
@@ -1493,6 +1513,7 @@ export interface CollectionQueryWidget {
       | 'article-ctas'
       | 'services'
       | 'case-studies'
+      | 'booking-hosts'
       | 'reservations';
     where?:
       | {
@@ -1527,6 +1548,7 @@ export interface ActivityWidget {
           | 'article-ctas'
           | 'services'
           | 'case-studies'
+          | 'booking-hosts'
           | 'reservations'
         )[]
       | null;

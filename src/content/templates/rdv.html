@@ -5,12 +5,13 @@
         <h1>{{s1.h1}}</h1>
         <p class="contact-lead">{{s1.p}}</p>
         <div class="contact-host rdv-host">
-          <img src="/home/assets/celestin.png" alt="{{s1.img@alt}}" />
+          <img src="{{host.img@src}}" alt="{{s1.img@alt}}" />
           <div><strong>{{s1.strong}}</strong><span>{{s1.span_2}}</span></div>
         </div>
       </div>
       <div class="contact-form-box rdv-box">
         <div id="step2" class="booking" data-flow="slot-first"
+          data-host="{{host.id@data}}"
           data-locale="{{booking.locale@data}}"
           data-time="{{booking.time@data}}"
           data-title-n="{{booking.title_n@data}}"
@@ -55,10 +56,6 @@
               <input type="email" name="email" class="text-input" placeholder="{{form.email@placeholder}}" aria-label="{{form.email@aria-label}}" autocomplete="email" required />
             </div>
             <input type="text" name="company" class="text-input" placeholder="{{form.company@placeholder}}" aria-label="{{form.company@aria-label}}" />
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="r-msg">{{form.message}}</label>
-            <textarea id="r-msg" name="message" class="text-input" rows="3" placeholder="{{form.message@placeholder}}"></textarea>
           </div>
           <div class="hp" aria-hidden="true"><label>{{booking.hp}} <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
           <button type="submit" class="btn btn--primary contact-submit">{{booking.submit@data}}</button>

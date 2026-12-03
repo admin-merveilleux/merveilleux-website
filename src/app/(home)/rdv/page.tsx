@@ -1,9 +1,6 @@
-import { ContentPage, contentMetadata } from '@/components/site/ContentPage'
+import { redirect } from 'next/navigation'
 
-const slug = 'rdv'
-
-export const generateMetadata = () => contentMetadata(slug)
-
+/** /rdv seul : le lien historique mène à Célestin. */
 export default function Page() {
-  return <ContentPage slug={slug} />
+  redirect('/rdv/celestin')
 }
