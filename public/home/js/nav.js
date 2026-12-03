@@ -59,7 +59,10 @@
   const current = bar.dataset.market;
   const KEY = 'mx-market';
   let data; try { data = JSON.parse(bar.dataset.geo); } catch { return; }
-  const remember = (m) => { try { localStorage.setItem(KEY, m); } catch {} document.cookie = `${KEY}=${m};path=/;max-age=31536000;samesite=lax`; };
+  // Choix d'interface gardé dans le navigateur seulement (rien n'est envoyé au serveur) : exempté de consentement.
+  const remember = (m) => { try { localStorage.setItem(KEY, m); } catch {} };
+  // Ancien cookie (versions précédentes du site) : on l'efface.
+  if (document.cookie.includes(KEY + '=')) document.cookie = `${KEY}=;path=/;max-age=0`;
   // Un choix explicite (bandeau, sélecteur de langue ou de pays) est retenu et n'est plus jamais contredit.
   document.querySelectorAll('[data-market]').forEach((a) => a.tagName === 'A' && a.addEventListener('click', () => remember(a.dataset.market)));
   let chosen; try { chosen = localStorage.getItem(KEY); } catch {}

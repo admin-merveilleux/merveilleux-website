@@ -44,8 +44,8 @@
   --danger: #E5333F;
 
   /* Typographie */
-  --sans: "Plus Jakarta Sans", Helvetica, Arial, sans-serif;
-  --serif: "Instrument Serif", Georgia, serif;
+  --sans: var(--font-sans, "Plus Jakarta Sans"), Helvetica, Arial, sans-serif;
+  --serif: var(--font-serif, "Instrument Serif"), Georgia, serif;
   --icon-stroke: 1.7;  /* trait des icônes Lucide — la charte annonçait 1,6 : à confirmer */
 }
 

@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server'
 import config from '@payload-config'
 import { getPayload } from 'payload'
 
-import { createEvent } from '@/lib/booking/google'
+import { createEvent, notifyHost } from '@/lib/booking/google'
 import { getBookingConfig } from '@/lib/booking/settings'
 import { invalidateAvailability, resolveSlot } from '@/lib/booking/slots'
 
@@ -83,6 +83,23 @@ export async function POST(request: Request) {
       attendee: { email, displayName: name },
     })
     invalidateAvailability()
+
+    // Mail à l'associé. Un échec (autorisation Gmail manquante, etc.) ne doit pas annuler la réservation.
+    try {
+      await notifyHost(cfg, {
+        name,
+        email,
+        company,
+        situation,
+        budget,
+        message,
+        start: slot.start,
+        meetLink: event.meetLink,
+        eventLink: event.htmlLink,
+      })
+    } catch (error) {
+      console.error('[booking] mail à l’associé non envoyé', error instanceof Error ? error.message : error)
+    }
 
     // Trace dans le back-office. Un échec ici ne doit pas annuler un rendez-vous déjà créé.
     try {
