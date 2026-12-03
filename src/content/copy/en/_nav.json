@@ -1,0 +1,20 @@
+{
+  "s1.nav@aria-label": "Main navigation",
+  "s1.a@aria-label": "merveilleUX — home",
+  "nav-links.a": "Build software",
+  "nav-links.a_2": "Improve a product",
+  "nav-links.a_3": "Our work",
+  "nav-links.a_4": "Pricing",
+  "nav-links.a_5": "Our studio",
+  "nav-links.a_6": "Client portal",
+  "nav-links.p": "Product studio · Lyon, Paris & remote",
+  "s1.a": "Client portal",
+  "s1.a_2": "Book 30 min",
+  "s1.button@aria-label": "Open menu",
+  "nav.lang@aria-label": "Change language",
+  "nav.button@data-label-close": "Close menu",
+  "geo.region@aria-label": "Site version for your country",
+  "geo.text": "Are you {place}?",
+  "geo.cta": "See our prices and terms {place}",
+  "geo.stay": "Stay here"
+}

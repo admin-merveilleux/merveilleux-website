@@ -1,0 +1,168 @@
+{
+  "meta.title": "Design System agency: build one for your SaaS | merveilleUX",
+  "meta.description": "A Design System so your developers, and their AI tools, ship consistent screens faster. Designed with your team, ready to build. Set price, most between €2,500 and €8,000 excl. VAT.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>Design System</span>",
+  "s1.span": "Improve a product · Design System",
+  "s1.h1": "A Design System so your product <span class=\"serif\">stays simple as it grows.</span>",
+  "s1.p": "Without a shared base, every new feature adds its own buttons, colours and rules. A Design System is the library of your product’s interface components, with rules for using them. We build it so your developers, and the AI tools they use, ship consistent screens faster.",
+  "s1.a_t": "Book my 30 minutes",
+  "s1.a": "See pricing",
+  "s1.li": "Single-journey audit €990 excl. VAT",
+  "s1.li_2": "Quote within 48 h",
+  "s1.li_3": "First deliveries within 5 days",
+  "s1.li_4": "No downtime",
+  "s1.p_2": "At Katech and Social Box, a Design System delivered to the developers.",
+  "s2.span": "<b>01</b> · What you’re going through",
+  "s2.h2": "Sound familiar?",
+  "s2.h3": "Ten versions of the same button",
+  "s2.p": "Each screen was built its own way, often in a rush and for good reasons. The product loses a little consistency with every update. AI tools make it happen even faster, as each developer generates their own variant.",
+  "s2.blockquote": "“We have three different blues, and nobody knows which one is right.”",
+  "s2.h3_2": "Developers who improvise",
+  "s2.p_2": "Without clear rules, your tech team makes interface choices case by case.",
+  "s2.h3_3": "New features that keep getting slower",
+  "s2.p_3": "Each feature means redrawing components that already exist elsewhere.",
+  "s3.span": "<b>02</b> · Our approach",
+  "s3.h2": "A useful Design System, not a luxury library.",
+  "s3.p": "We start from the components your product really uses (buttons, fields, tables…) and from how your team codes. The Design System should save you time from the very next feature. It also acts as a guardrail for your developers’ AI tools. It’s not a side project.",
+  "s3.h3": "What we do first",
+  "s3.li": "An inventory of the components actually in use",
+  "s3.li_2": "Colours, typography and usage rules",
+  "s3.li_3": "Ready-to-build components, documented for your developers and their AI tools",
+  "s3.h3_2": "What we leave aside",
+  "s3.li_4": "“Just in case” components nobody uses",
+  "s3.li_5": "Encyclopaedic documentation nobody reads",
+  "s3.li_6": "Migrating the whole product at once",
+  "s4.span": "<b>03</b> · How it works",
+  "s4.h2": "A Design System you can use from your next feature.",
+  "s4.strong": "30-min call",
+  "s4.span_2": "We look at your product",
+  "s4.strong_2": "Inventory",
+  "s4.span_3": "The components actually in use",
+  "s4.strong_3": "First deliveries",
+  "s4.span_4": "Within 5 days",
+  "s4.strong_4": "Implementation",
+  "s4.span_5": "In your new screens first",
+  "s4.strong_5": "The rest follows",
+  "s4.span_6": "Step by step",
+  "s5.span": "<b>04</b> · Real example",
+  "s5.h2": "Design Systems delivered to our clients’ developers.",
+  "s5.img@alt": "Screens of Propale, Katech’s SaaS, built from the Design System designed by merveilleUX",
+  "s5.span_2": "New SaaS · Design System & UI kit",
+  "s5.h3": "Katech",
+  "s5.p": "Katech’s developers were building Propale in parallel. We delivered a Design System and a UI kit: mockups of every interface component. They had all the information they needed to build without guessing.",
+  "s5.img@alt_2": "Extract from Social Box’s Design System, in light and dark themes",
+  "s5.span_3": "Live product · Navigation & Design System",
+  "s5.h3_2": "Social Box",
+  "s5.p_2": "We reworked the navigation and created a complete Design System, in light and dark. Their developers rely on a shared component library.",
+  "s5.blockquote": "“After specifying the product’s key features, they greatly simplified the platform’s user journey, favouring simple actions and clean screens. They gave our development teams all the information needed to plan and correctly build the mockups they had created.”",
+  "s5.strong": "Ahmed Kanté",
+  "s5.span_4": "CEO, Katech",
+  "s5.span_5": "Rating given: 4.8 / 5 · our own end-of-project survey",
+  "s6.span": "What it costs",
+  "s6.h2": "A set-price Design System, ready to build.",
+  "s6.p": "Creating a Design System is usually a set-price project. To keep it alive with your team afterwards, the Product Partners subscription takes over, with no commitment.",
+  "s6.a_t": "See all pricing",
+  "s6.a": "Key journey audit",
+  "s6.strong": "€990 excl. VAT",
+  "s6.span_2": "One-off set-price project <em class=\"price-tag\">Most common here</em>",
+  "s6.strong_2": "€2,500 to €8,000 excl. VAT",
+  "s6.span_3": "Product Partners subscription",
+  "s6.strong_3": "from €1,900 excl. VAT / month",
+  "faq.span": "<b>05</b> · FAQ",
+  "faq.h2": "What people often ask us.",
+  "faq.a_t": "All questions",
+  "faq.summary": "How much does a Design System cost?",
+  "faq.p_t": "It’s usually a set-price project, most between €2,500 and €8,000 excl. VAT depending on the size of the product. To evolve it with your team afterwards, the Product Partners subscription starts at €1,900 excl. VAT per month.",
+  "faq.a_t_2": "See pricing",
+  "faq.summary_2": "With AI, do we still need a Design System?",
+  "faq.p": "More than ever. Your developers generate screens in minutes. Without shared rules, each one produces their own variant. The Design System gives your team, and their AI tools, the same components and the same rules. The product stays consistent.",
+  "faq.summary_3": "Is the Design System delivered in Figma or in code?",
+  "faq.p_2": "Both are possible. A Figma library for design and, depending on your product’s tech stack, components ready to build.",
+  "faq.summary_4": "Can we roll it out gradually?",
+  "faq.p_3": "Yes. We apply it first to new screens and priority journeys. The rest follows, step by step.",
+  "faq.summary_5": "How long does it take?",
+  "faq.p_4": "You get first deliveries within 5 days of approving the quote. A first foundation is usable within a few weeks, with the colours, typography and most-used components. The rest grows with each new feature.",
+  "faq.summary_6": "Our product is confidential. Will you sign an NDA?",
+  "faq.p_5": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time.",
+  "s8.span": "<b>06</b> · Your other needs",
+  "s8.h2": "Not quite your situation?",
+  "s8.h3": "SaaS UX redesign",
+  "s8.p": "Your interface hasn’t kept up with your product’s growth. We rework it one journey at a time, without breaking everything.",
+  "s8.span_t": "See",
+  "s8.h3_2": "Simplify onboarding",
+  "s8.p_2": "Your new customers get lost and use only a fraction of the product.",
+  "s8.span_t_2": "See",
+  "s8.h3_3": "Win the demo",
+  "s8.p_3": "Your sales reps avoid some screens in front of prospects.",
+  "s8.span_t_3": "See",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Show us your product and its ten versions of the same button.",
+  "contact.p": "Show us your product on a screen share: the journey that blocks, the demo that stalls, what costs you support. In 30 minutes, we’ll tell you honestly what we would simplify first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "contact.span_t": "No product live yet?",
+  "contact.a_t_2": "See Build software",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a Design System cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It’s usually a set-price project, most between €2,500 and €8,000 excl. VAT depending on the size of the product. To evolve it with your team afterwards, the Product Partners subscription starts at €1,900 excl. VAT per month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "With AI, do we still need a Design System?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "More than ever. Your developers generate screens in minutes. Without shared rules, each one produces their own variant. The Design System gives your team, and their AI tools, the same components and the same rules. The product stays consistent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the Design System delivered in Figma or in code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are possible. A Figma library for design and, depending on your product’s tech stack, components ready to build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we roll it out gradually?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We apply it first to new screens and priority journeys. The rest follows, step by step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You get first deliveries within 5 days of approving the quote. A first foundation is usable within a few weeks, with the colours, typography and most-used components. The rest grows with each new feature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Our product is confidential. Will you sign an NDA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,20 +1,20 @@
-import { readFileSync } from 'node:fs'
-import path from 'node:path'
 import Script from 'next/script'
+import { renderTemplate } from '@/i18n/copy'
+import { defaultMarket, type MarketId } from '@/i18n/markets'
 
-const read = (f: string) => readFileSync(path.join(process.cwd(), 'src/components/site', f), 'utf8')
+type ChromeProps = { market?: MarketId; page?: string }
 
-export function SiteNav() {
+export function SiteNav({ market = defaultMarket, page = 'home' }: ChromeProps) {
   return (
     <>
-      <div dangerouslySetInnerHTML={{ __html: read('nav.html') }} />
+      <div dangerouslySetInnerHTML={{ __html: renderTemplate('_nav', market, page) }} />
       <Script src="/home/js/nav.js" strategy="afterInteractive" />
     </>
   )
 }
 
-export function SiteFooter() {
-  return <div dangerouslySetInnerHTML={{ __html: read('footer.html') }} />
+export function SiteFooter({ market = defaultMarket, page = 'home' }: ChromeProps) {
+  return <div dangerouslySetInnerHTML={{ __html: renderTemplate('_footer', market, page) }} />
 }
 
 export const siteStyles = ['tokens', 'base', 'components', 'site', 'home-v2', 'pages']

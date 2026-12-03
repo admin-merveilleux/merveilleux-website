@@ -1,0 +1,161 @@
+{
+  "meta.title": "Replace Excel with custom software | merveilleUX",
+  "meta.description": "Are your teams losing hours in Excel files that have become fragile? We design and build simple internal software, at a set price, that you own.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/creer-un-logiciel\">Build software</a> / <span>Replace an Excel file</span>",
+  "s1.span": "Build software · Replace an Excel file",
+  "s1.h1": "Replace the Excel file <span class=\"serif\">that costs your teams hours.</span>",
+  "s1.p": "Your quotes, schedules or client follow-up rely on a spreadsheet that has grown too big, on paper or on emails. They served you well. We replace them with simple software, in the browser, that does what your teams need. Nothing more.",
+  "s1.a_t": "Book my 30 minutes",
+  "s1.a": "See pricing",
+  "s1.li": "Business software from €3,900 excl. VAT",
+  "s1.li_2": "Quote within 48 h",
+  "s1.li_3": "First deliveries within 5 days",
+  "s1.li_4": "You own 100% of the code",
+  "s2.span": "<b>01</b> · Where you are now",
+  "s2.h2": "Sound familiar?",
+  "s2.h3": "No visibility",
+  "s2.p": "Where does this case, this order, this quote stand? Only one person really knows. When they’re away, everything stops.",
+  "s2.blockquote": "“To know where a case stands, you have to ask Sophie.”",
+  "s2.h3_2": "Re-typing everywhere",
+  "s2.p_2": "The same information is copied into three files. One copying mistake, and an order or an invoice goes out wrong.",
+  "s2.h3_3": "A file no one dares to touch",
+  "s2.p_3": "One broken formula, one wrong version sent by email, and the whole team works on the wrong numbers.",
+  "s3.span": "<b>02</b> · Our approach",
+  "s3.h2": "We don’t copy your Excel file into software.",
+  "s3.p": "Copying every tab as it is means keeping the same problems. We do the opposite. We find the two or three tasks that cost you the most hours each week. Then we build the software around them.",
+  "s3.h3": "What we build first",
+  "s3.li": "Tasks repeated every day: data entry, reminders, calculations",
+  "s3.li_2": "A clear dashboard showing where each case stands",
+  "s3.li_3": "Who sees what, and who can change it",
+  "s3.h3_2": "What we leave out",
+  "s3.li_4": "The “just in case” tabs no one opens",
+  "s3.li_5": "Complex automations, until the need is proven",
+  "s3.li_6": "Exports for anything and everything",
+  "s4.span": "<b>03</b> · How it works",
+  "s4.h2": "From your file to your software, in as little as 2 weeks.",
+  "s4.strong": "30-min call",
+  "s4.span_2": "We look at your files together",
+  "s4.strong_2": "Second call",
+  "s4.span_3": "Quote within 48 h",
+  "s4.strong_3": "First deliveries",
+  "s4.span_4": "Within 5 days",
+  "s4.strong_4": "Launch",
+  "s4.span_5": "Your data brought over",
+  "s4.strong_5": "Maintenance",
+  "s4.span_6": "No minimum term",
+  "s5.span": "<b>04</b> · Real example",
+  "s5.h2": "We did it for ourselves first.",
+  "s5.figcaption": "To be provided: screenshot of the merveilleUX client portal<code>assets/espace-client.webp</code>",
+  "s5.span_2": "Internal software · Replacing Excel",
+  "s5.h3": "Zero Excel, zero re-typing in our internal tools",
+  "s5.p": "We had our Excel files too. To replace them, we designed and built our <em>merveilleUX client portal</em> and our internal accounting tool.",
+  "s5.span_3": "What changed",
+  "s5.span_4": "Excel spreadsheets to track our clients and finances",
+  "s5.span_5": "monthly re-typing between our tools",
+  "s5.span_6": "single place to find every case",
+  "s6.span": "What it costs",
+  "s6.h2": "A price in writing, before we start.",
+  "s6.p": "The price depends mostly on the number of steps and rules to bring over, not on the number of tabs. You get it in writing with the quote. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s6.a_t": "See all pricing",
+  "s6.span_2": "Prototype to test the idea",
+  "s6.strong": "€1,500 excl. VAT",
+  "s6.span_3": "Business software to replace your file",
+  "s6.strong_2": "from €3,900 excl. VAT",
+  "s6.span_4": "Hosting & maintenance",
+  "s6.strong_3": "from €330 excl. VAT / month",
+  "s7.span": "<b>05</b> · FAQ",
+  "s7.h2": "What people often ask us.",
+  "s7.a_t": "All questions",
+  "s7.summary": "How much does it cost to replace an Excel file?",
+  "s7.p_t": "Business software starts at €3,900 excl. VAT, at a set price. The price depends mostly on the number of steps and rules to bring over, not on the number of tabs. To test the idea before you commit, a prototype starts at €1,500 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s7.a_t_2": "See pricing",
+  "s7.summary_2": "How soon will the software be ready?",
+  "s7.p": "Allow 2 weeks or more for a first piece of business software. You get your quote within 48 h of the second call. First deliveries arrive within 5 days of approving it. The exact timeline is written in the quote. It also depends on how quickly you give feedback.",
+  "s7.summary_3": "Can we bring over the data from our current files?",
+  "s7.p_2": "Yes. We import your existing data at launch, after cleaning it up with you.",
+  "s7.summary_4": "Will my teams need training?",
+  "s7.p_3": "We design the screens so they make sense from the first login. Usually, a short walkthrough is enough.",
+  "s7.summary_5": "What if our needs change?",
+  "s7.p_4": "The software changes with you. Small improvements are included in the maintenance subscription. Bigger ones get a set price before we start. And since you own the code, another developer can take it over too.",
+  "s7.summary_6": "Can France’s Innovation Tax Credit (CII) fund part of the project?",
+  "s7.p_5": "Partly, yes, because merveilleUX is CII-approved. If your company is a French SME and your project is innovative, part of our invoices can count towards your CII. A new tool or a new feature can count as innovative. We provide the documents you need. Your accountant confirms exact eligibility.",
+  "s8.span": "<b>06</b> · Other needs",
+  "s8.h2": "Not quite your situation?",
+  "s8.h3": "Business software",
+  "s8.p": "Off-the-shelf software is too rigid, or your homemade tool has become hard to change.",
+  "s8.span_t": "See",
+  "s8.h3_2": "Sell online",
+  "s8.p_2": "You want to turn your know-how into a service your customers pay for online.",
+  "s8.span_t_2": "See",
+  "s8.h3_3": "Hosting & maintenance",
+  "s8.p_3": "Your software stays online, backed up and up to date, without you having to deal with it.",
+  "s8.span_t_3": "See",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Show us the file that’s costing you time.",
+  "contact.p": "Show us your file, your forms or your email threads. In 30 minutes, we’ll tell you honestly what we would simplify first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does it cost to replace an Excel file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Business software starts at €3,900 excl. VAT, at a set price. The price depends mostly on the number of steps and rules to bring over, not on the number of tabs. To test the idea before you commit, a prototype starts at €1,500 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon will the software be ready?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Allow 2 weeks or more for a first piece of business software. You get your quote within 48 h of the second call. First deliveries arrive within 5 days of approving it. The exact timeline is written in the quote. It also depends on how quickly you give feedback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we bring over the data from our current files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We import your existing data at launch, after cleaning it up with you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my teams need training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We design the screens so they make sense from the first login. Usually, a short walkthrough is enough."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if our needs change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The software changes with you. Small improvements are included in the maintenance subscription. Bigger ones get a set price before we start. And since you own the code, another developer can take it over too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can France’s Innovation Tax Credit (CII) fund part of the project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partly, yes, because merveilleUX is CII-approved. If your company is a French SME and your project is innovative, part of our invoices can count towards your CII. A new tool or a new feature can count as innovative. We provide the documents you need. Your accountant confirms exact eligibility."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "meta.title": "Custom software development studio in Paris | merveilleUX",
+  "meta.description": "Custom software design and development in Paris. You work directly with Jessy Nankou, partner at merveilleUX. Set prices, from €1,500 excl. VAT.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/agence\">Our studio</a> / <span>Studio in Paris</span>",
+  "s1.span": "Studio in Paris",
+  "s1.h1": "Custom software design and development <span class=\"serif\">in Paris.</span>",
+  "s1.p": "merveilleUX is two partners. In Paris, Jessy runs the workshops and designs your software with you. Célestin leads the first call by video and follows the project. Nobody between you and your software.",
+  "s1.a_t": "Book 30 minutes",
+  "s1.li": "From €1,500 excl. VAT",
+  "s1.li_2": "Quote within 48 h",
+  "s1.li_3": "First deliveries within 5 days",
+  "s1.li_4": "You own 100% of the code",
+  "s2.p": "They trusted us",
+  "s2.img@alt": "ADEMOVA",
+  "s2.img@alt_2": "Geolid",
+  "s2.img@alt_3": "Social Box",
+  "s2.span": "Katech",
+  "s2.a_t": "See our work",
+  "s3.span": "<b>01</b> · What we do in Paris",
+  "s3.h2": "Two ways to work together.",
+  "s3.span_2": "Build custom software",
+  "s3.p": "For business owners and founders in the Paris region, without a tech team. An idea, the way you work or an app made with Lovable or Claude becomes real software. You know the price before we start.",
+  "s3.p_2": "Business software from €3,900 excl. VAT",
+  "s3.a_t": "Build software",
+  "s3.span_3": "Improve an existing product",
+  "s3.p_3": "For companies whose product is already live, even if you built it yourself. More sales, better adoption, new features shipped faster. Alongside your tech team, or in its place if you don’t have one.",
+  "s3.p_4": "Single-journey audit €990 excl. VAT",
+  "s3.a_t_2": "Improve a product",
+  "s3.p_5": "We’re also in <a href=\"/agence-lyon\">Lyon</a>. See <a href=\"/realisations\">our work</a> and <a href=\"/tarifs\">our pricing</a>.",
+  "nous-rencontrer.figcaption": "To supply: photo of a Mitwit room in Paris<code>assets/salle-paris.webp</code>",
+  "nous-rencontrer.span": "Who you meet, and where",
+  "nous-rencontrer.h2": "We host your workshops, close to you in Paris.",
+  "nous-rencontrer.img@alt": "Jessy Nankou",
+  "nous-rencontrer.strong": "Jessy Nankou",
+  "nous-rencontrer.span_2": "Based in Paris · workshops and design",
+  "nous-rencontrer.img@alt_2": "Célestin Lebéhot",
+  "nous-rencontrer.strong_2": "Célestin Lebéhot",
+  "nous-rencontrer.span_3": "First call by video and project follow-up",
+  "nous-rencontrer.p": "For the important moments (scoping, workshops with your teams, mockup reviews), we book a meeting room in the Mitwit space closest to you. There are spaces in the 3rd, 8th, 9th, 10th, 11th, 12th, 14th, 15th and 17th arrondissements. Or we come to your offices, if that’s easier. The rest of the time, we work remotely.",
+  "faq.span": "<b>02</b> · FAQ",
+  "faq.h2": "Working with a studio in Paris.",
+  "faq.summary": "Do I need to be in Paris to work with you?",
+  "faq.p": "No. Most of the work happens remotely, and we work with clients across France and Europe. Being in Paris just makes it easy to meet for the important moments.",
+  "faq.summary_2": "Where do workshops take place in Paris?",
+  "faq.p_2": "In the Mitwit space closest to you, or directly at your offices, in Paris and the Île-de-France region. Jessy runs them, on site.",
+  "faq.summary_3": "How much does custom software cost in Paris?",
+  "faq.p_t": "No Paris pricing, the same prices everywhere. A clickable prototype costs €1,500 excl. VAT, ",
+  "faq.strong": "business software from €3,900 excl. VAT",
+  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "faq.a_t": "See all pricing",
+  "faq.summary_4": "Why is the first call with Célestin, who’s in Lyon?",
+  "faq.p_3": "Célestin leads every first call, by video. He gets to know your business and checks with you what will pay off most. If we can help, the second call is with Jessy. He then follows you in Paris, for the workshops and the design.",
+  "faq.summary_5": "Our project is confidential. Will you sign an NDA?",
+  "faq.p_4": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time.",
+  "faq.p_t_3": "Other questions?",
+  "faq.a_t_2": "See all FAQs",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Let’s meet in Paris.",
+  "contact.p": "Show us where you are: an idea, mockups, a prototype, the way you work or your product. In 30 minutes, we’ll tell you honestly what we would simplify first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, who will follow you in Paris, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.merveilleux.design/en/paris#agence",
+          "name": "merveilleUX, studio in Paris",
+          "url": "https://www.merveilleux.design/en/paris",
+          "description": "Custom software design and development in Paris.",
+          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "priceRange": "from €1,500 excl. VAT",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Paris",
+            "addressCountry": "FR"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Paris"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Île-de-France"
+            }
+          ],
+          "employee": {
+            "@type": "Person",
+            "name": "Jessy Nankou",
+            "sameAs": "https://www.linkedin.com/in/jessy-nankou/"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "merveilleUX",
+            "url": "https://www.merveilleux.design/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need to be in Paris to work with you?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Most of the work happens remotely, and we work with clients across France and Europe. Being in Paris just makes it easy to meet for the important moments."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do workshops take place in Paris?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In the Mitwit space closest to you, or directly at your offices, in Paris and the Île-de-France region. Jessy runs them, on site."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does custom software cost in Paris?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No Paris pricing, the same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why is the first call with Célestin, who’s in Lyon?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Célestin leads every first call, by video. He gets to know your business and checks with you what will pay off most. If we can help, the second call is with Jessy. He then follows you in Paris, for the workshops and the design."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Our project is confidential. Will you sign an NDA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

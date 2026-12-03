@@ -1,0 +1,187 @@
+{
+  "meta.title": "Agence de refonte UX pour SaaS, par étapes et sans coupure | merveilleUX",
+  "meta.description": "Refonte UX de votre SaaS parcours par parcours, avec votre équipe technique ou à sa place, sans couper le service. Chez Geolid, le module repensé est devenu un argument de vente. Audit d’un parcours à 990 € HT.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/ameliorer-un-produit\">Améliorer un produit</a> / <span>Refonte UX</span>",
+  "s1.span": "Améliorer un produit · Refonte UX",
+  "s1.h1": "Refondre l’expérience de votre SaaS, <span class=\"serif\">sans tout casser.</span>",
+  "s1.p": "Votre produit tourne et vos clients s’en servent. Mais son interface n’a pas suivi vos ambitions. On retravaille son UX, c’est-à-dire la façon dont vos clients l’utilisent, parcours par parcours. Avec votre équipe technique, ou à sa place si vous n’en avez pas. Votre produit reste en ligne pendant ce temps.",
+  "s1.a_t": "Réserver mes 30 minutes",
+  "s1.a": "Voir les tarifs",
+  "s1.li": "Audit d’un parcours 990 € HT",
+  "s1.li_2": "Devis sous 48 h",
+  "s1.li_3": "Premières livraisons sous 5 jours",
+  "s1.li_4": "Sans coupure de service",
+  "s1.p_t": "Chez Geolid, le module refondu est devenu un argument de vente.",
+  "s1.a_t_2": "Voir le cas",
+  "s2.span": "<b>01</b> · Ce que vous vivez",
+  "s2.h2": "Vous vous reconnaissez ?",
+  "s2.h3": "Un produit qui a empilé les écrans",
+  "s2.p": "Chaque nouvelle fonctionnalité a trouvé sa place là où il en restait. C’était logique sur le moment. Aujourd’hui, vos clients et vos nouvelles recrues ont du mal à s’y retrouver.",
+  "s2.blockquote": "« Chaque nouveau client nous demande où se trouve tel réglage. »",
+  "s2.h3_2": "La peur de la grande refonte",
+  "s2.p_2": "Tout refaire d’un coup, c’est six mois sans nouveautés et des clients perturbés.",
+  "s2.h3_3": "Des retours clients qui se répètent",
+  "s2.p_3": "« C’est compliqué », « je ne trouve pas ». Votre support répond à des questions que l’interface pourrait régler.",
+  "s3.span": "<b>02</b> · Notre approche",
+  "s3.h2": "Pas juste une nouvelle peau. On vise l’usage.",
+  "s3.p": "Une refonte qui se contente de « faire beau » ne change rien aux chiffres. On regarde d’abord comment vos clients utilisent vraiment le produit. Puis on choisit avec vous les parcours qui comptent, comme l’activation, l’usage régulier ou la montée en gamme. On les reprend un par un, avec un indicateur pour chacun.",
+  "s3.h3": "Ce qu’on fait d’abord",
+  "s3.li": "L’audit des parcours clés, avec vos données d’usage et vos utilisateurs",
+  "s3.li_2": "Le parcours qui pèse le plus sur l’activation ou le support",
+  "s3.li_3": "Des écrans prêts à intégrer par vos développeurs, ou intégrés par nous",
+  "s3.h3_2": "Ce qu’on laisse de côté",
+  "s3.li_4": "Les écrans rarement utilisés",
+  "s3.li_5": "Le changement de charte complet tant que les parcours ne sont pas réglés",
+  "s3.li_6": "La grande refonte livrée d’un bloc, six mois plus tard",
+  "s4.span": "<b>03</b> · Comment ça se passe",
+  "s4.h2": "Une refonte par étapes, sans arrêter le produit.",
+  "s4.strong": "Appel de 30 min",
+  "s4.span_2": "On regarde votre produit",
+  "s4.strong_2": "Audit d’un parcours",
+  "s4.span_3": "990 € HT, connu d’avance",
+  "s4.strong_3": "Premières livraisons",
+  "s4.span_4": "Sous 5 jours",
+  "s4.strong_4": "Mise en ligne",
+  "s4.span_5": "Par étapes, sans coupure",
+  "s4.strong_5": "Suivi",
+  "s4.span_6": "Vos indicateurs, parcours après parcours",
+  "s5.span": "<b>04</b> · Exemple réel",
+  "s5.h2": "Un SaaS B2B établi, repris module par module.",
+  "s5.img@alt": "Parcours de prise en main du module Presence Management de Geolid, jusqu’au score de complétion",
+  "s5.span_2": "SaaS B2B · Refonte UX & Design System",
+  "s5.h3": "Geolid",
+  "s5.p": "Geolid est un SaaS B2B utilisé par des centaines d’entreprises. On a repensé le module <em>Presence Management</em> et créé le Design System, la bibliothèque d’éléments d’interface du produit. Les développeurs de Geolid les ont intégrés au fur et à mesure.",
+  "s5.a_t": "Ouvrir le cas Geolid",
+  "s5.span_3": "Ce que ça a changé",
+  "s5.strong": "Ventes",
+  "s5.span_4": "le module est devenu un argument commercial, montré en démo sans réserve",
+  "s5.strong_2": "Indicateur",
+  "s5.span_5": "le score de complétion est devenu central pour le suivi client",
+  "s5.strong_3": "Méthode",
+  "s5.span_6": "chaque nouveau projet commence désormais par une phase de conception",
+  "s5.span_7": "Avant",
+  "s5.figcaption": "À fournir : écran Geolid avant la refonte<code>assets/geolid-avant.webp</code>",
+  "s5.span_8": "Après",
+  "s5.figcaption_2": "À fournir : le même écran après la refonte<code>assets/geolid-apres.webp</code>",
+  "s5.blockquote": "« Super investissement dans le projet, qualité et sérieux. Le sujet n’était pas simple et il a été bien compris par l’équipe de merveilleUX, ce qui démontre leur implication dans la compréhension de notre besoin et de nos enjeux. »",
+  "s5.strong_4": "Charlyne Graveline",
+  "s5.span_9": "Head of Marketing, Geolid",
+  "s5.span_10": "Note donnée : 5 / 5 · enquête réalisée par nos soins en fin de projet",
+  "s6.span": "Combien ça coûte",
+  "s6.h2": "Commencez par un audit, avancez au rythme de votre équipe.",
+  "s6.p": "L’audit d’un parcours clé vous permet de juger notre travail sur du concret. Ensuite, la plupart des refontes avancent avec l’abonnement Partenaires Produit. Chaque demande est estimée en crédits et validée avant d’être lancée, depuis votre espace client. Vous pouvez arrêter quand vous voulez.",
+  "s6.a_t": "Voir tous les tarifs",
+  "s6.a": "Audit d’un parcours clé",
+  "s6.strong": "990 € HT",
+  "s6.span_2": "Mission ponctuelle au forfait",
+  "s6.strong_2": "2 500 à 8 000 € HT",
+  "s6.span_3": "Abonnement Partenaires Produit <em class=\"price-tag\">Le plus courant ici</em>",
+  "s6.strong_3": "dès 1 900 € HT / mois",
+  "faq.span": "<b>05</b> · Questions fréquentes",
+  "faq.h2": "Ce qu’on nous demande souvent.",
+  "faq.a_t": "Toutes les questions",
+  "faq.summary": "Combien coûte une refonte UX ?",
+  "faq.p_t": "Vous pouvez commencer par l’audit d’un parcours clé, à 990 € HT. On l’analyse avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La refonte d’un module précis est une mission au forfait, la plupart entre 2 500 et 8 000 € HT. Pour reprendre le produit parcours après parcours, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois.",
+  "faq.a_t_2": "Voir les tarifs",
+  "faq.summary_2": "Pourquoi pas une grande refonte d’un seul coup ?",
+  "faq.p": "Parce qu’on l’a déjà fait, et que ça a mal marché. On avait livré une refonte complète d’un bloc. L’équipe technique devait faire tourner le produit en même temps, et l’intégration a pris beaucoup trop de temps. Depuis, on livre parcours par parcours. Chaque partie est intégrée et mise en ligne avant de passer à la suivante. Vous voyez les effets dès les premières semaines.",
+  "faq.summary_3": "Combien de temps dure une refonte ?",
+  "faq.p_2": "Vous voyez les premières livraisons sous 5 jours après la validation du devis. Ensuite, on avance parcours par parcours, au rythme d’intégration de votre équipe. Pas de grand soir. Chaque parcours repris est mis en ligne dès qu’il est prêt.",
+  "faq.summary_4": "Travaillez-vous avec notre équipe technique ?",
+  "faq.p_3": "Oui. Vos développeurs gardent la main sur le code. On leur livre des décisions et des écrans prêts à intégrer, calés sur vos sprints. Si vous n’avez pas d’équipe technique, on intègre nous-mêmes.",
+  "faq.summary_5": "Mon produit a été fait avec Lovable, Claude ou Supabase : pouvez-vous le reprendre ?",
+  "faq.p_4": "Oui. On regarde ce qui tient, puis le plus souvent on repart sur une base solide, branchée à vos données existantes. Vos utilisateurs retrouvent leur compte et leur historique, sans coupure. Ensuite, on peut l’héberger et le maintenir.",
+  "faq.summary_6": "Avec l’IA, notre équipe ne peut-elle pas refaire l’interface seule ?",
+  "faq.p_5": "Elle peut produire des écrans très vite, et c’est une bonne nouvelle. Ce que l’IA ne fait pas, c’est décider quels parcours reprendre et quoi retirer. Ni vérifier auprès de vos utilisateurs que c’est plus simple. C’est ce travail-là qu’on apporte, avec un Design System qui garde l’ensemble cohérent.",
+  "faq.summary_7": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+  "faq.p_6": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct.",
+  "s8.span": "<b>06</b> · Vos autres besoins",
+  "s8.h2": "Ce n’est pas tout à fait votre situation ?",
+  "s8.h3": "Simplifier la prise en main",
+  "s8.p": "Vos nouveaux clients se perdent et n’utilisent qu’une fraction du produit.",
+  "s8.span_t": "Voir",
+  "s8.h3_2": "Convaincre en démo",
+  "s8.p_2": "Vos commerciaux évitent certains écrans devant les prospects.",
+  "s8.span_t_2": "Voir",
+  "s8.h3_3": "Design System",
+  "s8.p_3": "Vos développeurs et leurs outils d’IA livrent vite, mais le produit perd en cohérence.",
+  "s8.span_t_3": "Voir",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Montrez-nous le parcours qui vous coûte le plus.",
+  "contact.p": "Montrez-nous votre produit en partage d’écran : le parcours qui bloque, la démo qui coince, ce qui vous coûte du support. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "contact.span_t": "Pas encore de produit en ligne ?",
+  "contact.a_t_2": "Voir Créer un logiciel",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte une refonte UX ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous pouvez commencer par l’audit d’un parcours clé, à 990 € HT. On l’analyse avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La refonte d’un module précis est une mission au forfait, la plupart entre 2 500 et 8 000 € HT. Pour reprendre le produit parcours après parcours, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi pas une grande refonte d’un seul coup ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parce qu’on l’a déjà fait, et que ça a mal marché. On avait livré une refonte complète d’un bloc. L’équipe technique devait faire tourner le produit en même temps, et l’intégration a pris beaucoup trop de temps. Depuis, on livre parcours par parcours. Chaque partie est intégrée et mise en ligne avant de passer à la suivante. Vous voyez les effets dès les premières semaines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps dure une refonte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous voyez les premières livraisons sous 5 jours après la validation du devis. Ensuite, on avance parcours par parcours, au rythme d’intégration de votre équipe. Pas de grand soir. Chaque parcours repris est mis en ligne dès qu’il est prêt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Travaillez-vous avec notre équipe technique ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Vos développeurs gardent la main sur le code. On leur livre des décisions et des écrans prêts à intégrer, calés sur vos sprints. Si vous n’avez pas d’équipe technique, on intègre nous-mêmes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mon produit a été fait avec Lovable, Claude ou Supabase : pouvez-vous le reprendre ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. On regarde ce qui tient, puis le plus souvent on repart sur une base solide, branchée à vos données existantes. Vos utilisateurs retrouvent leur compte et leur historique, sans coupure. Ensuite, on peut l’héberger et le maintenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Avec l’IA, notre équipe ne peut-elle pas refaire l’interface seule ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elle peut produire des écrans très vite, et c’est une bonne nouvelle. Ce que l’IA ne fait pas, c’est décider quels parcours reprendre et quoi retirer. Ni vérifier auprès de vos utilisateurs que c’est plus simple. C’est ce travail-là qu’on apporte, avec un Design System qui garde l’ensemble cohérent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct."
+          }
+        }
+      ]
+    }
+  ]
+}

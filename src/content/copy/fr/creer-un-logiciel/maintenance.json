@@ -1,0 +1,175 @@
+{
+  "meta.title": "Hébergement et maintenance de votre logiciel | merveilleUX",
+  "meta.description": "Après la mise en ligne, on héberge, on surveille, on sauvegarde et on fait évoluer votre logiciel. Abonnement mensuel dès 330 € HT, dès 90 € HT pour un site internet.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/creer-un-logiciel\">Créer un logiciel</a> / <span>Hébergement & maintenance</span>",
+  "s1.span": "Créer un logiciel · Hébergement & maintenance",
+  "s1.h1": "Votre logiciel reste en ligne, sauvegardé et à jour, <span class=\"serif\">sans que vous ayez à vous en occuper.</span>",
+  "s1.p": "Vous n’avez pas d’équipe technique ? Après la mise en ligne, on prend le relais. L’abonnement mensuel couvre l’hébergement, les sauvegardes, la sécurité et les petites évolutions.",
+  "s1.a_t": "Réserver mes 30 minutes",
+  "s1.a": "Voir les tarifs",
+  "s1.li": "Dès 330 € HT / mois",
+  "s1.li_2": "Surveillance continue",
+  "s1.li_3": "Sans durée minimale",
+  "s1.li_4": "Code 100 % à vous",
+  "s2.span": "<b>01</b> · Ce que vous vivez",
+  "s2.h2": "Vous vous reconnaissez ?",
+  "s2.h3": "Personne pour surveiller",
+  "s2.p": "Si le logiciel tombe un vendredi soir, qui s’en rend compte ? Et qui le relance ? Sans surveillance, ce sont vos clients qui vous préviennent.",
+  "s2.blockquote": "« On l’a appris par un client, le lundi matin. »",
+  "s2.h3_2": "Des mises à jour qui s’accumulent",
+  "s2.p_2": "Sans entretien, un logiciel devient fragile et vulnérable en quelques mois.",
+  "s2.h3_3": "Des évolutions bloquées",
+  "s2.p_3": "Vos utilisateurs demandent des améliorations. Mais vous n’avez personne pour les faire.",
+  "s3.span": "<b>02</b> · Notre approche",
+  "s3.h2": "Un abonnement simple, pour un logiciel qui reste en bonne santé.",
+  "s3.p": "On connaît votre logiciel, parce qu’on l’a conçu. L’abonnement couvre tout ce qui le garde en bonne santé. Et on vous dit honnêtement quelles évolutions valent la peine, et lesquelles non.",
+  "s3.h3": "Ce qui est compris",
+  "s3.li": "Hébergement et surveillance continue de la disponibilité",
+  "s3.li_2": "Sauvegardes quotidiennes et mises à jour de sécurité",
+  "s3.li_3": "Corrections et petites évolutions chaque mois",
+  "s3.h3_2": "Ce qui ne l’est pas",
+  "s3.li_4": "Les grosses évolutions, chiffrées à part au forfait",
+  "s3.li_5": "Les refontes que l’usage ne justifie pas",
+  "s3.li_6": "Un logiciel construit par quelqu’un d’autre, tant qu’on ne l’a pas repris",
+  "s4.span": "<b>03</b> · Comment ça se passe",
+  "s4.h2": "Après la mise en ligne, on prend le relais.",
+  "s4.strong": "Mise en ligne",
+  "s4.span_2": "Surveillance activée",
+  "s4.strong_2": "Chaque jour",
+  "s4.span_3": "Sauvegarde automatique",
+  "s4.strong_3": "Chaque mois",
+  "s4.span_4": "Corrections et petites évolutions",
+  "s4.strong_4": "En cas de panne",
+  "s4.span_5": "Intervention selon l’urgence",
+  "s4.strong_5": "Grosse évolution",
+  "s4.span_6": "Chiffrée au forfait",
+  "s5.span": "<b>04</b> · Exemple réel",
+  "s5.h2": "Une application maintenue depuis sa mise en ligne.",
+  "s5.img@alt": "Écrans de l’application ADEMOVA, conçue et développée par merveilleUX",
+  "s5.span_2": "Créer un logiciel · Stratégie, développement & maintenance",
+  "s5.h3": "ADEMOVA",
+  "s5.p": "On a conçu et développé l’application. Depuis sa mise en ligne, on la maintient avec l’abonnement mensuel. Il couvre l’hébergement, les sauvegardes, les corrections et les évolutions.",
+  "s5.a_t": "Ouvrir le cas client",
+  "s5.span_3": "Ce que comprend l’abonnement",
+  "s5.strong": "Continue",
+  "s5.span_4": "surveillance de la disponibilité",
+  "s5.strong_2": "Chaque jour",
+  "s5.span_5": "une sauvegarde de vos données",
+  "s5.span_6": "durée minimale d’engagement",
+  "s6.span": "Combien ça coûte",
+  "s6.h2": "Un abonnement mensuel, sans durée minimale.",
+  "s6.p": "Le montant dépend de la taille du logiciel et de son hébergement. On le chiffre dans le devis de départ, avec le reste du projet. Vous pouvez arrêter quand vous voulez, et on vous transmet tout.",
+  "s6.a_t": "Voir tous les tarifs",
+  "s6.span_2": "Logiciel",
+  "s6.strong": "dès 330 € HT / mois",
+  "s6.span_3": "Site internet",
+  "s6.strong_2": "dès 90 € HT / mois",
+  "s6.span_4": "Grosses évolutions",
+  "s6.strong_3": "au forfait, sur devis",
+  "s7.span": "<b>05</b> · Questions fréquentes",
+  "s7.h2": "Ce qu’on nous demande souvent.",
+  "s7.a_t": "Toutes les questions",
+  "s7.summary": "Combien coûte l’abonnement ?",
+  "s7.p_t": "Dès 330 € HT par mois pour un logiciel, et dès 90 € HT par mois pour un site internet. Le montant exact dépend de la taille du logiciel et de son hébergement. On le chiffre dans le devis de départ, avec le reste du projet.",
+  "s7.a_t_2": "Voir les tarifs",
+  "s7.summary_2": "Que se passe-t-il si le logiciel tombe en panne ?",
+  "s7.p": "Il est surveillé en continu, et on reçoit une alerte automatique. Vous n’avez pas besoin de nous prévenir. Si c’est urgent (logiciel inaccessible, paiements bloqués…), on intervient dans les heures qui suivent. Pour un problème moins grave, on intervient dans les premiers jours ouvrés.",
+  "s7.summary_3": "Qu’est-ce qu’une « petite évolution » ?",
+  "s7.p_2": "Un ajustement qui ne change pas l’organisation du logiciel. Par exemple un champ en plus, un libellé, une règle de calcul ou un export. Au-delà, on vous annonce un prix au forfait avant de commencer.",
+  "s7.summary_4": "Mes données sont-elles sauvegardées ?",
+  "s7.p_3": "Oui, chaque jour. En cas de problème, on peut restaurer une version récente de vos données.",
+  "s7.summary_5": "L’abonnement a-t-il une durée minimale ?",
+  "s7.p_4": "Non. Vous pouvez arrêter l’abonnement quand vous le souhaitez.",
+  "s7.summary_6": "Pouvez-vous maintenir un logiciel que vous n’avez pas construit ?",
+  "s7.p_t_2": "Pas tout de suite. On commence par un audit, puis on remet en ordre ce qui doit l’être. Ensuite, on le connaît aussi bien que si on l’avait construit, et l’abonnement de maintenance prend le relais. C’est souvent ce qu’on fait pour une application lancée avec Lovable, Claude ou Supabase. Ce premier travail reste un bon point de départ.",
+  "s7.a_t_3": "Voir Améliorer un produit",
+  "s7.summary_7": "Que se passe-t-il si j’arrête l’abonnement ?",
+  "s7.p_5": "Le logiciel et le code vous appartiennent. On transmet tout à votre nouveau prestataire ou à votre développeur.",
+  "s8.span": "<b>06</b> · Vos autres besoins",
+  "s8.h2": "Ce n’est pas tout à fait votre situation ?",
+  "s8.h3": "Remplacer un fichier Excel",
+  "s8.p": "Votre tableur a trop grandi, et vos équipes y perdent des heures chaque semaine.",
+  "s8.span_t": "Voir",
+  "s8.h3_2": "Logiciel métier",
+  "s8.p_2": "Les logiciels du marché sont trop rigides, ou votre outil maison est devenu difficile à modifier.",
+  "s8.span_t_2": "Voir",
+  "s8.h3_3": "Vendre en ligne",
+  "s8.p_3": "Vous voulez faire de votre savoir-faire un service que vos clients paient en ligne.",
+  "s8.span_t_3": "Voir",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Parlons de votre logiciel après sa mise en ligne.",
+  "contact.p": "Montrez-nous votre logiciel, ou celui que vous allez mettre en ligne. En 30 minutes, on vous dit honnêtement ce qu’il faut surveiller en priorité.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte l’abonnement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dès 330 € HT par mois pour un logiciel, et dès 90 € HT par mois pour un site internet. Le montant exact dépend de la taille du logiciel et de son hébergement. On le chiffre dans le devis de départ, avec le reste du projet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que se passe-t-il si le logiciel tombe en panne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il est surveillé en continu, et on reçoit une alerte automatique. Vous n’avez pas besoin de nous prévenir. Si c’est urgent (logiciel inaccessible, paiements bloqués…), on intervient dans les heures qui suivent. Pour un problème moins grave, on intervient dans les premiers jours ouvrés."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qu’est-ce qu’une « petite évolution » ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un ajustement qui ne change pas l’organisation du logiciel. Par exemple un champ en plus, un libellé, une règle de calcul ou un export. Au-delà, on vous annonce un prix au forfait avant de commencer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mes données sont-elles sauvegardées ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, chaque jour. En cas de problème, on peut restaurer une version récente de vos données."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L’abonnement a-t-il une durée minimale ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Vous pouvez arrêter l’abonnement quand vous le souhaitez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pouvez-vous maintenir un logiciel que vous n’avez pas construit ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas tout de suite. On commence par un audit, puis on remet en ordre ce qui doit l’être. Ensuite, on le connaît aussi bien que si on l’avait construit, et l’abonnement de maintenance prend le relais. C’est souvent ce qu’on fait pour une application lancée avec Lovable, Claude ou Supabase. Ce premier travail reste un bon point de départ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que se passe-t-il si j’arrête l’abonnement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le logiciel et le code vous appartiennent. On transmet tout à votre nouveau prestataire ou à votre développeur."
+          }
+        }
+      ]
+    }
+  ]
+}

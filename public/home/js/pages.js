@@ -45,6 +45,10 @@
     const ind1 = document.getElementById('ind1');
     const ind2 = document.getElementById('ind2');
     const q = (sel) => step2.querySelector(sel);
+    // Tous les textes viennent de la copy (gabarit contact.html), pour le multilingue.
+    const T = step2.dataset;
+    const fill = (tpl, vars) => String(tpl || '').replace(/\{(\w+)\}/g, (_, k) => (k in vars ? vars[k] : ''));
+    const locale = T.locale || document.documentElement.lang || 'fr';
     const grid = q('[data-cal-grid]');
     const title = q('[data-cal-title]');
     const prev = q('[data-cal-prev]');
@@ -56,9 +60,9 @@
     const pad = (n) => String(n).padStart(2, '0');
     const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
     const dateOf = (iso) => new Date(iso + 'T12:00:00Z');
-    const fmtDay = (iso) => cap(new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(dateOf(iso)));
-    const fmtMonth = (key) => cap(new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(dateOf(key + '-15')));
-    const fmtTime = (t) => t.replace(':', 'h');
+    const fmtDay = (iso) => cap(new Intl.DateTimeFormat(locale, { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(dateOf(iso)));
+    const fmtMonth = (key) => cap(new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(dateOf(key + '-15')));
+    const fmtTime = (t) => fill(T.time, { h: t.slice(0, 2), m: t.slice(3, 5) });
     const MAIL = 'hello@merveilleux.design';
 
     let days = null;
@@ -82,7 +86,7 @@
 
     const updateConfirm = () => {
       confirmBtn.disabled = busy || !picked || !time;
-      confirmBtn.textContent = picked && time ? 'Confirmer · ' + fmtDay(picked) + ' à ' + fmtTime(time) : 'Confirmer le rendez-vous';
+      confirmBtn.textContent = picked && time ? fill(T.confirmPick, { day: fmtDay(picked), time: fmtTime(time) }) : T.confirmLabel;
     };
 
     function renderSlots() {
@@ -139,7 +143,7 @@
     async function loadSlots() {
       picked = null; time = null;
       grid.textContent = ''; slotsEl.textContent = '';
-      dayLabel.textContent = 'Chargement des disponibilités…';
+      dayLabel.textContent = T.loading;
       title.textContent = '';
       prev.disabled = true; next.disabled = true;
       updateConfirm();
@@ -149,11 +153,11 @@
         const payload = await res.json();
         days = payload.days;
         const lead = q('[data-slot-title]');
-        if (lead && payload.slotMinutes) lead.textContent = 'Choisissez votre créneau de ' + payload.slotMinutes + ' minutes';
+        if (lead && payload.slotMinutes) lead.textContent = fill(T.titleN, { n: payload.slotMinutes });
         const keys = Object.keys(days).sort();
         if (!keys.length) {
           dayLabel.textContent = '';
-          showError('Aucun créneau disponible pour le moment. Écrivez-nous :');
+          showError(T.empty);
           return;
         }
         minMonth = keys[0].slice(0, 7);
@@ -164,7 +168,7 @@
         renderCal(); renderSlots(); updateConfirm();
       } catch (e) {
         dayLabel.textContent = '';
-        showError('Impossible de charger les disponibilités. Écrivez-nous :');
+        showError(T.errorLoad);
       }
     }
 
@@ -186,8 +190,13 @@
     confirmBtn.addEventListener('click', async () => {
       if (!picked || !time || busy) return;
       busy = true; updateConfirm(); showError('');
-      confirmBtn.textContent = 'Réservation en cours…';
+      confirmBtn.textContent = T.confirming;
       const data = Object.fromEntries(new FormData(form).entries());
+      // Réponses à choix : le libellé affiché (dans la langue du visiteur), pas une valeur codée en dur.
+      ['situation', 'budget'].forEach((name) => {
+        const on = form.querySelector('input[name="' + name + '"]:checked');
+        data[name] = on ? on.closest('label').textContent.trim() : '';
+      });
       try {
         const res = await fetch('/api/booking/create', {
           method: 'POST',
@@ -195,7 +204,7 @@
           body: JSON.stringify({ ...data, date: picked, time }),
         });
         if (res.ok) {
-          step3.querySelector('[data-confirm-when]').textContent = fmtDay(picked) + ' à ' + fmtTime(time) + ', en visio.';
+          step3.querySelector('[data-confirm-when]').textContent = fill(T.when, { day: fmtDay(picked), time: fmtTime(time) });
           step3.querySelector('[data-confirm-email]').textContent = data.email || '';
           step2.style.display = 'none';
           step3.style.display = 'block';
@@ -203,15 +212,15 @@
           return;
         }
         if (res.status === 409) {
-          showError('Ce créneau vient d’être pris. Choisissez-en un autre.');
+          showError(T.taken);
           busy = false;
           await loadSlots();
-          showError('Ce créneau vient d’être pris. Choisissez-en un autre.');
+          showError(T.taken);
           return;
         }
-        showError(res.status === 429 ? 'Trop de tentatives. Réessayez dans quelques minutes ou écrivez-nous :' : 'La réservation a échoué. Écrivez-nous :');
+        showError(res.status === 429 ? T.rate : T.errorBook);
       } catch (e) {
-        showError('La réservation a échoué. Écrivez-nous :');
+        showError(T.errorBook);
       }
       busy = false; updateConfirm();
     });

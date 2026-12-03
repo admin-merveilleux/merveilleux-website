@@ -1,0 +1,165 @@
+{
+  "meta.title": "Créer une application web pour vendre votre service en ligne | merveilleUX",
+  "meta.description": "Faites de votre savoir-faire une application web qui encaisse vos clients : comptes, parcours, paiement en ligne et livraison du service. Au forfait, clé en main.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/creer-un-logiciel\">Créer un logiciel</a> / <span>Vendre en ligne</span>",
+  "s1.span": "Créer un logiciel · Vendre en ligne",
+  "s1.h1": "Transformez votre savoir‑faire en un service en ligne <span class=\"serif\">que vos clients paient.</span>",
+  "s1.p": "Vous avez une expertise, une méthode, des maquettes ou un prototype fait avec Lovable ou Claude. C’est un bon début. On en fait une vraie application web. Vos clients y créent un compte, suivent leur parcours, paient en ligne et reçoivent ce que vous vendez.",
+  "s1.a_t": "Réserver mes 30 minutes",
+  "s1.a": "Voir les tarifs",
+  "s1.li": "Prototype dès 1 500 € HT",
+  "s1.li_2": "Première version dès 7 800 € HT",
+  "s1.li_3": "Devis sous 48 h",
+  "s1.li_4": "Code 100 % à vous",
+  "s2.span": "<b>01</b> · Ce que vous vivez",
+  "s2.h2": "Vous vous reconnaissez ?",
+  "s2.h3": "Tout passe par vous",
+  "s2.p": "Chaque client vous demande un échange, un devis ou un envoi à la main. Vos journées sont pleines, et votre activité ne peut pas grandir.",
+  "s2.blockquote": "« Je passe plus de temps à envoyer des documents qu’à exercer mon métier. »",
+  "s2.h3_2": "Une idée qui reste sur papier",
+  "s2.p_2": "Vous savez ce que vos clients veulent. Mais rien n’est en ligne, et vous n’avez pas de développeur.",
+  "s2.h3_3": "Un prototype qui atteint ses limites",
+  "s2.p_3": "Vos maquettes ou votre prototype fait avec Lovable ou Claude montrent bien l’idée. Mais dès que de vrais clients paient, les bugs arrivent.",
+  "s3.span": "<b>02</b> · Notre approche",
+  "s3.h2": "On commence par le parcours qui encaisse.",
+  "s3.p": "Avant de dessiner le moindre écran, on repère le chemin le plus court entre l’arrivée d’un client et son paiement. Tout le reste attend. Vous ouvrez plus tôt, et vos vrais clients vous montrent la suite.",
+  "s3.h3": "Ce qu’on construit d’abord",
+  "s3.li": "La création de compte et le parcours client principal",
+  "s3.li_2": "Le paiement en ligne (Stripe) et les factures",
+  "s3.li_3": "La livraison du service : document, accès, rendez-vous…",
+  "s3.h3_2": "Ce qu’on laisse de côté",
+  "s3.li_4": "Les options avancées que personne n’a encore demandées",
+  "s3.li_5": "Les applications mobiles tant que le web suffit",
+  "s3.li_6": "Les tableaux de statistiques détaillés",
+  "s4.span": "<b>03</b> · Comment ça se passe",
+  "s4.h2": "De votre idée à votre premier client payant, dès 4 semaines.",
+  "s4.strong": "Appel de 30 min",
+  "s4.span_2": "On regarde votre idée ou votre prototype",
+  "s4.strong_2": "Second appel",
+  "s4.span_3": "Devis sous 48 h",
+  "s4.strong_3": "Premières livraisons",
+  "s4.span_4": "Sous 5 jours",
+  "s4.strong_4": "Ouverture",
+  "s4.span_5": "Vos premiers clients paient",
+  "s4.strong_5": "Maintenance",
+  "s4.span_6": "Sans durée minimale",
+  "s5.span": "<b>04</b> · Exemple réel",
+  "s5.h2": "Une expertise devenue un service qui encaisse.",
+  "s5.img@alt": "Écrans de l’application ADEMOVA, conçue et développée par merveilleUX",
+  "s5.span_2": "Créer un logiciel · Stratégie, développement & maintenance",
+  "s5.h3": "ADEMOVA",
+  "s5.p": "ADEMOVA est un service de conformité en ligne, parti de maquettes faites avec Claude. Les entreprises y préparent leur DUERP ou leur rapport VSME, paient en ligne et téléchargent leur document. Mise en ligne en 10 semaines.",
+  "s5.a_t": "Ouvrir le cas client",
+  "s5.span_3": "Ce qui a été livré",
+  "s5.strong": "10 sem.",
+  "s5.span_4": "du démarrage à la mise en ligne",
+  "s5.strong_2": "Stripe",
+  "s5.span_5": "pour le paiement en ligne, intégré au parcours",
+  "s5.strong_3": "3 en 1",
+  "s5.span_6": "conception, développement et maintenance",
+  "s6.span": "Combien ça coûte",
+  "s6.h2": "Commencez petit, encaissez vite.",
+  "s6.p": "D’abord un prototype pour tester votre idée auprès de vrais clients. Puis une première version qui encaisse. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "s6.a_t": "Voir tous les tarifs",
+  "s6.span_2": "Prototype pour tester l’idée",
+  "s6.strong": "1 500 € HT",
+  "s6.span_3": "Première version qui encaisse vos clients",
+  "s6.strong_2": "dès 7 800 € HT",
+  "s6.span_4": "Application complète",
+  "s6.strong_3": "environ 15 000 € HT",
+  "s7.span": "<b>05</b> · Questions fréquentes",
+  "s7.h2": "Ce qu’on nous demande souvent.",
+  "s7.a_t": "Toutes les questions",
+  "s7.summary": "Combien coûte une plateforme pour vendre mon service en ligne ?",
+  "s7.p_t": "Un prototype pour tester votre idée démarre à 1 500 € HT. La première version, avec les comptes clients, le parcours principal et le paiement en ligne, démarre à 7 800 € HT. Une application complète coûte environ 15 000 € HT. Tout est au forfait, et vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "s7.a_t_2": "Voir les tarifs",
+  "s7.summary_2": "En combien de temps puis-je encaisser mon premier client ?",
+  "s7.p": "Comptez à partir de 4 semaines pour une première version. On commence par le parcours qui encaisse. Vous pouvez donc ouvrir à vos premiers clients dès qu’il est prêt, sans attendre le reste. Vous recevez le devis sous 48 h après le second appel, avec le délai exact. Il dépend aussi de la rapidité de vos retours.",
+  "s7.summary_3": "J’ai déjà des maquettes ou un prototype fait avec Lovable ou Claude : on repart de zéro ?",
+  "s7.p_2": "Non, pas pour vos écrans ni pour votre parcours. On garde ce qui fonctionne. En dessous, on reconstruit en général une base solide, reliée proprement à vos données. Elle tient avec de vrais clients et de vrais paiements.",
+  "s7.summary_4": "Qui gère Stripe et ses frais ?",
+  "s7.p_3": "Le compte Stripe est à votre nom, et l’argent arrive directement chez vous. On le configure et on le connecte au logiciel. Stripe prend ses propres frais sur chaque paiement, selon son barème. On ne prend aucune commission.",
+  "s7.summary_5": "Puis-je proposer des abonnements ?",
+  "s7.p_4": "Oui. Paiement unique, abonnement mensuel ou annuel, codes promo. On choisit ensemble ce qui va avec votre offre.",
+  "s7.summary_6": "Faut-il une application mobile ?",
+  "s7.p_5": "Pas au début. Votre service marche dans le navigateur, sur ordinateur comme sur téléphone. Une application à installer se justifie plus tard, si vos clients s’en servent tous les jours.",
+  "s8.span": "<b>06</b> · Vos autres besoins",
+  "s8.h2": "Ce n’est pas tout à fait votre situation ?",
+  "s8.h3": "Remplacer un fichier Excel",
+  "s8.p": "Votre tableur a trop grandi, et vos équipes y perdent des heures chaque semaine.",
+  "s8.span_t": "Voir",
+  "s8.h3_2": "Logiciel métier",
+  "s8.p_2": "Les logiciels du marché sont trop rigides, ou votre outil maison est devenu difficile à modifier.",
+  "s8.span_t_2": "Voir",
+  "s8.h3_3": "Hébergement & maintenance",
+  "s8.p_3": "Votre logiciel reste en ligne, sauvegardé et à jour, sans que vous ayez à vous en occuper.",
+  "s8.span_t_3": "Voir",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Parlons du service que vous voulez vendre.",
+  "contact.p": "Montrez-nous où vous en êtes : une idée, des maquettes ou un prototype. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte une plateforme pour vendre mon service en ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un prototype pour tester votre idée démarre à 1 500 € HT. La première version, avec les comptes clients, le parcours principal et le paiement en ligne, démarre à 7 800 € HT. Une application complète coûte environ 15 000 € HT. Tout est au forfait, et vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En combien de temps puis-je encaisser mon premier client ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comptez à partir de 4 semaines pour une première version. On commence par le parcours qui encaisse. Vous pouvez donc ouvrir à vos premiers clients dès qu’il est prêt, sans attendre le reste. Vous recevez le devis sous 48 h après le second appel, avec le délai exact. Il dépend aussi de la rapidité de vos retours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "J’ai déjà des maquettes ou un prototype fait avec Lovable ou Claude : on repart de zéro ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, pas pour vos écrans ni pour votre parcours. On garde ce qui fonctionne. En dessous, on reconstruit en général une base solide, reliée proprement à vos données. Elle tient avec de vrais clients et de vrais paiements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qui gère Stripe et ses frais ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le compte Stripe est à votre nom, et l’argent arrive directement chez vous. On le configure et on le connecte au logiciel. Stripe prend ses propres frais sur chaque paiement, selon son barème. On ne prend aucune commission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je proposer des abonnements ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Paiement unique, abonnement mensuel ou annuel, codes promo. On choisit ensemble ce qui va avec votre offre."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il une application mobile ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas au début. Votre service marche dans le navigateur, sur ordinateur comme sur téléphone. Une application à installer se justifie plus tard, si vos clients s’en servent tous les jours."
+          }
+        }
+      ]
+    }
+  ]
+}

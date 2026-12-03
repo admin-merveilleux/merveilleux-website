@@ -1,0 +1,16 @@
+{
+  "meta.title": "E-book gratuit : gérer les couleurs d'un SaaS | merveilleUX",
+  "meta.description": "Téléchargez gratuitement le guide merveilleUX pour gérer les couleurs de votre produit SaaS : palette, accessibilité, mode sombre et Design System.",
+  "top.div@aria-label": "Fil d'Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/fr/blog\">Blog</a> / <span>E-book Couleurs SaaS</span>",
+  "s1.span": "E-book gratuit",
+  "s1.h1": "Gérer les couleurs <span class=\"serif\">d'un produit SaaS.</span>",
+  "s1.p": "Le guide pratique pour construire une palette lisible, accessible et cohérente, qui tient quand votre produit grandit. [Résumé à reprendre de la page actuelle.]",
+  "s1.span_2": "Construire une palette fonctionnelle (actions, états, alertes)",
+  "s1.span_3": "Garantir le contraste et l'accessibilité",
+  "s1.span_4": "Préparer le mode sombre et le Design System",
+  "s1.a_t": "Télécharger le guide gratuit",
+  "s1.img@alt": "E-book Gestion des couleurs SaaS",
+  "s2.p": "Besoin d'aller plus loin ? Découvrez comment nous créons le <a href=\"/ameliorer-un-produit/design-system\">Design System de votre produit</a>.",
+  "meta.jsonLd": []
+}
