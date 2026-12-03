@@ -38,10 +38,10 @@ const readJson = (file: string): Copy | undefined =>
   existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as Copy) : undefined
 
 /**
- * Pages d'une même famille (ex. rdv/celestin, rdv/jessy) : un seul gabarit (templates/rdv.html)
+ * Pages d'une même famille (ex. rdv-celestin, rdv-jessy) : un seul gabarit (templates/rdv.html)
  * et une copy commune (copy/<lang>/rdv.json), complétée par la copy propre à chaque page.
  */
-const familyOf = (id: string) => (id.startsWith('rdv/') ? 'rdv' : undefined)
+const familyOf = (id: string) => (id.startsWith('rdv-') ? 'rdv' : undefined)
 
 /** Copy d'un dossier : celle de la famille, puis celle de la page elle-même. */
 function readCopy(dir: string, id: string): Copy | undefined {

@@ -1,6 +1,6 @@
 import { ContentPage, contentMetadata } from '@/components/site/ContentPage'
 
-const slug = 'rdv/jessy'
+const slug = 'rdv-celestin'
 
 export const generateMetadata = () => contentMetadata(slug)
 

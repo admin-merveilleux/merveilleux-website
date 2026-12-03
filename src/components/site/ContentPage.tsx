@@ -15,8 +15,8 @@ export function contentMetadata(slug: string, market: MarketId = defaultMarket):
 export function ContentPage({ slug, market = defaultMarket }: { slug: string; market?: MarketId }) {
   const html = renderTemplate(slug, market)
   const isHome = slug === 'home'
-  // Pages à partager par lien (rdv/*) : seules, sans en-tête ni pied de page.
-  const bare = slug.startsWith('rdv/')
+  // Pages à partager par lien (rdv-*) : seules, sans en-tête ni pied de page.
+  const bare = slug.startsWith('rdv-')
   return (
     <>
       {bare ? <div dangerouslySetInnerHTML={{ __html: renderSprite() }} /> : <SiteNav market={market} page={slug} />}
