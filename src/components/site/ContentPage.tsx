@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Script from 'next/script'
-import { jsonLd, pageMetadata, renderTemplate } from '@/i18n/copy'
+import { jsonLd, pageMetadata, renderSprite, renderTemplate } from '@/i18n/copy'
 import { defaultMarket, type MarketId } from '@/i18n/markets'
 import { SiteFooter, SiteNav } from './SiteChrome'
 
@@ -15,9 +15,11 @@ export function contentMetadata(slug: string, market: MarketId = defaultMarket):
 export function ContentPage({ slug, market = defaultMarket }: { slug: string; market?: MarketId }) {
   const html = renderTemplate(slug, market)
   const isHome = slug === 'home'
+  // Pages à partager par lien (rdv/*) : seules, sans en-tête ni pied de page.
+  const bare = slug.startsWith('rdv/')
   return (
     <>
-      <SiteNav market={market} page={slug} />
+      {bare ? <div dangerouslySetInnerHTML={{ __html: renderSprite() }} /> : <SiteNav market={market} page={slug} />}
       {isHome ? (
         <div dangerouslySetInnerHTML={{ __html: html }} />
       ) : (
@@ -26,7 +28,7 @@ export function ContentPage({ slug, market = defaultMarket }: { slug: string; ma
       {jsonLd(slug, market).map((data, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
       ))}
-      <SiteFooter market={market} page={slug} />
+      {bare ? null : <SiteFooter market={market} page={slug} />}
       <Script src={isHome ? '/home/js/home.js' : '/home/js/pages.js'} strategy="afterInteractive" />
     </>
   )
