@@ -31,15 +31,16 @@ export const markets = {
 }
 
 /**
- * Pays du sélecteur du footer, dans l'ordre d'affichage.
+ * Pays du sélecteur du footer, dans l'ordre d'affichage : le menu s'ouvre au-dessus du bouton,
+ * donc les pays les plus importants sont en bas, au plus près du curseur.
  * Pour chaque langue, le marché vers lequel mène le pays (on garde la langue du visiteur quand elle existe).
  */
 export const countries = {
-  FR: { fr: 'fr-FR', en: 'en' },
   BE: { fr: 'fr-BE', en: 'en' },
   CH: { fr: 'fr-CH', en: 'en' },
   CA: { fr: 'fr-CA', en: 'en-CA' },
   US: { fr: 'en-US', en: 'en-US' },
+  FR: { fr: 'fr-FR', en: 'en' },
   INT: { fr: 'en', en: 'en' },
 }
 

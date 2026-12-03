@@ -63,6 +63,7 @@ section { position: relative; }
 .country-switch-chevron { width: 14px; height: 14px; transition: transform var(--dur-fast); }
 .country-switch-btn[aria-expanded="true"] .country-switch-chevron { transform: rotate(180deg); }
 .flag { width: 20px; height: 14px; flex: none; border-radius: 3px; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+.flag--square { width: 14px; margin: 0 3px; }
 .flag--globe { width: 16px; height: 16px; margin: 0 2px; box-shadow: none; color: var(--text-highlight); }
 .footer .country-switch-menu { position: absolute; left: 0; bottom: calc(100% + var(--sp-8)); z-index: 20; min-width: 200px; display: flex; flex-direction: column; gap: 2px; padding: var(--sp-6); border-radius: var(--r-lg); background: linear-gradient(180deg, var(--ardoise-haut), var(--ardoise-bas)); box-shadow: 0 12px 40px rgba(0,0,0,.35); list-style: none; margin: 0; }
 .country-switch-menu[hidden] { display: none !important; }

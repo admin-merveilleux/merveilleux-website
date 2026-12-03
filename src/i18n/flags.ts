@@ -13,7 +13,8 @@ const vertical = (a: string, b: string, c: string) =>
 export const flags: Record<CountryId, string> = {
   FR: svg(vertical('#0055A4', '#FFFFFF', '#EF4135')),
   BE: svg(vertical('#1A1A1A', '#FDDA24', '#EF3340')),
-  CH: svg('<rect width="30" height="20" fill="#DA291C"/><rect x="13" y="4" width="4" height="12" fill="#fff"/><rect x="9" y="8" width="12" height="4" fill="#fff"/>'),
+  // Le drapeau suisse est carré : même hauteur que les autres, centré dans la même largeur.
+  CH: '<svg class="flag flag--square" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><g clip-path="inset(0 round 3px)"><rect width="20" height="20" fill="#DA291C"/><rect x="8.25" y="4" width="3.5" height="12" fill="#fff"/><rect x="4" y="8.25" width="12" height="3.5" fill="#fff"/></g></svg>',
   CA: svg(
     '<rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#D52B1E"/><rect x="22.5" width="7.5" height="20" fill="#D52B1E"/>' +
       '<path d="M15 4.5l1.1 2.2 1.6-.6-.5 3 1.8-1.4.4 1.2 1.6-.3-.9 2 1 .6-3.6 2.3.3 1.3-2.4-.4V17h-.8v-2.6l-2.4.4.3-1.3-3.6-2.3 1-.6-.9-2 1.6.3.4-1.2 1.8 1.4-.5-3 1.6.6z" fill="#D52B1E"/>',
