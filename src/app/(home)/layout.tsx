@@ -6,7 +6,7 @@ export const metadata = {
     'Studio produit à Lyon et Paris : création, amélioration et maintenance de logiciels sur mesure. En direct avec les deux associés.',
 }
 
-const styles = ['tokens', 'base', 'components', 'site', 'home-v2']
+const styles = ['tokens', 'base', 'components', 'site', 'home-v2', 'pages']
 
 export default function HomeLayout({ children }: { children: React.ReactNode }) {
   return (

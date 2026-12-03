@@ -18,6 +18,10 @@
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
   <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
     <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
   <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
   <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
 </svg>
@@ -25,18 +29,26 @@
 <header class="nav-wrap">
   <div class="container">
     <nav class="nav glass" aria-label="Navigation principale">
-      <a class="logo" href="/" aria-label="merveilleUX — accueil"><img src="/home/assets/logo.svg" alt="merveilleUX"></a>
-      <div class="nav-links">
-        <a href="/#chemins">Créer un logiciel</a>
-        <a href="/#chemins">Améliorer un produit</a>
-        <a href="/#realisations">Réalisations</a>
-        <a href="/#deroule">Tarifs</a>
-        <a href="/#studio">Notre studio</a>
+      <a class="logo" href="/" aria-label="merveilleUX — accueil"><img class="logo-full" src="/home/assets/logo.svg" alt=""><img class="logo-m" src="/home/assets/logo-m.svg" alt="" width="174" height="121"></a>
+      <div class="nav-links" id="nav-links">
+        <a href="/creer-un-logiciel">Créer un logiciel</a>
+        <a href="/ameliorer-un-produit">Améliorer un produit</a>
+        <a href="/realisations">Réalisations</a>
+        <a href="/tarifs">Tarifs</a>
+        <a href="/agence">Notre studio</a>
+        <div class="nav-links-foot">
+          <a class="btn btn--glass glass nav-links-extra" href="https://partners.merveilleux.design/" target="_blank" rel="noopener">Espace client</a>
+          <p>Studio produit · Lyon, Paris &amp; à distance</p>
+        </div>
       </div>
       <div class="nav-actions">
-        <a href="/#">Espace client</a>
-        <a class="btn btn--primary btn--sm" href="/#rendez-vous">Réserver 30 min</a>
+        <a href="https://partners.merveilleux.design/" target="_blank" rel="noopener">Espace client</a>
+        <a class="btn btn--primary btn--sm" href="/contact">Réserver 30 min</a>
       </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+        <svg class="i i-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="i i-close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
     </nav>
   </div>
 </header>

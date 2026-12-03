@@ -25,19 +25,29 @@ export default async function BlogListingPage({
   })
 
   return (
-    <div className="container blog-wrap">
-      <header className="blog-hero">
-        <span className="v2-kicker"><span className="dot"></span>{currentLocale === 'en' ? 'SaaS Product & UX Insights' : 'Ressources & Stratégie Produit SaaS'}</span>
-        <h1 className="v2-title">
-          {currentLocale === 'en' ? <>The merveilleUX <span className="serif">blog</span></> : <>Le blog <span className="serif">merveilleUX</span></>}
-        </h1>
-        <p className="v2-lead">
-          {currentLocale === 'en'
-            ? 'Actionable guides, design methodologies, and UX strategies to grow retention and scale your SaaS platform.'
-            : 'Guides pratiques, méthodologies design et stratégies UX pour booster l’adoption, réduire le churn et faire scaler votre produit SaaS.'}
-        </p>
-      </header>
+    <>
+    <div className="pg">
+      <div className="breadcrumb container" role="navigation" aria-label={currentLocale === 'en' ? 'Breadcrumb' : "Fil d'Ariane"}>
+        <Link href="/">{currentLocale === 'en' ? 'Home' : 'Accueil'}</Link> / <span>Blog</span>
+      </div>
+      <section className="hero-section hero-centered">
+        <div className="container">
+          <div className="hero-top">
+            <span className="eyebrow">{currentLocale === 'en' ? 'SaaS Product & UX Insights' : 'Ressources & Stratégie Produit SaaS'}</span>
+            <h1>
+              {currentLocale === 'en' ? <>The merveilleUX <span className="serif">blog</span></> : <>Le blog <span className="serif">merveilleUX</span></>}
+            </h1>
+            <p className="hero-subtitle">
+              {currentLocale === 'en'
+                ? 'Actionable guides, design methodologies, and UX strategies to grow retention and scale your SaaS platform.'
+                : 'Guides pratiques, méthodologies design et stratégies UX pour booster l’adoption, réduire le churn et faire scaler votre produit SaaS.'}
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
 
+    <div className="container blog-wrap">
       <div className="articles-grid">
         {articles.map((art) => {
           const mainImg = typeof art.mainImage === 'object' && art.mainImage ? art.mainImage : null
@@ -93,5 +103,6 @@ export default async function BlogListingPage({
         })}
       </div>
     </div>
+    </>
   )
 }

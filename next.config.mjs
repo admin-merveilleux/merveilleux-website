@@ -23,22 +23,22 @@ const nextConfig = {
       },
       {
         source: '/audit',
-        destination: '/services/audit-ux',
+        destination: '/ameliorer-un-produit/audit-ux',
         permanent: true,
       },
       {
         source: '/maquettes',
-        destination: '/services/maquettes',
+        destination: '/ameliorer-un-produit/demo-commerciale',
         permanent: true,
       },
       {
         source: '/design-system',
-        destination: '/services/design-system',
+        destination: '/ameliorer-un-produit/design-system',
         permanent: true,
       },
       {
         source: '/gamification',
-        destination: '/services/gamification',
+        destination: '/ameliorer-un-produit/onboarding',
         permanent: true,
       },
     ]

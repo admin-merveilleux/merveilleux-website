@@ -1,0 +1,83 @@
+<section class="contact-section">
+    <div class="container contact-layout">
+      <div class="contact-intro">
+        <span class="eyebrow">Contact · Lyon, Paris &amp; à distance</span>
+        <h1>Réservez vos 30 minutes <span class="serif">avec Célestin.</span></h1>
+        <p class="contact-lead">En visio. Vous repartez avec de premières pistes concrètes, même si nous ne travaillons pas ensemble.</p>
+        <div class="contact-host">
+          <img src="/home/assets/celestin.png" alt="Célestin Lebéhot" />
+          <div><strong>Célestin Lebéhot</strong><span>Associé · Stratégie, métier &amp; rentabilité</span></div>
+        </div>
+        <div class="contact-prep">
+          <h2>Pour préparer l'appel</h2>
+          <ul>
+            <li>Montrez-nous ce que vous avez : une idée, un tableur, des maquettes ou votre produit.</li>
+            <li>Pensez à ce que vous voulez gagner : des ventes, du temps, moins d'erreurs.</li>
+            <li>Pas besoin de cahier des charges.</li>
+          </ul>
+        </div>
+        <div class="contact-alt">
+          <p><strong>Vous préférez écrire d'abord ?</strong></p>
+          <p><a href="mailto:hello@merveilleux.design">hello@merveilleux.design</a> · <a href="https://www.linkedin.com/in/celestin-lebehot/" target="_blank" rel="noopener">LinkedIn de Célestin</a></p>
+        </div>
+      </div>
+      <div class="contact-form-box">
+        <ol class="contact-steps" aria-label="Étapes">
+          <li id="ind1" class="is-active">1. Votre projet</li>
+          <li id="ind2">2. Votre créneau</li>
+        </ol>
+        <form id="step1" onsubmit="event.preventDefault(); this.style.display='none'; document.getElementById('step2').style.display='block'; document.getElementById('ind1').classList.remove('is-active'); document.getElementById('ind2').classList.add('is-active');">
+          <fieldset class="form-group">
+            <legend class="form-label">Où en êtes-vous ?</legend>
+            <div class="choice-list">
+              <label class="radio-option"><input type="radio" name="situation" required /><span>J'ai une idée ou des maquettes</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>Je veux remplacer des tableurs ou du papier</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>Mon produit est en ligne, je veux le faire grandir</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>J'ai construit mon produit seul, et il bloque</span></label>
+              <label class="radio-option"><input type="radio" name="situation" /><span>Autre chose</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="form-group">
+            <legend class="form-label">Budget envisagé <span class="form-optional">(facultatif)</span></legend>
+            <div class="choice-chips">
+              <label class="radio-option"><input type="radio" name="budget" /><span>Moins de 5 000 €</span></label>
+              <label class="radio-option"><input type="radio" name="budget" /><span>5 000 à 15 000 €</span></label>
+              <label class="radio-option"><input type="radio" name="budget" /><span>Plus de 15 000 €</span></label>
+              <label class="radio-option"><input type="radio" name="budget" /><span>Je ne sais pas encore</span></label>
+            </div>
+          </fieldset>
+          <div class="form-group">
+            <label class="form-label" for="c-msg">Votre projet en quelques lignes <span class="form-optional">(facultatif)</span></label>
+            <textarea id="c-msg" class="text-input" rows="3" placeholder="Ce que vous aimeriez nous montrer, ce qui vous bloque aujourd'hui…"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Vos coordonnées</label>
+            <div class="input-row" style="margin-bottom: 10px;">
+              <input type="text" class="text-input" placeholder="Prénom et nom *" aria-label="Prénom et nom" required />
+              <input type="email" class="text-input" placeholder="Email *" aria-label="Email" required />
+            </div>
+            <input type="text" class="text-input" placeholder="Entreprise ou lien de votre produit (facultatif)" aria-label="Entreprise ou lien de votre produit" />
+          </div>
+          <button type="submit" class="btn btn--primary contact-submit">Choisir mon créneau <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          <p class="contact-note">Gratuit · En visio · Sans engagement</p>
+        </form>
+        <div id="step2" style="display: none;">
+          <p class="form-label">Choisissez votre créneau de 30 minutes</p>
+          <div class="slot-grid">
+            <button type="button" class="slot">Mardi · 10h00</button>
+            <button type="button" class="slot">Mardi · 14h30</button>
+            <button type="button" class="slot">Mercredi · 11h00</button>
+            <button type="button" class="slot">Jeudi · 09h30</button>
+            <button type="button" class="slot">Jeudi · 16h00</button>
+            <button type="button" class="slot">Vendredi · 10h30</button>
+          </div>
+          <p class="contact-note">Agenda de démonstration : il sera remplacé par l'agenda réel de Célestin.</p>
+        </div>
+        <div id="step3" class="contact-confirm" style="display: none;">
+          <span class="pill">Rendez-vous confirmé <svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <h2>L'invitation visio est dans votre boîte mail.</h2>
+          <p>Si vous le pouvez, gardez sous la main ce que vous voulez nous montrer. À très vite !</p>
+        </div>
+      </div>
+    </div>
+  </section>
