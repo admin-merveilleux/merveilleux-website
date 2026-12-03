@@ -9,7 +9,7 @@ const timeField =
     typeof value === 'string' && TIME_PATTERN.test(value) ? true : `${label} : format attendu HH:MM (ex. 09:30).`
 
 /**
- * Une fiche par personne qui reçoit des rendez-vous. Le lien à partager est /rdv/<identifiant>.
+ * Une fiche par personne qui reçoit des rendez-vous. Le lien à partager est /rdv-<identifiant>.
  * Les réglages ne sont lus que côté serveur : pas d'accès public.
  */
 export const BookingHosts: CollectionConfig = {
@@ -40,7 +40,7 @@ export const BookingHosts: CollectionConfig = {
             typeof value === 'string' && /^[a-z0-9-]+$/.test(value) ? true : 'Minuscules, chiffres et tirets uniquement (ex. celestin).') as TextFieldSingleValidation,
           admin: {
             width: '50%',
-            description: 'Le lien à partager est /rdv/<identifiant>. Une page existe pour « celestin » et « jessy » ; une nouvelle personne demande aussi sa page sur le site.',
+            description: 'Le lien à partager est /rdv-<identifiant>. Une page existe pour « celestin » et « jessy » ; une nouvelle personne demande aussi sa page sur le site.',
           },
         },
       ],

@@ -1,7 +1,7 @@
 import type { BookingConfig } from './config'
 
 /**
- * Personnes qui reçoivent des rendez-vous : une page par personne (/rdv/celestin, /rdv/jessy).
+ * Personnes qui reçoivent des rendez-vous : une page par personne (/rdv-celestin, /rdv-jessy).
  * Les réglages se modifient dans le back-office (Réservations › Personnes reçues).
  * Ces valeurs ne servent que de repli si la fiche n'existe pas encore ou si la base est indisponible.
  */
