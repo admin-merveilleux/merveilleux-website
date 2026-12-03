@@ -36,18 +36,190 @@
     });
   });
 
-  // Contact : choix du créneau -> confirmation
+  // Contact : demande -> créneau lu dans Google Agenda -> réservation
+  const form = document.getElementById('step1');
   const step2 = document.getElementById('step2');
-  if (step2) {
-    step2.querySelectorAll('.slot').forEach((b) => b.addEventListener('click', () => {
-      step2.style.display = 'none';
-      document.getElementById('step3').style.display = 'block';
-      document.querySelector('.contact-steps').style.display = 'none';
-    }));
+  if (form && step2) {
+    const step3 = document.getElementById('step3');
+    const steps = document.querySelector('.contact-steps');
+    const ind1 = document.getElementById('ind1');
+    const ind2 = document.getElementById('ind2');
+    const q = (sel) => step2.querySelector(sel);
+    const grid = q('[data-cal-grid]');
+    const title = q('[data-cal-title]');
+    const prev = q('[data-cal-prev]');
+    const next = q('[data-cal-next]');
+    const slotsEl = q('[data-slots]');
+    const dayLabel = q('[data-day-label]');
+    const errEl = q('[data-booking-error]');
+    const confirmBtn = q('[data-booking-confirm]');
+    const pad = (n) => String(n).padStart(2, '0');
+    const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+    const dateOf = (iso) => new Date(iso + 'T12:00:00Z');
+    const fmtDay = (iso) => cap(new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(dateOf(iso)));
+    const fmtMonth = (key) => cap(new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(dateOf(key + '-15')));
+    const fmtTime = (t) => t.replace(':', 'h');
+    const MAIL = 'hello@merveilleux.design';
+
+    let days = null;
+    let month = null;
+    let minMonth = null;
+    let maxMonth = null;
+    let picked = null;
+    let time = null;
+    let busy = false;
+
+    const showError = (message) => {
+      errEl.textContent = '';
+      if (!message) { errEl.hidden = true; return; }
+      errEl.append(message + ' ');
+      const a = document.createElement('a');
+      a.href = 'mailto:' + MAIL;
+      a.textContent = MAIL;
+      errEl.append(a);
+      errEl.hidden = false;
+    };
+
+    const updateConfirm = () => {
+      confirmBtn.disabled = busy || !picked || !time;
+      confirmBtn.textContent = picked && time ? 'Confirmer · ' + fmtDay(picked) + ' à ' + fmtTime(time) : 'Confirmer le rendez-vous';
+    };
+
+    function renderSlots() {
+      slotsEl.textContent = '';
+      if (!picked) { dayLabel.textContent = ''; return; }
+      dayLabel.textContent = fmtDay(picked);
+      (days[picked] || []).forEach((t) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'slot' + (t === time ? ' is-selected' : '');
+        b.textContent = fmtTime(t);
+        b.setAttribute('aria-pressed', t === time ? 'true' : 'false');
+        b.addEventListener('click', () => { time = t; showError(''); renderSlots(); updateConfirm(); });
+        slotsEl.append(b);
+      });
+    }
+
+    function renderCal() {
+      const [y, m] = month.split('-').map(Number);
+      title.textContent = fmtMonth(month);
+      const offset = (new Date(Date.UTC(y, m - 1, 1)).getUTCDay() + 6) % 7;
+      const count = new Date(Date.UTC(y, m, 0)).getUTCDate();
+      grid.textContent = '';
+      for (let i = 0; i < offset; i++) grid.append(document.createElement('span'));
+      for (let d = 1; d <= count; d++) {
+        const iso = month + '-' + pad(d);
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'cal-day';
+        b.textContent = d;
+        if (days[iso]) {
+          b.setAttribute('aria-label', fmtDay(iso));
+          b.setAttribute('aria-pressed', iso === picked ? 'true' : 'false');
+          if (iso === picked) b.classList.add('is-selected');
+          b.addEventListener('click', () => { picked = iso; time = null; showError(''); renderCal(); renderSlots(); updateConfirm(); });
+        } else {
+          b.disabled = true;
+        }
+        grid.append(b);
+      }
+      prev.disabled = month <= minMonth;
+      next.disabled = month >= maxMonth;
+    }
+
+    const shiftMonth = (n) => {
+      const [y, m] = month.split('-').map(Number);
+      const d = new Date(Date.UTC(y, m - 1 + n, 1));
+      month = d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1);
+      renderCal();
+    };
+    prev.addEventListener('click', () => shiftMonth(-1));
+    next.addEventListener('click', () => shiftMonth(1));
+
+    async function loadSlots() {
+      picked = null; time = null;
+      grid.textContent = ''; slotsEl.textContent = '';
+      dayLabel.textContent = 'Chargement des disponibilités…';
+      title.textContent = '';
+      prev.disabled = true; next.disabled = true;
+      updateConfirm();
+      try {
+        const res = await fetch('/api/booking/slots', { cache: 'no-store' });
+        if (!res.ok) throw new Error('slots');
+        const payload = await res.json();
+        days = payload.days;
+        const lead = q('[data-slot-title]');
+        if (lead && payload.slotMinutes) lead.textContent = 'Choisissez votre créneau de ' + payload.slotMinutes + ' minutes';
+        const keys = Object.keys(days).sort();
+        if (!keys.length) {
+          dayLabel.textContent = '';
+          showError('Aucun créneau disponible pour le moment. Écrivez-nous :');
+          return;
+        }
+        minMonth = keys[0].slice(0, 7);
+        maxMonth = keys[keys.length - 1].slice(0, 7);
+        picked = keys[0];
+        month = minMonth;
+        showError('');
+        renderCal(); renderSlots(); updateConfirm();
+      } catch (e) {
+        dayLabel.textContent = '';
+        showError('Impossible de charger les disponibilités. Écrivez-nous :');
+      }
+    }
+
+    const toStep = (n) => {
+      form.style.display = n === 1 ? '' : 'none';
+      step2.style.display = n === 2 ? 'block' : 'none';
+      ind1.classList.toggle('is-active', n === 1);
+      ind2.classList.toggle('is-active', n === 2);
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      toStep(2);
+      loadSlots();
+    });
+    q('[data-booking-back]').addEventListener('click', () => toStep(1));
+
+    confirmBtn.addEventListener('click', async () => {
+      if (!picked || !time || busy) return;
+      busy = true; updateConfirm(); showError('');
+      confirmBtn.textContent = 'Réservation en cours…';
+      const data = Object.fromEntries(new FormData(form).entries());
+      try {
+        const res = await fetch('/api/booking/create', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ...data, date: picked, time }),
+        });
+        if (res.ok) {
+          step3.querySelector('[data-confirm-when]').textContent = fmtDay(picked) + ' à ' + fmtTime(time) + ', en visio.';
+          step3.querySelector('[data-confirm-email]').textContent = data.email || '';
+          step2.style.display = 'none';
+          step3.style.display = 'block';
+          steps.style.display = 'none';
+          return;
+        }
+        if (res.status === 409) {
+          showError('Ce créneau vient d’être pris. Choisissez-en un autre.');
+          busy = false;
+          await loadSlots();
+          showError('Ce créneau vient d’être pris. Choisissez-en un autre.');
+          return;
+        }
+        showError(res.status === 429 ? 'Trop de tentatives. Réessayez dans quelques minutes ou écrivez-nous :' : 'La réservation a échoué. Écrivez-nous :');
+      } catch (e) {
+        showError('La réservation a échoué. Écrivez-nous :');
+      }
+      busy = false; updateConfirm();
+    });
+
     // Sujet pré-rempli depuis le lien (?sujet=creer|ameliorer)
     const sujet = new URLSearchParams(location.search).get('sujet');
     const map = { creer: 0, ameliorer: 2 };
-    const radios = document.querySelectorAll('#step1 .choice-list input[type="radio"]');
+    const radios = form.querySelectorAll('.choice-list input[type="radio"]');
     if (sujet in map && radios[map[sujet]]) radios[map[sujet]].checked = true;
   }
 })();

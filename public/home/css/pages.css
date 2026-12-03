@@ -589,3 +589,30 @@
 }
 .pg:is([data-page*="/"], [data-page^="agence-"]) .section-header-left h2 { font-size: var(--fs-h3-lg); }
 .pg:is([data-page*="/"], [data-page^="agence-"]) .section-header { margin-bottom: var(--sp-36); }
+
+/* Réservation : calendrier + créneaux lus dans Google Agenda */
+.pg .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.pg .booking-back { display: inline-flex; align-items: center; gap: var(--sp-6); margin-bottom: var(--sp-20); font-size: var(--fs-13); font-weight: 600; color: var(--text-3); transition: color var(--dur-fast); }
+.pg .booking-back:hover { color: var(--text); }
+.pg .booking-back .i { transform: scaleX(-1); width: 14px; height: 14px; }
+.pg .cal { margin-bottom: var(--sp-20); }
+.pg .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--sp-12); }
+.pg .cal-title { font-size: var(--fs-15); font-weight: 600; letter-spacing: -.01em; }
+.pg .cal-nav { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border-strong); color: var(--text); transition: border-color var(--dur-fast), background var(--dur-fast), opacity var(--dur-fast); }
+.pg .cal-nav .i { width: 16px; height: 16px; }
+.pg .cal-prev .i { transform: scaleX(-1); }
+.pg .cal-nav:hover:not(:disabled) { border-color: var(--text-highlight); }
+.pg .cal-nav:disabled { opacity: .3; cursor: default; }
+.pg .cal-dow, .pg .cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--sp-4); }
+.pg .cal-dow { margin-bottom: var(--sp-4); text-align: center; font-size: var(--fs-11); font-weight: 600; letter-spacing: .08em; color: var(--text-3); }
+.pg .cal-day { aspect-ratio: 1; border-radius: var(--r-md); border: 1px solid transparent; font-size: var(--fs-14); font-weight: 500; color: var(--text); font-variant-numeric: tabular-nums; transition: border-color var(--dur-fast), background var(--dur-fast), color var(--dur-fast); }
+.pg .cal-day:disabled { color: var(--text-3); opacity: .35; cursor: default; }
+.pg .cal-day:not(:disabled) { border-color: var(--border-strong); }
+.pg .cal-day:not(:disabled):hover { border-color: var(--text-highlight); color: var(--text-highlight); }
+.pg .cal-day.is-selected, .pg .slot.is-selected { background: var(--highlight); border-color: var(--highlight); color: var(--on-highlight, #0b0b0b); }
+.pg .cal-day-label { margin: var(--sp-8) 0 var(--sp-12); }
+.pg .slot-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: var(--sp-20); }
+.pg .contact-error { margin: 0 0 var(--sp-12); padding: var(--sp-12) var(--sp-14); border-radius: var(--r-md); border: 1px solid var(--border-strong); font-size: var(--fs-14); color: var(--text); }
+.pg .contact-error a { text-decoration: underline; text-underline-offset: 3px; }
+.pg .contact-submit:disabled { opacity: .45; cursor: not-allowed; }
+@media (max-width: 480px) { .pg .slot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
