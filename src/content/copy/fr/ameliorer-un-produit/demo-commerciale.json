@@ -1,0 +1,175 @@
+{
+  "meta.title": "Moderniser l’interface de votre SaaS pour mieux vendre | merveilleUX",
+  "meta.description": "Des écrans que vos commerciaux évitent en démo ? On modernise ceux qui comptent devant un client. Chez Katech, des clients signés sur prototype. Audit d’un parcours à 990 € HT.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/ameliorer-un-produit\">Améliorer un produit</a> / <span>Convaincre en démo</span>",
+  "s1.span": "Améliorer un produit · Convaincre en démo",
+  "s1.h1": "Votre produit est solide. <span class=\"serif\">Votre écran doit le montrer en démo.</span>",
+  "s1.p": "Vos commerciaux sautent certains écrans. Vos prospects exigeants comparent, et vos prix deviennent plus durs à défendre. On modernise l’interface des écrans qui comptent devant un client.",
+  "s1.a_t": "Réserver mes 30 minutes",
+  "s1.a": "Voir les tarifs",
+  "s1.li": "Audit d’un parcours 990 € HT",
+  "s1.li_2": "Devis sous 48 h",
+  "s1.li_3": "Premières livraisons sous 5 jours",
+  "s1.li_4": "Sans coupure de service",
+  "s1.p_2": "Chez Katech, des clients signés sur prototype, avant la fin du développement.",
+  "s2.span": "<b>01</b> · Ce que vous vivez",
+  "s2.h2": "Vous vous reconnaissez ?",
+  "s2.h3": "Des écrans qu’on évite de montrer",
+  "s2.p": "En démo, vos commerciaux sautent des parties du produit pour ne pas perdre le prospect. Ce sont souvent celles qui prouvent le mieux votre valeur.",
+  "s2.blockquote": "« Celui-là, je ne le montre pas, je passe directement à la suite. »",
+  "s2.h3_2": "Une qualité perçue en retard",
+  "s2.p_2": "Votre produit fait mieux que celui d’en face, mais il n’en a pas l’air.",
+  "s2.h3_3": "Des tarifs difficiles à défendre",
+  "s2.p_3": "Face aux gros comptes, l’interface ne reflète pas le prix que vous demandez.",
+  "s3.span": "<b>02</b> · Notre approche",
+  "s3.h2": "L’interface « pas assez pro » est un symptôme.",
+  "s3.p": "On ne repeint pas tout. Vos commerciaux savent déjà quels écrans coincent. On part de leurs retours, puis on les vérifie auprès de votre équipe et de vos clients. Si besoin, on fait installer des outils de mesure d’usage par des prestataires spécialisés, et on analyse les données. On retravaille d’abord les écrans où le prospect décroche. Leur nouvelle base visuelle servira ensuite à tout le produit.",
+  "s3.h3": "Ce qu’on fait d’abord",
+  "s3.li": "Les 3 à 5 écrans montrés dans chaque démo",
+  "s3.li_2": "La lisibilité des informations qui prouvent votre valeur",
+  "s3.li_3": "Une direction visuelle cohérente avec votre discours",
+  "s3.h3_2": "Ce qu’on laisse de côté",
+  "s3.li_4": "Les écrans d’administration jamais montrés",
+  "s3.li_5": "Les effets visuels qui ralentissent le produit",
+  "s3.li_6": "Une refonte complète avant d’avoir réglé les écrans clés",
+  "s4.span": "<b>03</b> · Comment ça se passe",
+  "s4.h2": "Des écrans retravaillés pour vos prochaines démos.",
+  "s4.strong": "Appel de 30 min",
+  "s4.span_2": "On regarde une démo",
+  "s4.strong_2": "Recherche",
+  "s4.span_3": "Commerciaux, clients, données d’usage",
+  "s4.strong_3": "Devis",
+  "s4.span_4": "Sous 48 h",
+  "s4.strong_4": "Premières livraisons",
+  "s4.span_5": "Sous 5 jours",
+  "s4.strong_5": "Suivi",
+  "s4.span_6": "Les démos qui aboutissent",
+  "s5.span": "<b>04</b> · Exemple réel",
+  "s5.h2": "Deux produits devenus des arguments de vente.",
+  "s5.img@alt": "Parcours de prise en main du module Presence Management de Geolid, jusqu’au score de complétion",
+  "s5.span_2": "SaaS B2B · Refonte UX & Design System",
+  "s5.h3": "Geolid",
+  "s5.p": "Les commerciaux de Geolid hésitaient à montrer leur module Presence Management. On l’a repensé avec les équipes Ventes, Marketing et Produit. Il est devenu un argument commercial.",
+  "s5.a_t": "Ouvrir le cas Geolid",
+  "s5.img@alt_2": "Écrans de Propale, le SaaS de Katech, conçus par merveilleUX",
+  "s5.span_3": "Nouveau SaaS · Maquettes prototypées & Design System",
+  "s5.h3_2": "Katech",
+  "s5.p_2": "On a conçu pour Katech des maquettes prototypées de Propale, des écrans cliquables comme le vrai produit. Avec elles, Ahmed Kanté, CEO de Katech, a signé ses premiers clients. Le développement n’était même pas terminé.",
+  "s6.span": "Combien ça coûte",
+  "s6.h2": "Une mission ciblée sur les écrans de démo.",
+  "s6.p": "Retravailler les 3 à 5 écrans montrés en démo, c’est le plus souvent une mission au forfait. Vous pouvez aussi commencer par l’audit de votre démo, à 990 € HT.",
+  "s6.a_t": "Voir tous les tarifs",
+  "s6.a": "Audit d’un parcours clé",
+  "s6.strong": "990 € HT",
+  "s6.span_2": "Mission ponctuelle au forfait <em class=\"price-tag\">Le plus courant ici</em>",
+  "s6.strong_2": "2 500 à 8 000 € HT",
+  "s6.span_3": "Abonnement Partenaires Produit",
+  "s6.strong_3": "dès 1 900 € HT / mois",
+  "faq.span": "<b>05</b> · Questions fréquentes",
+  "faq.h2": "Ce qu’on nous demande souvent.",
+  "faq.a_t": "Toutes les questions",
+  "faq.summary": "Combien coûte la refonte des écrans de démo ?",
+  "faq.p_t": "Le plus souvent, c’est une mission au forfait, la plupart entre 2 500 et 8 000 € HT selon le nombre d’écrans. Vous pouvez aussi commencer par l’audit de votre démo, à 990 € HT.",
+  "faq.a_t_2": "Voir les tarifs",
+  "faq.summary_2": "Combien de temps avant de voir la différence en démo ?",
+  "faq.p": "Vous voyez les premières livraisons sous 5 jours après la validation du devis. Les premiers écrans retravaillés peuvent être en démo en quelques semaines. Tout dépend du rythme d’intégration de vos développeurs.",
+  "faq.summary_3": "Nos commerciaux peuvent-ils participer ?",
+  "faq.p_2": "Oui, et on commence par eux. Ils savent quels écrans coincent devant un prospect. On complète leurs retours par des entretiens avec vos clients et, au besoin, par l’analyse de vos données d’usage.",
+  "faq.summary_4": "Comment saurons-nous que ça a marché ?",
+  "faq.p_3": "Avant de commencer, on choisit avec vous un indicateur. Par exemple, la part des démos qui aboutissent à une signature, la durée du cycle de vente ou les objections qui reviennent. On le suit avec vous après la mise en ligne.",
+  "faq.summary_5": "Faut-il refaire tout le produit pour qu’il fasse plus pro ?",
+  "faq.p_4": "Non. On commence par les écrans montrés en démo. On pose au passage une base visuelle (couleurs, typographies, composants) qui servira ensuite au reste du produit. Pas besoin de tout refaire d’un coup.",
+  "faq.summary_6": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+  "faq.p_5": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct.",
+  "faq.summary_7": "Notre produit n’est pas encore développé : un prototype peut-il servir en démo ?",
+  "faq.p_6": "Oui, et c’est souvent le meilleur moment. Pour Katech, on a conçu des maquettes prototypées assez réalistes pour être montrées à des prospects. Leur CEO a signé ses premiers clients avant même la fin du développement. Le prototype sert ensuite de référence à vos développeurs.",
+  "s8.span": "<b>06</b> · Vos autres besoins",
+  "s8.h2": "Ce n’est pas tout à fait votre situation ?",
+  "s8.h3": "Refonte UX d’un SaaS",
+  "s8.p": "Votre interface n’a pas suivi la croissance du produit. On la reprend parcours par parcours, sans tout casser.",
+  "s8.span_t": "Voir",
+  "s8.h3_2": "Simplifier la prise en main",
+  "s8.p_2": "Vos nouveaux clients se perdent et n’utilisent qu’une fraction du produit.",
+  "s8.span_t_2": "Voir",
+  "s8.h3_3": "Design System",
+  "s8.p_3": "Vos développeurs et leurs outils d’IA livrent vite, mais le produit perd en cohérence.",
+  "s8.span_t_3": "Voir",
+  "contact.span": "30 minutes avec Célestin · En visio",
+  "contact.h2": "Montrez-nous l’écran que vos commerciaux évitent.",
+  "contact.p": "Montrez-nous votre produit en partage d’écran : le parcours qui bloque, la démo qui coince, ce qui vous coûte du support. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio · Sans engagement",
+  "contact.span_t": "Pas encore de produit en ligne ?",
+  "contact.a_t_2": "Voir Créer un logiciel",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte la refonte des écrans de démo ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le plus souvent, c’est une mission au forfait, la plupart entre 2 500 et 8 000 € HT selon le nombre d’écrans. Vous pouvez aussi commencer par l’audit de votre démo, à 990 € HT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps avant de voir la différence en démo ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous voyez les premières livraisons sous 5 jours après la validation du devis. Les premiers écrans retravaillés peuvent être en démo en quelques semaines. Tout dépend du rythme d’intégration de vos développeurs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nos commerciaux peuvent-ils participer ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, et on commence par eux. Ils savent quels écrans coincent devant un prospect. On complète leurs retours par des entretiens avec vos clients et, au besoin, par l’analyse de vos données d’usage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment saurons-nous que ça a marché ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Avant de commencer, on choisit avec vous un indicateur. Par exemple, la part des démos qui aboutissent à une signature, la durée du cycle de vente ou les objections qui reviennent. On le suit avec vous après la mise en ligne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il refaire tout le produit pour qu’il fasse plus pro ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. On commence par les écrans montrés en démo. On pose au passage une base visuelle (couleurs, typographies, composants) qui servira ensuite au reste du produit. Pas besoin de tout refaire d’un coup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Notre produit n’est pas encore développé : un prototype peut-il servir en démo ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, et c’est souvent le meilleur moment. Pour Katech, on a conçu des maquettes prototypées assez réalistes pour être montrées à des prospects. Leur CEO a signé ses premiers clients avant même la fin du développement. Le prototype sert ensuite de référence à vos développeurs."
+          }
+        }
+      ]
+    }
+  ]
+}

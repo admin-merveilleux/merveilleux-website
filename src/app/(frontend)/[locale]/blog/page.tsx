@@ -25,21 +25,29 @@ export default async function BlogListingPage({
   })
 
   return (
-    <div className="page-container">
-      <div className="blog-hero">
-        <div className="blog-badge">
-          {currentLocale === 'en' ? 'SaaS Product & UX Insights' : 'Ressources & Stratégie Produit SaaS'}
-        </div>
-        <h1 className="blog-title">
-          {currentLocale === 'en' ? 'The merveilleUX Blog' : 'Le Blog merveilleUX'}
-        </h1>
-        <p className="blog-subtitle">
-          {currentLocale === 'en'
-            ? 'Actionable guides, design methodologies, and UX strategies to grow retention and scale your SaaS platform.'
-            : 'Guides pratiques, méthodologies design et stratégies UX pour booster l’adoption, réduire le churn et faire scaler votre produit SaaS.'}
-        </p>
+    <>
+    <div className="pg">
+      <div className="breadcrumb container" role="navigation" aria-label={currentLocale === 'en' ? 'Breadcrumb' : "Fil d'Ariane"}>
+        <Link href="/">{currentLocale === 'en' ? 'Home' : 'Accueil'}</Link> / <span>Blog</span>
       </div>
+      <section className="hero-section hero-centered">
+        <div className="container">
+          <div className="hero-top">
+            <span className="eyebrow">{currentLocale === 'en' ? 'SaaS Product & UX Insights' : 'Ressources & Stratégie Produit SaaS'}</span>
+            <h1>
+              {currentLocale === 'en' ? <>The merveilleUX <span className="serif">blog</span></> : <>Le blog <span className="serif">merveilleUX</span></>}
+            </h1>
+            <p className="hero-subtitle">
+              {currentLocale === 'en'
+                ? 'Actionable guides, design methodologies, and UX strategies to grow retention and scale your SaaS platform.'
+                : 'Guides pratiques, méthodologies design et stratégies UX pour booster l’adoption, réduire le churn et faire scaler votre produit SaaS.'}
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
 
+    <div className="container blog-wrap">
       <div className="articles-grid">
         {articles.map((art) => {
           const mainImg = typeof art.mainImage === 'object' && art.mainImage ? art.mainImage : null
@@ -62,7 +70,7 @@ export default async function BlogListingPage({
             <Link
               key={art.id}
               href={`/${currentLocale}/blog/article/${art.slug}`}
-              className="article-card"
+              className="article-card glass"
             >
               <div className="card-img-wrapper">
                 <img
@@ -76,7 +84,7 @@ export default async function BlogListingPage({
               <div className="card-content">
                 <div className="card-meta">
                   <span className="card-category">{category}</span>
-                  {dateStr && <span>• {dateStr}</span>}
+                  {dateStr && <span>{dateStr}</span>}
                 </div>
 
                 <h2 className="card-title">{art.title}</h2>
@@ -86,8 +94,8 @@ export default async function BlogListingPage({
                 )}
 
                 <div className="card-footer">
-                  <span>Par {author}</span>
-                  {art.readingTime && <span>{art.readingTime} min</span>}
+                  <span>{currentLocale === 'en' ? 'By' : 'Par'} {author}</span>
+                  {art.readingTime && <span className="card-time"><svg className="i"><use href="#i-clock" /></svg>{art.readingTime} min</span>}
                 </div>
               </div>
             </Link>
@@ -95,5 +103,6 @@ export default async function BlogListingPage({
         })}
       </div>
     </div>
+    </>
   )
 }

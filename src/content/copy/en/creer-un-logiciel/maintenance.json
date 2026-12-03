@@ -1,0 +1,175 @@
+{
+  "meta.title": "Software hosting and maintenance | merveilleUX",
+  "meta.description": "After launch, we host, monitor, back up and improve your software. Monthly subscription from €330 excl. VAT, or from €90 excl. VAT for a website.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/creer-un-logiciel\">Build software</a> / <span>Hosting & maintenance</span>",
+  "s1.span": "Build software · Hosting & maintenance",
+  "s1.h1": "Your software stays online, backed up and up to date, <span class=\"serif\">without you having to deal with it.</span>",
+  "s1.p": "No tech team? After launch, we take over. The monthly subscription covers hosting, backups, security and small improvements.",
+  "s1.a_t": "Book my 30 minutes",
+  "s1.a": "See pricing",
+  "s1.li": "From €330 excl. VAT / month",
+  "s1.li_2": "Continuous monitoring",
+  "s1.li_3": "No minimum term",
+  "s1.li_4": "You own 100% of the code",
+  "s2.span": "<b>01</b> · Where you are now",
+  "s2.h2": "Sound familiar?",
+  "s2.h3": "No one keeping watch",
+  "s2.p": "If the software goes down on a Friday evening, who notices? And who gets it back up? Without monitoring, your customers are the ones who tell you.",
+  "s2.blockquote": "“We found out from a customer, on Monday morning.”",
+  "s2.h3_2": "Updates piling up",
+  "s2.p_2": "Without upkeep, software becomes fragile and vulnerable within a few months.",
+  "s2.h3_3": "Improvements on hold",
+  "s2.p_3": "Your users ask for improvements. But you have no one to make them.",
+  "s3.span": "<b>02</b> · Our approach",
+  "s3.h2": "A simple subscription that keeps your software healthy.",
+  "s3.p": "We know your software, because we designed it. The subscription covers everything that keeps it healthy. And we tell you honestly which improvements are worth it, and which aren’t.",
+  "s3.h3": "What’s included",
+  "s3.li": "Hosting, with continuous checks that it’s up and running",
+  "s3.li_2": "Daily backups and security updates",
+  "s3.li_3": "Fixes and small improvements every month",
+  "s3.h3_2": "What isn’t",
+  "s3.li_4": "Big improvements, quoted separately at a set price",
+  "s3.li_5": "Redesigns that real use doesn’t justify",
+  "s3.li_6": "Software built by someone else, until we’ve taken it over",
+  "s4.span": "<b>03</b> · How it works",
+  "s4.h2": "After launch, we take over.",
+  "s4.strong": "Launch",
+  "s4.span_2": "Monitoring switched on",
+  "s4.strong_2": "Every day",
+  "s4.span_3": "Automatic backup",
+  "s4.strong_3": "Every month",
+  "s4.span_4": "Fixes and small improvements",
+  "s4.strong_4": "If something breaks",
+  "s4.span_5": "We step in based on urgency",
+  "s4.strong_5": "Big improvement",
+  "s4.span_6": "At a set price",
+  "s5.span": "<b>04</b> · Real example",
+  "s5.h2": "An app we’ve maintained since launch.",
+  "s5.img@alt": "Screens of the ADEMOVA app, designed and built by merveilleUX",
+  "s5.span_2": "Build software · Strategy, development & maintenance",
+  "s5.h3": "ADEMOVA",
+  "s5.p": "We designed and built the app. Since launch, we’ve maintained it through the monthly subscription. It covers hosting, backups, fixes and improvements.",
+  "s5.a_t": "Open the case study",
+  "s5.span_3": "What the subscription includes",
+  "s5.strong": "Continuous",
+  "s5.span_4": "checks that it’s online",
+  "s5.strong_2": "Every day",
+  "s5.span_5": "a backup of your data",
+  "s5.span_6": "minimum commitment",
+  "s6.span": "What it costs",
+  "s6.h2": "A monthly subscription, with no minimum term.",
+  "s6.p": "The amount depends on the size of the software and its hosting. We price it in the initial quote, along with the rest of the project. You can stop whenever you like, and we hand everything over.",
+  "s6.a_t": "See all pricing",
+  "s6.span_2": "Software",
+  "s6.strong": "from €330 excl. VAT / month",
+  "s6.span_3": "Website",
+  "s6.strong_2": "from €90 excl. VAT / month",
+  "s6.span_4": "Big improvements",
+  "s6.strong_3": "set price, on quote",
+  "s7.span": "<b>05</b> · FAQ",
+  "s7.h2": "What people often ask us.",
+  "s7.a_t": "All questions",
+  "s7.summary": "How much does the subscription cost?",
+  "s7.p_t": "From €330 excl. VAT per month for software, and from €90 excl. VAT per month for a website. The exact amount depends on the size of the software and its hosting. We price it in the initial quote, along with the rest of the project.",
+  "s7.a_t_2": "See pricing",
+  "s7.summary_2": "What happens if the software goes down?",
+  "s7.p": "It’s monitored continuously, and we get an automatic alert. You don’t need to tell us. If it’s urgent (software unreachable, payments blocked…), we step in within hours. For a less serious problem, we step in within the first few working days.",
+  "s7.summary_3": "What is a “small improvement”?",
+  "s7.p_2": "An adjustment that doesn’t change how the software is organised. For example an extra field, a label, a calculation rule or an export. Beyond that, we give you a set price before we start.",
+  "s7.summary_4": "Is my data backed up?",
+  "s7.p_3": "Yes, every day. If something goes wrong, we can restore a recent version of your data.",
+  "s7.summary_5": "Is there a minimum term?",
+  "s7.p_4": "No. You can stop the subscription whenever you like.",
+  "s7.summary_6": "Can you maintain software you didn’t build?",
+  "s7.p_t_2": "Not straight away. We start with an audit, then we fix what needs fixing. After that, we know it as well as if we had built it, and the maintenance subscription takes over. We often do this for an app launched with Lovable, Claude or Supabase. That first work is still a good starting point.",
+  "s7.a_t_3": "See Improve a product",
+  "s7.summary_7": "What happens if I stop the subscription?",
+  "s7.p_5": "The software and the code belong to you. We hand everything over to your new provider or your developer.",
+  "s8.span": "<b>06</b> · Other needs",
+  "s8.h2": "Not quite your situation?",
+  "s8.h3": "Replace an Excel file",
+  "s8.p": "Your spreadsheet has grown too big, and your teams lose hours on it every week.",
+  "s8.span_t": "See",
+  "s8.h3_2": "Business software",
+  "s8.p_2": "Off-the-shelf software is too rigid, or your homemade tool has become hard to change.",
+  "s8.span_t_2": "See",
+  "s8.h3_3": "Sell online",
+  "s8.p_3": "You want to turn your know-how into a service your customers pay for online.",
+  "s8.span_t_3": "See",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Let’s talk about your software after launch.",
+  "contact.p": "Show us your software, or the one you’re about to launch. In 30 minutes, we’ll tell you honestly what to watch first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does the subscription cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From €330 excl. VAT per month for software, and from €90 excl. VAT per month for a website. The exact amount depends on the size of the software and its hosting. We price it in the initial quote, along with the rest of the project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the software goes down?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It’s monitored continuously, and we get an automatic alert. You don’t need to tell us. If it’s urgent (software unreachable, payments blocked…), we step in within hours. For a less serious problem, we step in within the first few working days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a “small improvement”?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An adjustment that doesn’t change how the software is organised. For example an extra field, a label, a calculation rule or an export. Beyond that, we give you a set price before we start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data backed up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, every day. If something goes wrong, we can restore a recent version of your data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a minimum term?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You can stop the subscription whenever you like."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you maintain software you didn’t build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not straight away. We start with an audit, then we fix what needs fixing. After that, we know it as well as if we had built it, and the maintenance subscription takes over. We often do this for an app launched with Lovable, Claude or Supabase. That first work is still a good starting point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I stop the subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The software and the code belong to you. We hand everything over to your new provider or your developer."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+<main>
+  <!-- 1. Hero : le canevas -->
+  <section class="v2-hero">
+    <div class="container">
+      <span class="v2-kicker">{{s1.span}}</span>
+
+      <div class="stage">
+        <div class="frame">
+          <i></i><i></i><i></i><i></i>
+          <span class="frame-label" aria-hidden="true">{{s1.span_2}}</span>
+          <h1 class="v2-title">{{s1.h1}}</h1>
+          <span class="frame-size" aria-hidden="true">{{s1.span_3}}</span>
+        </div>
+
+        <div class="cursor cursor--celestin" aria-hidden="true">
+          <svg><use href="#i-pointer"/></svg>
+          <span class="cursor-pill">{{s1.span_4}}</span>
+        </div>
+        <div class="cursor cursor--jessy" aria-hidden="true">
+          <svg><use href="#i-pointer"/></svg>
+          <span class="cursor-pill">{{s1.span_5}}</span>
+        </div>
+
+        <span class="pin pin--a glass" aria-hidden="true"><svg class="i"><use href="#i-clock"/></svg>{{s1.span_t}}</span>
+        <span class="pin pin--b glass" aria-hidden="true"><svg class="i"><use href="#i-zap"/></svg>{{s1.span_t_2}}</span>
+        <span class="pin pin--c glass" aria-hidden="true"><svg class="i"><use href="#i-code"/></svg>{{s1.span_t_3}}</span>
+      </div>
+
+      <p class="v2-lead">{{s1.p}}</p>
+      <div class="v2-actions">
+        <a class="btn btn--primary" href="#rendez-vous">{{s1.a}}</a>
+        <a class="btn btn--glass glass" href="#avant-apres">{{s1.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
+      </div>
+    </div>
+
+    <div class="horizon-wrap" aria-hidden="true">
+      <div class="horizon-glow"></div>
+      <div class="horizon"></div>
+    </div>
+    <div class="container" style="margin-top:-300px">
+      <div class="proof">
+        <span class="proof-label">{{s1.span_6}}</span>
+        <div class="proof-logos"><img src="/home/assets/logo-ademova.svg" alt="{{s1.img@alt}}"><img src="/home/assets/logo-geolid.svg" alt="{{s1.img@alt_2}}"><img src="/home/assets/logo-socialbox.svg" alt="{{s1.img@alt_3}}"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Manifeste -->
+  <section class="manifesto">
+    <div class="container">
+      <p data-reveal>{{s2.p}}</p>
+    </div>
+  </section>
+
+  <!-- 3. Avant / Après -->
+  <section class="section" id="chemins" style="padding-top:0">
+    <div class="container">
+      <div class="v2-head">
+        <div>
+          <span class="v2-num">{{chemins.span}}</span>
+          <h2 class="h2">{{chemins.h2}}</h2>
+        </div>
+      </div>
+
+      <div class="seg paths-tabs glass" role="tablist" aria-label="{{chemins.div@aria-label}}">
+        <button role="tab" id="t-idee" aria-controls="p-idee" aria-selected="true"><svg class="i"><use href="#i-bulb"/></svg>{{t-idee.button_t}}</button>
+        <button role="tab" id="t-produit" aria-controls="p-produit" aria-selected="false" tabindex="-1"><svg class="i"><use href="#i-dashboard"/></svg>{{t-produit.button_t}}</button>
+      </div>
+
+      <div class="path" role="tabpanel" id="p-idee" aria-labelledby="t-idee">
+        <div class="path-copy">
+          <h3 class="path-title">{{p-idee.h3}}</h3>
+          <p>{{p-idee.p}}</p>
+          <p class="note">{{p-idee.p_2}}</p>
+          <a class="btn btn--primary" href="/creer-un-logiciel">{{p-idee.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="path-list">
+          <article class="benefit glass"><span class="benefit-n">01</span><h3>{{p-idee.h3_2}}</h3><p>{{p-idee.p_3}}</p></article>
+          <article class="benefit glass"><span class="benefit-n">02</span><h3>{{p-idee.h3_3}}</h3><p>{{p-idee.p_4}}</p></article>
+          <article class="benefit glass"><span class="benefit-n">03</span><h3>{{p-idee.h3_4}}</h3><p>{{p-idee.p_5}}</p></article>
+        </div>
+      </div>
+
+      <div class="path" role="tabpanel" id="p-produit" aria-labelledby="t-produit" hidden>
+        <div class="path-copy">
+          <h3 class="path-title">{{p-produit.h3}}</h3>
+          <p>{{p-produit.p}}</p>
+          <p class="note">{{p-produit.p_2}}</p>
+          <a class="btn btn--primary" href="/ameliorer-un-produit">{{p-produit.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="path-list">
+          <article class="benefit glass"><span class="benefit-n">01</span><h3>{{p-produit.h3_2}}</h3><p>{{p-produit.p_3}}</p></article>
+          <article class="benefit glass"><span class="benefit-n">02</span><h3>{{p-produit.h3_3}}</h3><p>{{p-produit.p_4}}</p></article>
+          <article class="benefit glass"><span class="benefit-n">03</span><h3>{{p-produit.h3_4}}</h3><p>{{p-produit.p_5}}</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Deux chemins -->
+  <section class="section" id="avant-apres">
+    <div class="container">
+      <div class="v2-head">
+        <div>
+          <span class="v2-num">{{avant-apres.span}}</span>
+          <h2 class="h2">{{avant-apres.h2}}</h2>
+        </div>
+        <p>{{avant-apres.p}}</p>
+      </div>
+
+      <div class="ba glass">
+        <!-- Avant -->
+        <div class="ba-layer ba-before sheet" aria-hidden="true">
+          <span class="ba-tag">{{avant-apres.span_2}}</span>
+          <div class="sheet-bar"><b>{{avant-apres.b}}</b><div class="sheet-fx">{{avant-apres.div}}</div></div>
+          <div class="sheet-grid">
+            <div class="h"></div><div class="h">{{avant-apres.div_2}}</div><div class="h">{{avant-apres.div_3}}</div><div class="h">{{avant-apres.div_4}}</div><div class="h x">{{avant-apres.div_5}}</div><div class="h x">{{avant-apres.div_6}}</div><div class="h x">{{avant-apres.div_7}}</div>
+            <div class="r">1</div><div class="th">{{avant-apres.div_8}}</div><div class="th">{{avant-apres.div_9}}</div><div class="th">{{avant-apres.div_10}}</div><div class="th x">{{avant-apres.div_11}}</div><div class="th x">{{avant-apres.div_12}}</div><div class="th x">{{avant-apres.div_13}}</div>
+            <div class="r">2</div><div>{{avant-apres.div_14}}</div><div>12/03</div><div>{{avant-apres.div_15}}</div><div class="x">1 200</div><div class="x"></div><div class="x">{{avant-apres.div_16}}</div>
+            <div class="r">3</div><div class="y">{{avant-apres.div_17}}</div><div class="y">12/3/24</div><div class="y">{{avant-apres.div_18}}</div><div class="y x">{{avant-apres.div_19}}</div><div class="y x">{{avant-apres.div_20}}</div><div class="y red x">{{avant-apres.div_21}}</div>
+            <div class="r">4</div><div>{{avant-apres.div_22}}</div><div></div><div>{{avant-apres.div_23}}</div><div class="err sel x">{{avant-apres.div_24}}</div><div class="x">???</div><div class="x">{{avant-apres.div_25}}</div>
+            <div class="r">5</div><div>{{avant-apres.div_26}}</div><div>03/04</div><div>{{avant-apres.div_27}}</div><div class="x">4 500</div><div class="x"></div><div class="x"></div>
+            <div class="r">6</div><div class="o">{{avant-apres.div_28}}</div><div class="o">15-04</div><div class="o">{{avant-apres.div_29}}</div><div class="o err x">{{avant-apres.div_30}}</div><div class="o red x">{{avant-apres.div_31}}</div><div class="o x">{{avant-apres.div_32}}</div>
+            <div class="r">7</div><div>{{avant-apres.div_33}}</div><div>22/04</div><div></div><div class="x">2 300</div><div class="x">{{avant-apres.div_34}}</div><div class="red x">{{avant-apres.div_35}}</div>
+            <div class="r">8</div><div>{{avant-apres.div_36}}</div><div>02/05</div><div>{{avant-apres.div_37}}</div><div class="x">0</div><div class="x"></div><div class="x"></div>
+            <div class="r">9</div><div class="th">{{avant-apres.div_38}}</div><div></div><div></div><div class="err x">{{avant-apres.div_39}}</div><div class="x"></div><div class="x"></div>
+          </div>
+          <div class="sheet-tabs"><span class="on">{{avant-apres.span_3}}</span><span>{{avant-apres.span_4}}</span><span>{{avant-apres.span_5}}</span><span>{{avant-apres.span_6}}</span></div>
+        </div>
+
+        <!-- Après -->
+        <div class="ba-layer ba-after app" aria-hidden="true">
+          <span class="ba-tag">{{avant-apres.span_7}}</span>
+          <aside class="app-side">
+            <div class="app-logo">{{avant-apres.div_40}}</div>
+            <span class="on"><svg class="i"><use href="#i-dashboard"/></svg>{{avant-apres.span_t}}</span>
+            <span><svg class="i"><use href="#i-calendar"/></svg>{{avant-apres.span_t_2}}</span>
+            <span><svg class="i"><use href="#i-file"/></svg>{{avant-apres.span_t_3}}</span>
+            <span><svg class="i"><use href="#i-users"/></svg>{{avant-apres.span_t_4}}</span>
+          </aside>
+          <div class="app-main">
+            <div class="app-top"><h4>{{avant-apres.h4}}</h4><div class="app-search"><svg class="i"><use href="#i-search"/></svg>{{avant-apres.div_t}}</div></div>
+            <div class="app-kpis">
+              <div class="kpi glass"><span>{{avant-apres.span_8}}</span><b>2</b></div>
+              <div class="kpi glass"><span>{{avant-apres.span_9}}</span><b>12</b></div>
+              <div class="kpi glass"><span>{{avant-apres.span_10}}</span><b>{{avant-apres.b_2}}</b></div>
+            </div>
+            <div class="app-rows">
+              <div class="app-row"><span>{{avant-apres.span_11}}</span><span>{{avant-apres.span_12}}</span><b>{{avant-apres.b_3}}</b></div>
+              <div class="app-row"><span>{{avant-apres.span_13}}</span><span class="st st--ok">{{avant-apres.span_14}}</span><b>{{avant-apres.b_4}}</b></div>
+              <div class="app-row"><span>{{avant-apres.span_15}}</span><span class="st st--run">{{avant-apres.span_16}}</span><b>{{avant-apres.b_5}}</b></div>
+              <div class="app-row"><span>{{avant-apres.span_17}}</span><span class="st st--ok">{{avant-apres.span_18}}</span><b>{{avant-apres.b_6}}</b></div>
+              <div class="app-row"><span>{{avant-apres.span_19}}</span><span class="st st--warn">{{avant-apres.span_20}}</span><b>{{avant-apres.b_7}}</b></div>
+              <div class="app-row"><span>{{avant-apres.span_21}}</span><span class="st st--warn">{{avant-apres.span_22}}</span><b>{{avant-apres.b_8}}</b></div>
+            </div>
+          </div>
+        </div>
+
+        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="{{avant-apres.input@aria-label}}">
+        <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg class="i"><use href="#i-move-h"/></svg></span></div>
+      </div>
+      <p class="ba-caption"><svg class="i"><use href="#i-move-h"/></svg>{{avant-apres.p_t}}</p>
+    </div>
+  </section>
+
+  <!-- 5. Réalisations empilées -->
+  <section class="section" id="realisations">
+    <div class="container">
+      <div class="v2-head">
+        <div>
+          <span class="v2-num">{{realisations.span}}</span>
+          <h2 class="h2">{{realisations.h2}}</h2>
+        </div>
+        <a class="link-arrow" href="/realisations">{{realisations.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
+      </div>
+
+      <div class="cases">
+        <article class="case" style="--i:0">
+          <div class="case-copy">
+            <div class="tags"><span class="tag">{{realisations.span_2}}</span><span class="tag">{{realisations.span_3}}</span></div>
+            <h3>{{realisations.h3}}</h3>
+            <p>{{realisations.p}}</p>
+            <a class="link-arrow" href="https://www.merveilleux.design/fr/blog/article/ademova-product-builders">{{realisations.a_t_2}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
+            <div class="case-metric"><b>{{realisations.b}}</b><span>{{realisations.span_4}}</span></div>
+          </div>
+          <div class="case-media"><img src="/home/assets/ademova-ecrans.webp" alt="{{realisations.img@alt}}" loading="lazy"></div>
+        </article>
+        <article class="case" style="--i:1">
+          <div class="case-copy">
+            <div class="tags"><span class="tag">{{realisations.span_5}}</span><span class="tag">{{realisations.span_6}}</span></div>
+            <h3>{{realisations.h3_2}}</h3>
+            <p>{{realisations.p_2}}</p>
+            <a class="link-arrow" href="https://www.merveilleux.design/fr/blog/article/cas-client-geolid-ux-croissance">{{realisations.a_t_3}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
+            <div class="case-metric"><b>{{realisations.b_2}}</b><span>{{realisations.span_7}}</span></div>
+          </div>
+          <div class="case-media"><img src="/home/assets/geolid-ecrans.webp" alt="{{realisations.img@alt_2}}" loading="lazy"></div>
+        </article>
+        <article class="case" style="--i:2">
+          <div class="case-copy">
+            <div class="tags"><span class="tag">{{realisations.span_8}}</span><span class="tag">{{realisations.span_9}}</span></div>
+            <h3>{{realisations.h3_3}}</h3>
+            <p>{{realisations.p_3}}</p>
+            <div class="case-metric"><b>{{realisations.b_3}}</b><span>{{realisations.span_10}}</span></div>
+          </div>
+          <div class="case-media"><img src="/home/assets/socialbox-ecrans.webp" alt="{{realisations.img@alt_3}}" loading="lazy"></div>
+        </article>
+        <article class="case" style="--i:3">
+          <div class="case-copy">
+            <div class="tags"><span class="tag">{{realisations.span_11}}</span><span class="tag">{{realisations.span_12}}</span></div>
+            <h3>{{realisations.h3_4}}</h3>
+            <p>{{realisations.p_4}}</p>
+            <div class="case-metric"><b>{{realisations.b_4}}</b><span>{{realisations.span_13}}</span></div>
+          </div>
+          <div class="case-media"><img src="/home/assets/merveilleux-blog-manager.webp" alt="{{realisations.img@alt_4}}" loading="lazy"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Déroulé -->
+  <section class="section" id="deroule">
+    <div class="container">
+      <div class="v2-head">
+        <div>
+          <span class="v2-num">{{deroule.span}}</span>
+          <h2 class="h2">{{deroule.h2}}</h2>
+        </div>
+        <p>{{deroule.p}}</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-message"/></svg></span><span class="step-time">{{deroule.span_2}}</span><h3>{{deroule.h3}}</h3><p>{{deroule.p_2}}</p></li>
+        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-file"/></svg></span><span class="step-time">{{deroule.span_3}}</span><h3>{{deroule.h3_2}}</h3><p>{{deroule.p_3}}</p></li>
+        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-zap"/></svg></span><span class="step-time">{{deroule.span_4}}</span><h3>{{deroule.h3_3}}</h3><p>{{deroule.p_4}}</p></li>
+        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-wrench"/></svg></span><span class="step-time">{{deroule.span_5}}</span><h3>{{deroule.h3_4}}</h3><p>{{deroule.p_5}}</p></li>
+      </ol>
+      <ul class="facts">
+        <li class="chip"><svg class="i"><use href="#i-check"/></svg>{{deroule.li_t}}</li>
+        <li class="chip"><svg class="i"><use href="#i-check"/></svg>{{deroule.li_t_2}}</li>
+        <li class="chip"><svg class="i"><use href="#i-check"/></svg>{{deroule.li_t_3}}</li>
+        <li class="chip"><svg class="i"><use href="#i-check"/></svg>{{deroule.li_t_4}}</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Équipe -->
+  <section class="section" id="studio">
+    <div class="container">
+      <div class="v2-head">
+        <div>
+          <span class="v2-num">{{studio.span}}</span>
+          <h2 class="h2">{{studio.h2}}</h2>
+        </div>
+        <p>{{studio.p}}</p>
+      </div>
+      <div class="duo">
+        <article class="mate glass" style="--c:var(--accent);--on-c:var(--on-accent)">
+          <header class="mate-top">
+            <span class="avatar"><img src="/home/assets/celestin.png" alt="{{studio.img@alt}}" loading="lazy"><i class="presence" aria-hidden="true"></i></span>
+            <div class="mate-id"><h3>{{studio.h3}}</h3><span>{{studio.span_2}}</span></div>
+            <span class="mate-cursor" aria-hidden="true"><svg><use href="#i-pointer"/></svg>{{studio.span_t}}</span>
+          </header>
+          <span class="eyebrow">{{studio.span_3}}</span>
+          <p class="mate-head">{{studio.p_2}}</p>
+          <p class="mate-text">{{studio.p_3}}</p>
+        </article>
+        <article class="mate glass" style="--c:var(--highlight);--on-c:var(--on-highlight)">
+          <header class="mate-top">
+            <span class="avatar"><img src="/home/assets/jessy.png" alt="{{studio.img@alt_2}}" loading="lazy"><i class="presence" aria-hidden="true"></i></span>
+            <div class="mate-id"><h3>{{studio.h3_2}}</h3><span>{{studio.span_4}}</span></div>
+            <span class="mate-cursor" aria-hidden="true"><svg><use href="#i-pointer"/></svg>{{studio.span_t_2}}</span>
+          </header>
+          <span class="eyebrow">{{studio.span_5}}</span>
+          <p class="mate-head">{{studio.p_4}}</p>
+          <p class="mate-text">{{studio.p_5}}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Appel final -->
+  <section class="call" id="rendez-vous">
+    <div class="container">
+      <div class="call-card glass">
+        <div class="call-copy">
+          <span class="v2-num">{{rendez-vous.span}}</span>
+          <h2 class="call-title">{{rendez-vous.h2}}</h2>
+          <p class="lead">{{rendez-vous.p}}</p>
+          <div class="call-actions">
+            <a class="btn btn--primary" href="/contact">{{rendez-vous.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
+            <div class="call-host">
+              <span class="avatar"><img src="/home/assets/celestin.png" alt="{{rendez-vous.img@alt}}"><i class="presence" aria-hidden="true"></i></span>
+              <div><b>{{rendez-vous.b}}</b><span>{{rendez-vous.span_2}}</span></div>
+            </div>
+          </div>
+        </div>
+        <ol class="call-steps">
+          <li><span class="call-n">01</span><div><b>{{rendez-vous.b_2}}</b><p>{{rendez-vous.p_2}}</p></div></li>
+          <li><span class="call-n">02</span><div><b>{{rendez-vous.b_3}}</b><p>{{rendez-vous.p_3}}</p></div></li>
+          <li><span class="call-n">03</span><div><b>{{rendez-vous.b_4}}</b><p>{{rendez-vous.p_4}}</p></div></li>
+          <li class="call-next"><svg class="i"><use href="#i-circle-check"/></svg><p>{{rendez-vous.p_5}}</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>

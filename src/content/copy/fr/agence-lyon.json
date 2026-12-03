@@ -1,0 +1,192 @@
+{
+  "meta.title": "Agence développement logiciel sur mesure à Lyon | merveilleUX",
+  "meta.description": "Conception et développement de logiciels sur mesure à Lyon. Vous travaillez en direct avec Célestin Lebéhot, associé de merveilleUX. Au forfait, dès 1 500 € HT.",
+  "top.div@aria-label": "Fil d’Ariane",
+  "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/agence\">Notre studio</a> / <span>Agence à Lyon</span>",
+  "s1.span": "Agence à Lyon",
+  "s1.h1": "Agence de conception et développement de logiciels <span class=\"serif\">à Lyon.</span>",
+  "s1.p": "merveilleUX, c’est deux associés. À Lyon, Célestin vous suit du premier appel à la mise en ligne. Jessy vous rejoint pour les ateliers de conception. Personne entre vous et votre logiciel.",
+  "s1.a_t": "Réserver 30 minutes",
+  "s1.li": "Dès 1 500 € HT",
+  "s1.li_2": "Devis sous 48 h",
+  "s1.li_3": "Premières livraisons sous 5 jours",
+  "s1.li_4": "Code 100 % à vous",
+  "s2.p": "Ils nous ont fait confiance",
+  "s2.img@alt": "ADEMOVA",
+  "s2.img@alt_2": "Geolid",
+  "s2.img@alt_3": "Social Box",
+  "s2.span": "Katech",
+  "s2.a_t": "Voir nos réalisations",
+  "s3.span": "<b>01</b> · Ce qu’on fait à Lyon",
+  "s3.h2": "Deux façons de travailler ensemble.",
+  "s3.span_2": "Créer un logiciel sur mesure",
+  "s3.p": "Pour les dirigeants et fondateurs de la région lyonnaise, sans équipe technique. Une idée, votre façon de travailler ou une application faite avec Lovable ou Claude devient un vrai logiciel. Vous connaissez le prix avant de commencer.",
+  "s3.p_2": "Logiciel métier dès 3 900 € HT",
+  "s3.a_t": "Créer un logiciel",
+  "s3.span_3": "Améliorer un produit existant",
+  "s3.p_3": "Pour les entreprises dont le produit est déjà en ligne, même si vous l’avez construit vous-même. Plus de ventes, une meilleure adoption, des nouveautés livrées plus vite. Avec votre équipe technique, ou à sa place si vous n’en avez pas.",
+  "s3.p_4": "Audit d’un parcours 990 € HT",
+  "s3.a_t_2": "Améliorer un produit",
+  "s3.p_5": "On est aussi à <a href=\"/agence-paris\">Paris</a>. Voir <a href=\"/realisations\">nos réalisations</a> et <a href=\"/tarifs\">nos tarifs</a>.",
+  "nous-rencontrer.figcaption": "À fournir : photo de la salle Mitwit à Lyon, ou carte fixe des deux salles<code>assets/salle-lyon.webp</code>",
+  "nous-rencontrer.span": "Qui vous rencontrez, et où",
+  "nous-rencontrer.h2": "On vous reçoit pour vos ateliers, à Bellecour ou à la Part-Dieu.",
+  "nous-rencontrer.img@alt": "Célestin Lebéhot",
+  "nous-rencontrer.strong": "Célestin Lebéhot",
+  "nous-rencontrer.span_2": "Basé à Lyon · premier appel et suivi du projet",
+  "nous-rencontrer.img@alt_2": "Jessy Nankou",
+  "nous-rencontrer.strong_2": "Jessy Nankou",
+  "nous-rencontrer.span_3": "Vient de Paris pour les ateliers de conception",
+  "nous-rencontrer.p": "Pour les moments importants (cadrage, ateliers avec vos équipes, présentation des maquettes), on réserve une salle de réunion chez Mitwit, là où c’est le plus simple pour vous :",
+  "nous-rencontrer.strong_3": "Bellecour :",
+  "nous-rencontrer.span_t": "8 place Antonin Poncet, Lyon 2",
+  "nous-rencontrer.sup": "e",
+  "nous-rencontrer.span_t_2": ". Métro Bellecour (lignes A et D).",
+  "nous-rencontrer.a_t": "Itinéraire",
+  "nous-rencontrer.strong_4": "Part-Dieu :",
+  "nous-rencontrer.span_t_3": "27 rue Maurice Flandin, Lyon 3",
+  "nous-rencontrer.sup_2": "e",
+  "nous-rencontrer.span_t_4": ", à deux pas de la gare Part-Dieu.",
+  "nous-rencontrer.a_t_2": "Itinéraire",
+  "nous-rencontrer.p_2": "Ou on vient dans vos locaux, si c’est plus simple. Le reste du temps, on avance à distance.",
+  "faq.span": "<b>02</b> · Questions fréquentes",
+  "faq.h2": "Travailler avec un studio à Lyon.",
+  "faq.summary": "Faut-il être à Lyon pour travailler avec vous ?",
+  "faq.p": "Non. L’essentiel du travail avance à distance, et on travaille avec des clients partout en France et en Europe. Être à Lyon permet simplement de se voir facilement pour les moments importants.",
+  "faq.summary_2": "Venez-vous dans nos locaux, à Lyon et autour ?",
+  "faq.p_2": "Oui. Pour un atelier, Célestin vient dans vos locaux à Lyon et dans la métropole. Jessy se déplace aussi pour les ateliers de conception. Ailleurs en Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), on en parle dès le premier appel.",
+  "faq.summary_3": "Combien coûte un logiciel sur mesure à Lyon ?",
+  "faq.p_t": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un ",
+  "faq.strong": "logiciel métier dès 3 900 € HT",
+  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "faq.a_t": "Voir tous les tarifs",
+  "faq.summary_4": "Pourrons-nous aussi travailler avec Jessy, qui est à Paris ?",
+  "faq.p_3": "Oui. Jessy conçoit les écrans de votre logiciel. Il participe au second appel en visio, puis vient à Lyon pour animer les ateliers de conception avec vos équipes. Vous travaillez avec nous deux, quelle que soit votre ville.",
+  "faq.summary_5": "Notre projet est confidentiel : signez-vous un accord de confidentialité ?",
+  "faq.p_4": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct.",
+  "faq.p_t_3": "D’autres questions ?",
+  "faq.a_t_2": "Voir toutes les questions fréquentes",
+  "contact.span": "30 minutes avec Célestin · En visio ou à Lyon",
+  "contact.h2": "Rencontrons-nous à Lyon.",
+  "contact.p": "Montrez-nous où vous en êtes : une idée, des maquettes, un prototype, votre façon de travailler ou votre produit. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier. En visio, ou autour d’un café à Lyon.",
+  "contact.span_2": "<strong>Des pistes utilisables tout de suite,</strong> même si on ne travaille pas ensemble.",
+  "contact.span_3": "<strong>Un avis honnête :</strong> si on n’est pas les bons interlocuteurs, on vous le dit.",
+  "contact.span_4": "<strong>Si on peut vous aider,</strong> un second appel avec Jessy, puis votre devis.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Stratégie, métier & rentabilité",
+  "contact.a_t": "Réserver mes 30 minutes",
+  "contact.span_6": "Gratuit · En visio ou à Lyon · Sans engagement",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.merveilleux.design/agence-lyon/#agence",
+          "name": "merveilleUX, Agence à Lyon",
+          "url": "https://www.merveilleux.design/agence-lyon/",
+          "description": "Conception et développement de logiciels sur mesure à Lyon.",
+          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "priceRange": "dès 1 500 € HT",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "8 place Antonin Poncet",
+            "addressLocality": "Lyon",
+            "postalCode": "69002",
+            "addressCountry": "FR"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Lyon"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Auvergne-Rhône-Alpes"
+            }
+          ],
+          "employee": {
+            "@type": "Person",
+            "name": "Célestin Lebéhot",
+            "sameAs": "https://www.linkedin.com/in/celestin-lebehot/"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "merveilleUX",
+            "url": "https://www.merveilleux.design/"
+          },
+          "location": [
+            {
+              "@type": "Place",
+              "name": "Mitwit Bellecour",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "8 place Antonin Poncet",
+                "addressLocality": "Lyon",
+                "postalCode": "69002",
+                "addressCountry": "FR"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Mitwit Part-Dieu",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "27 rue Maurice Flandin",
+                "addressLocality": "Lyon",
+                "postalCode": "69003",
+                "addressCountry": "FR"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Faut-il être à Lyon pour travailler avec vous ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. L’essentiel du travail avance à distance, et on travaille avec des clients partout en France et en Europe. Être à Lyon permet simplement de se voir facilement pour les moments importants."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Venez-vous dans nos locaux, à Lyon et autour ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Pour un atelier, Célestin vient dans vos locaux à Lyon et dans la métropole. Jessy se déplace aussi pour les ateliers de conception. Ailleurs en Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), on en parle dès le premier appel."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Combien coûte un logiciel sur mesure à Lyon ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Pourrons-nous aussi travailler avec Jessy, qui est à Paris ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Jessy conçoit les écrans de votre logiciel. Il participe au second appel en visio, puis vient à Lyon pour animer les ateliers de conception avec vos équipes. Vous travaillez avec nous deux, quelle que soit votre ville."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Notre projet est confidentiel : signez-vous un accord de confidentialité ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, bien sûr. On signe un accord de confidentialité (NDA). Vos données, votre roadmap et vos écrans ne sont jamais montrés publiquement sans votre accord. Et on ne travaille jamais en même temps pour un concurrent direct."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

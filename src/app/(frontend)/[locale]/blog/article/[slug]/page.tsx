@@ -19,28 +19,10 @@ const customConverters: JSXConvertersFunction = ({ defaultConverters }) => ({
     const isSvg = url.endsWith('.svg')
 
     return (
-      <figure style={{ margin: '36px 0', textAlign: 'center' }}>
-        <img
-          src={url}
-          alt={alt}
-          style={{
-            maxWidth: '100%',
-            height: 'auto',
-            borderRadius: '12px',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
-            boxShadow: '0 12px 32px rgba(0, 0, 0, 0.45)',
-            display: 'block',
-            margin: '0 auto',
-            ...(isSvg ? { background: '#ffffff', padding: '20px' } : {}),
-          }}
-        />
+      <figure className="article-figure">
+        <img src={url} alt={alt} className={isSvg ? 'is-svg' : undefined} />
         {alt && (
-          <figcaption style={{
-            fontSize: '13px',
-            color: '#8b949e',
-            marginTop: '12px',
-            fontStyle: 'italic',
-          }}>
+          <figcaption>
             {alt}
           </figcaption>
         )}
@@ -149,13 +131,13 @@ export default async function ArticleDetailPage({
   }
 
   return (
-    <article className="article-container">
+    <article className="container article-container">
       {/* Breadcrumb */}
       <nav className="breadcrumb">
         <Link href={`/${currentLocale}/blog`}>
           {currentLocale === 'en' ? 'Blog' : 'Blog'}
         </Link>
-        <span>›</span>
+        <svg className="i"><use href="#i-chevron-right" /></svg>
         <span>{category}</span>
       </nav>
 
@@ -168,8 +150,8 @@ export default async function ArticleDetailPage({
             </span>
           )}
           {article.readingTime && (
-            <span style={{ fontSize: '13px', color: '#9aa2b1' }}>
-              • {article.readingTime} min de lecture
+            <span className="card-time">
+              <svg className="i"><use href="#i-clock" /></svg>{article.readingTime} min de lecture
             </span>
           )}
         </div>
@@ -191,7 +173,7 @@ export default async function ArticleDetailPage({
 
       {/* Main Cover Image */}
       {coverUrl && (
-        <div className="article-cover">
+        <div className="article-cover glass">
           <img src={coverUrl} alt={coverAlt} />
         </div>
       )}
@@ -212,7 +194,7 @@ export default async function ArticleDetailPage({
 
       {/* Call To Action Encart (Article-CTA) */}
       {cta && (
-        <aside className="article-cta-box" aria-label="Call to action">
+        <aside className="article-cta-box glass" aria-label="Call to action">
           {cta.badge && <span className="article-cta-badge">{cta.badge}</span>}
           {cta.title && <p className="article-cta-title">{cta.title}</p>}
           {cta.subtitle && <h3 className="article-cta-heading">{cta.subtitle}</h3>}
@@ -220,11 +202,11 @@ export default async function ArticleDetailPage({
           {cta.buttonText && cta.buttonUrl && (
             <a
               href={cta.buttonUrl}
-              className="article-cta-btn"
+              className="btn btn--primary article-cta-btn"
               target={cta.buttonUrl.startsWith('http') ? '_blank' : undefined}
               rel={cta.buttonUrl.startsWith('http') ? 'noopener noreferrer' : undefined}
             >
-              {cta.buttonText} <span aria-hidden="true">→</span>
+              {cta.buttonText} <svg className="i"><use href="#i-arrow-right" /></svg>
             </a>
           )}
         </aside>
@@ -232,12 +214,12 @@ export default async function ArticleDetailPage({
 
       {/* Footer / Navigation */}
       <div className="article-back-nav">
-        <Link href={`/${currentLocale}/blog`} className="btn-back">
-          ← {currentLocale === 'en' ? 'Back to all articles' : 'Retour à tous les articles'}
+        <Link href={`/${currentLocale}/blog`} className="btn btn--glass btn--sm btn-back">
+          <svg className="i"><use href="#i-arrow-left" /></svg>{currentLocale === 'en' ? 'Back to all articles' : 'Retour à tous les articles'}
         </Link>
 
-        <Link href="/admin/collections/articles" className="btn-admin">
-          Éditer dans Payload CMS ↗
+        <Link href="/admin/collections/articles" className="btn-admin small">
+          Éditer dans Payload <svg className="i"><use href="#i-arrow-up-right" /></svg>
         </Link>
       </div>
     </article>

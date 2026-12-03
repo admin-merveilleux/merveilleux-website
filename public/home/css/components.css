@@ -1,0 +1,68 @@
+/* ---------- Icônes (Lucide, trait --icon-stroke) — seule définition de .i du projet ---------- */
+.i { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: var(--icon-stroke); stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Glass : liseré 1px + reflet supérieur 1px (bordure haute plus épaisse) ---------- */
+.glass {
+  position: relative;
+  background: var(--glass-grad);
+  border: 1px solid transparent;
+  -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-glass);
+}
+.glass::after {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: var(--glass-edge);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-10); height: 46px; padding: 0 var(--sp-22);
+  border-radius: var(--r-full); font-size: var(--fs-14); font-weight: 600; letter-spacing: -.005em; white-space: nowrap;
+  transition: transform var(--dur-fast), box-shadow var(--dur-base), background var(--dur-base), color var(--dur-base);
+}
+.btn:hover { transform: translateY(-1px); }
+.btn--primary { background: var(--accent); color: var(--on-accent); box-shadow: var(--shadow-accent); }
+.btn--primary:hover { background: var(--accent-hover); box-shadow: var(--shadow-accent-hover); }
+.btn--glass { color: var(--text); }
+.btn--glass:hover { background: var(--surface-2); }
+.btn--highlight { background: var(--highlight); color: var(--on-highlight); box-shadow: var(--shadow-highlight); }
+.btn--highlight:hover { background: var(--highlight-hover); }
+.btn--ghost { height: auto; padding: 0 var(--sp-4); border-radius: 0; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: var(--highlight); }
+.btn--ghost:hover { color: var(--text-highlight); }
+.btn--sm { height: 40px; padding: 0 var(--sp-18); font-size: var(--fs-13); }
+.btn-icon { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--text); color: var(--bg); transition: transform var(--dur-base); font-size: var(--fs-18); }
+.btn-icon:hover { transform: rotate(-45deg); }
+.link-arrow { display: inline-flex; align-items: center; gap: var(--sp-8); font-size: var(--fs-14); font-weight: 600; text-decoration: underline; text-decoration-color: var(--highlight); text-underline-offset: 5px; }
+.link-arrow .i { transition: transform var(--dur-fast); }
+.link-arrow:hover .i { transform: translateX(3px); }
+
+/* ---------- Badge, chips ---------- */
+.badge {
+  display: inline-flex; align-items: center; gap: var(--sp-8); padding: var(--sp-6) var(--sp-14) var(--sp-6) var(--sp-10); border-radius: var(--r-full);
+  font-size: var(--fs-11); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text-highlight);
+  background: color-mix(in srgb, var(--highlight) 10%, transparent); border: 1px solid color-mix(in srgb, var(--text-highlight) 35%, transparent);
+}
+.chip { display: inline-flex; align-items: center; gap: var(--sp-8); padding: var(--sp-8) var(--sp-14) var(--sp-8) var(--sp-12); border-radius: var(--r-full); border: 1px solid var(--border-strong); font-size: var(--fs-13); font-weight: 500; color: var(--text-2); }
+.chip .i { color: var(--text-highlight); width: 14px; height: 14px; stroke-width: 2.2; }
+.tag { display: inline-flex; align-items: center; gap: var(--sp-6); padding: var(--sp-6) var(--sp-12); border-radius: var(--r-full); border: 1px solid var(--border-strong); font-size: var(--fs-12); font-weight: 500; color: var(--text-2); }
+
+/* ---------- Liste à coches ---------- */
+.checks { display: flex; flex-direction: column; gap: var(--sp-14); }
+.checks li { display: flex; gap: var(--sp-12); align-items: flex-start; font-size: var(--fs-15); color: var(--text-2); line-height: 1.5; }
+.checks li .i { color: var(--text-highlight); width: 20px; height: 20px; margin-top: 1px; }
+.checks li strong { color: var(--text); font-weight: 600; }
+
+
+/* ---------- Contrôle segmenté (.seg) : pastille qui glisse sous l'onglet actif ----------
+   La position vient de nav.js (--seg-x / --seg-w). Sans JS, l'onglet actif est plein. */
+.seg { display: inline-flex; padding: 5px; gap: var(--sp-4); border-radius: var(--r-full); }
+.seg::before { content: ""; position: absolute; z-index: 0; top: 5px; bottom: 5px; left: 0; width: var(--seg-w, 0); transform: translateX(var(--seg-x, 0)); border-radius: var(--r-full); background: var(--text); opacity: 0; pointer-events: none; }
+.seg[data-ready]::before { opacity: 1; transition: transform var(--dur-slow) var(--ease-spring), width var(--dur-slow) var(--ease-spring); }
+.seg[data-ready="init"]::before { transition: none; }
+.seg button { position: relative; z-index: 1; height: 46px; padding: 0 var(--sp-24); border-radius: var(--r-full); font-size: var(--fs-14); font-weight: 600; color: var(--text-2); display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-10); transition: color var(--dur-base); }
+.seg button:hover { color: var(--text); }
+.seg button .i { width: 17px; height: 17px; }
+.seg button[aria-selected="true"] { color: var(--bg); }
+.seg:not([data-ready]) button[aria-selected="true"] { background: var(--text); }

@@ -1,0 +1,52 @@
+// Accueil V2 — interactions légères, sans dépendance.
+(() => {
+  const root = document.documentElement;
+
+  // Manifeste : les mots s'allument au fil du scroll
+  const p = document.querySelector('[data-reveal]');
+  if (p) {
+    const words = [];
+    [...p.childNodes].forEach(node => {
+      if (node.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        node.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.append(part); return; }
+          const s = document.createElement('span'); s.className = 'w'; s.textContent = part; frag.append(s); words.push(s);
+        });
+        node.replaceWith(frag);
+      } else { node.classList.add('w'); words.push(node); }
+    });
+    const update = () => {
+      const r = p.getBoundingClientRect(), vh = innerHeight;
+      const prog = Math.min(1, Math.max(0, (vh * .85 - r.top) / (r.height + vh * .35)));
+      const n = Math.round(prog * words.length);
+      words.forEach((w, i) => w.classList.toggle('on', i < n));
+    };
+    addEventListener('scroll', update, { passive: true }); addEventListener('resize', update); update();
+  }
+
+  // Avant / Après
+  const ba = document.querySelector('.ba');
+  const range = ba?.querySelector('.ba-range');
+  if (range) {
+    const set = () => ba.style.setProperty('--pos', range.value + '%');
+    range.addEventListener('input', set); set();
+  }
+
+  // Onglets « Où en êtes-vous ? »
+  const tabs = [...document.querySelectorAll('.paths-tabs [role="tab"]')];
+  const select = tab => tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
+      select(next); next.focus();
+    });
+  });
+})();

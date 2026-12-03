@@ -1,0 +1,190 @@
+{
+  "meta.title": "UX audit for your SaaS: one journey, €990 excl. VAT | merveilleUX",
+  "meta.description": "A UX audit of one journey in your SaaS, using Nielsen’s 10 heuristics. You get recommendations you can use right away, ranked by priority. €990 excl. VAT. UX studio in Lyon and Paris.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>UX audit</span>",
+  "s1.span": "Improve a product · UX audit",
+  "s1.h1": "A UX audit of your SaaS, <span class=\"serif\">to know what to fix first.</span>",
+  "s1.p": "A UX audit checks whether your product is easy to use. We pick one journey with you, like sign-up, the first project or the demo. Then we review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority.",
+  "s1.a_t": "Book my 30 minutes",
+  "s1.a": "See pricing",
+  "s1.li": "€990 excl. VAT for one journey",
+  "s1.li_2": "Nielsen’s 10 heuristics",
+  "s1.li_3": "Recommendations ranked by priority",
+  "s1.li_4": "Quote within 48 h",
+  "s1.p_2": "At Social Box, the audit set the priorities for the whole redesign: navigation, new features, Design System.",
+  "s2.span": "<b>01</b> · What you’re going through",
+  "s2.h2": "Sound familiar?",
+  "s2.h3": "You can tell something’s wrong, but not where",
+  "s2.p": "Abandoned accounts, a support team answering the same questions, sales reps skipping certain screens. But where do you start?",
+  "s2.blockquote": "“We know it’s not simple, but we don’t know what to fix first.”",
+  "s2.h3_2": "A team too close to the product",
+  "s2.p_2": "Your team knows where to click. They no longer see what blocks a new customer. And everyone has good reasons to defend their choices.",
+  "s2.h3_3": "A redesign too expensive to go in blind",
+  "s2.p_3": "Before committing a bigger budget, you want a first analysis you can trust.",
+  "s3.span": "<b>02</b> · Our approach",
+  "s3.h2": "An outside eye, a recognised framework.",
+  "s3.p": "Nielsen’s 10 heuristics are the reference framework for usability. For example, they ask you to show users where they are, speak their language, prevent errors and stay consistent. We go through your journey screen by screen. Then we rank each issue by its effect on your users and the effort to fix it.",
+  "s3.h3": "What we do first",
+  "s3.li": "One key journey, chosen with you (sign-up, first project, demo…)",
+  "s3.li_2": "Each screen reviewed against the 10 heuristics",
+  "s3.li_3": "Concrete recommendations, ranked by impact and effort",
+  "s3.h3_2": "What we leave aside",
+  "s3.li_4": "The 80-page report nobody reads",
+  "s3.li_5": "Matters of taste with no justification",
+  "s3.li_6": "Auditing the whole product at once (quoted separately if you need it)",
+  "s4.span": "<b>03</b> · What you get",
+  "s4.h2": "A screen, the principle at stake, our recommendation.",
+  "s4.figcaption": "To supply: anonymised extract of an audit deliverable (annotated screen, heuristic, recommendation)<code>assets/audit-extrait.webp</code>",
+  "s5.span": "<b>04</b> · How it works",
+  "s5.h2": "One journey reviewed, clear priorities.",
+  "s5.strong": "30-min call",
+  "s5.span_2": "We pick the journey",
+  "s5.strong_2": "Quote",
+  "s5.span_3": "€990 excl. VAT, known upfront",
+  "s5.strong_3": "Review",
+  "s5.span_4": "10 heuristics, screen by screen",
+  "s5.strong_4": "Debrief",
+  "s5.span_5": "Recommendations ranked by priority",
+  "s5.strong_5": "Next",
+  "s5.span_6": "You fix it, or we do",
+  "s6.span": "<b>05</b> · Real example",
+  "s6.h2": "An audit that set the priorities for a redesign.",
+  "s6.img@alt": "Extract from Social Box’s Design System, designed after the audit",
+  "s6.span_2": "Live product · Audit, navigation & Design System",
+  "s6.h3": "Social Box",
+  "s6.p": "At Social Box, it all started with an audit. It showed where users got lost and set the priorities. First, rework the navigation. Then design the new features. Finally, create a light and dark Design System: a library of interface components shared across the whole product.",
+  "s6.span_3": "What the audit made possible",
+  "s6.strong": "Priorities",
+  "s6.span_4": "clear, before committing to the redesign",
+  "s6.strong_2": "Navigation",
+  "s6.span_5": "reworked where users got lost",
+  "s6.strong_3": "Light & dark",
+  "s6.span_6": "a Design System delivered to the developers",
+  "s7.span": "What it costs",
+  "s7.h2": "€990 excl. VAT for one journey, stated before we start.",
+  "s7.p": "The price covers the review of one journey and the recommendations. Several journeys or the whole product? We’ll send you a quote. To fix things afterwards, a set-price project or the Product Partners subscription takes over.",
+  "s7.a_t": "See all pricing",
+  "s7.span_2": "Key journey audit <em class=\"price-tag\">Most common here</em>",
+  "s7.strong": "€990 excl. VAT",
+  "s7.span_3": "One-off set-price project",
+  "s7.strong_2": "€2,500 to €8,000 excl. VAT",
+  "s7.span_4": "Product Partners subscription",
+  "s7.strong_3": "from €1,900 excl. VAT / month",
+  "faq.span": "<b>06</b> · FAQ",
+  "faq.h2": "What people often ask us.",
+  "faq.a_t": "All questions",
+  "faq.summary": "How much does a UX audit cost?",
+  "faq.p_t": "€990 excl. VAT for one journey. This includes the review against Nielsen’s 10 heuristics and recommendations you can use right away, ranked by priority. For several journeys or the whole product, we’ll send you a quote.",
+  "faq.a_t_2": "See pricing",
+  "faq.summary_2": "Why not run the audit in-house?",
+  "faq.p": "Because your team knows the product very well. They know where to click and no longer see what blocks a new user. In-house, everyone also defends their own choices, and opinions cancel each other out. An outside eye has nothing to defend. We discover the product as your customers do, compare it with other SaaS products we know, and make the call. Your team stays on its roadmap, often for less than the few days it would spend on the audit.",
+  "faq.summary_3": "What are Nielsen’s 10 heuristics?",
+  "faq.p_2": "They are ten usability principles set out by Jakob Nielsen. They’re used everywhere to evaluate an interface. Here they are: show users where they are, speak their language, give them a way out, stay consistent, prevent errors, show rather than make people remember, offer shortcuts to regular users, stick to the essentials, help people understand and fix errors, offer help that’s easy to find.",
+  "faq.summary_4": "What do we get at the end?",
+  "faq.p_3": "You get the issues found in your journey, screen by screen. For each one, we name the principle involved and give our recommendation. Everything is ranked by priority, and your team can use it directly to fix things.",
+  "faq.summary_5": "Which journey should we pick?",
+  "faq.p_4": "The one that weighs most on your business. Sign-up, if many accounts drop off. First use, if customers don’t adopt the product. Demo screens, if your sales reps avoid them. We choose it together during the call.",
+  "faq.summary_6": "What happens after the audit?",
+  "faq.p_5": "It’s up to you. Your team applies the recommendations, or we put them in place with you. Either as a set-price project, most between €2,500 and €8,000 excl. VAT, or with the Product Partners subscription.",
+  "faq.summary_7": "With AI, can’t we run the audit ourselves?",
+  "faq.p_6": "AI spots the obvious flaws. It can’t tell which ones really matter to your users and your business, or in what order to fix them. That sorting is what you’re buying, done by people who design products every day.",
+  "faq.summary_8": "Our product is confidential. Will you sign an NDA?",
+  "faq.p_7": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time.",
+  "s9.span": "<b>07</b> · Your other needs",
+  "s9.h2": "Not quite your situation?",
+  "s9.h3": "SaaS UX redesign",
+  "s9.p": "Your interface hasn’t kept up with your product’s growth. We rework it one journey at a time, without breaking everything.",
+  "s9.span_t": "See",
+  "s9.h3_2": "Simplify onboarding",
+  "s9.p_2": "Your new customers get lost and use only a fraction of the product.",
+  "s9.span_t_2": "See",
+  "s9.h3_3": "Win the demo",
+  "s9.p_3": "Your sales reps avoid some screens in front of prospects.",
+  "s9.span_t_3": "See",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Let’s pick the journey to audit together.",
+  "contact.p": "Show us your product on a screen share: the journey that blocks, the demo that stalls, what costs you support. In 30 minutes, we’ll tell you honestly what we would simplify first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "contact.span_t": "No product live yet?",
+  "contact.a_t_2": "See Build software",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a UX audit cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "€990 excl. VAT for one journey. This includes the review against Nielsen’s 10 heuristics and recommendations you can use right away, ranked by priority. For several journeys or the whole product, we’ll send you a quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not run the audit in-house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because your team knows the product very well. They know where to click and no longer see what blocks a new user. In-house, everyone also defends their own choices, and opinions cancel each other out. An outside eye has nothing to defend. We discover the product as your customers do, compare it with other SaaS products we know, and make the call. Your team stays on its roadmap, often for less than the few days it would spend on the audit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are Nielsen’s 10 heuristics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are ten usability principles set out by Jakob Nielsen. They’re used everywhere to evaluate an interface. Here they are: show users where they are, speak their language, give them a way out, stay consistent, prevent errors, show rather than make people remember, offer shortcuts to regular users, stick to the essentials, help people understand and fix errors, offer help that’s easy to find."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do we get at the end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You get the issues found in your journey, screen by screen. For each one, we name the principle involved and give our recommendation. Everything is ranked by priority, and your team can use it directly to fix things."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which journey should we pick?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The one that weighs most on your business. Sign-up, if many accounts drop off. First use, if customers don’t adopt the product. Demo screens, if your sales reps avoid them. We choose it together during the call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after the audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It’s up to you. Your team applies the recommendations, or we put them in place with you. Either as a set-price project, most between €2,500 and €8,000 excl. VAT, or with the Product Partners subscription."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "With AI, can’t we run the audit ourselves?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI spots the obvious flaws. It can’t tell which ones really matter to your users and your business, or in what order to fix them. That sorting is what you’re buying, done by people who design products every day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Our product is confidential. Will you sign an NDA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time."
+          }
+        }
+      ]
+    }
+  ]
+}

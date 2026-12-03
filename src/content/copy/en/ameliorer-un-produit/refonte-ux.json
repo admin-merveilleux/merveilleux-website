@@ -1,0 +1,187 @@
+{
+  "meta.title": "SaaS UX redesign agency, step by step with no downtime | merveilleUX",
+  "meta.description": "A UX redesign of your SaaS, one journey at a time, with your tech team or in its place, with no downtime. At Geolid, the redesigned module became a selling point. Single-journey audit for €990 excl. VAT.",
+  "top.div@aria-label": "Breadcrumb",
+  "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>UX redesign</span>",
+  "s1.span": "Improve a product · UX redesign",
+  "s1.h1": "Redesign your SaaS experience, <span class=\"serif\">without breaking everything.</span>",
+  "s1.p": "Your product runs and your customers use it. But its interface hasn’t kept up with your ambitions. We rework its UX, meaning how your customers use it, one journey at a time. Alongside your tech team, or in its place if you don’t have one. Your product stays live the whole time.",
+  "s1.a_t": "Book my 30 minutes",
+  "s1.a": "See pricing",
+  "s1.li": "Single-journey audit €990 excl. VAT",
+  "s1.li_2": "Quote within 48 h",
+  "s1.li_3": "First deliveries within 5 days",
+  "s1.li_4": "No downtime",
+  "s1.p_t": "At Geolid, the redesigned module became a selling point.",
+  "s1.a_t_2": "See the case",
+  "s2.span": "<b>01</b> · What you’re going through",
+  "s2.h2": "Sound familiar?",
+  "s2.h3": "A product that piled up screens",
+  "s2.p": "Each new feature went wherever there was room left. It made sense at the time. Today, your customers and new hires struggle to find their way.",
+  "s2.blockquote": "“Every new customer asks us where some setting is.”",
+  "s2.h3_2": "Fear of the big redesign",
+  "s2.p_2": "Redoing everything at once means six months with no new features, and unsettled customers.",
+  "s2.h3_3": "The same customer feedback, again and again",
+  "s2.p_3": "“It’s complicated”, “I can’t find it”. Your support team answers questions the interface could solve.",
+  "s3.span": "<b>02</b> · Our approach",
+  "s3.h2": "Not just a new skin. We aim for real use.",
+  "s3.p": "A redesign that only “looks nice” doesn’t change the numbers. First, we look at how your customers really use the product. Then we choose the journeys that matter with you, like activation, regular use or upgrades. We rework them one by one, with a metric for each.",
+  "s3.h3": "What we do first",
+  "s3.li": "An audit of key journeys, with your usage data and your users",
+  "s3.li_2": "The journey that weighs most on activation or support",
+  "s3.li_3": "Screens ready for your developers to build, or built by us",
+  "s3.h3_2": "What we leave aside",
+  "s3.li_4": "Rarely used screens",
+  "s3.li_5": "A full rebrand before the journeys are fixed",
+  "s3.li_6": "The big redesign delivered in one block, six months later",
+  "s4.span": "<b>03</b> · How it works",
+  "s4.h2": "A step-by-step redesign, without stopping the product.",
+  "s4.strong": "30-min call",
+  "s4.span_2": "We look at your product",
+  "s4.strong_2": "Single-journey audit",
+  "s4.span_3": "€990 excl. VAT, known upfront",
+  "s4.strong_3": "First deliveries",
+  "s4.span_4": "Within 5 days",
+  "s4.strong_4": "Release",
+  "s4.span_5": "Step by step, no downtime",
+  "s4.strong_5": "Follow-up",
+  "s4.span_6": "Your metrics, journey after journey",
+  "s5.span": "<b>04</b> · Real example",
+  "s5.h2": "An established B2B SaaS, reworked module by module.",
+  "s5.img@alt": "Onboarding journey of Geolid’s Presence Management module, up to the completion score",
+  "s5.span_2": "B2B SaaS · UX redesign & Design System",
+  "s5.h3": "Geolid",
+  "s5.p": "Geolid is a B2B SaaS used by hundreds of companies. We redesigned the <em>Presence Management</em> module and created the Design System, the product’s library of interface components. Geolid’s developers built them in as we went.",
+  "s5.a_t": "Open the Geolid case",
+  "s5.span_3": "What it changed",
+  "s5.strong": "Sales",
+  "s5.span_4": "the module became a selling point, shown in demos without hesitation",
+  "s5.strong_2": "Metric",
+  "s5.span_5": "the completion score became central to customer follow-up",
+  "s5.strong_3": "Method",
+  "s5.span_6": "every new project now starts with a design phase",
+  "s5.span_7": "Before",
+  "s5.figcaption": "To supply: Geolid screen before the redesign<code>assets/geolid-avant.webp</code>",
+  "s5.span_8": "After",
+  "s5.figcaption_2": "To supply: the same screen after the redesign<code>assets/geolid-apres.webp</code>",
+  "s5.blockquote": "“A real investment in the project, with quality and professionalism. The subject wasn’t simple and the merveilleUX team understood it well, which shows how committed they were to understanding our needs and challenges.”",
+  "s5.strong_4": "Charlyne Graveline",
+  "s5.span_9": "Head of Marketing, Geolid",
+  "s5.span_10": "Rating given: 5 / 5 · our own end-of-project survey",
+  "s6.span": "What it costs",
+  "s6.h2": "Start with an audit, then move at your team’s pace.",
+  "s6.p": "An audit of one key journey lets you judge our work on something real. After that, most redesigns move forward with the Product Partners subscription. Each request is estimated in credits and approved before it starts, from your client portal. You can stop whenever you want.",
+  "s6.a_t": "See all pricing",
+  "s6.a": "Key journey audit",
+  "s6.strong": "€990 excl. VAT",
+  "s6.span_2": "One-off set-price project",
+  "s6.strong_2": "€2,500 to €8,000 excl. VAT",
+  "s6.span_3": "Product Partners subscription <em class=\"price-tag\">Most common here</em>",
+  "s6.strong_3": "from €1,900 excl. VAT / month",
+  "faq.span": "<b>05</b> · FAQ",
+  "faq.h2": "What people often ask us.",
+  "faq.a_t": "All questions",
+  "faq.summary": "How much does a UX redesign cost?",
+  "faq.p_t": "You can start with an audit of one key journey, for €990 excl. VAT. We review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. Redesigning a specific module is a set-price project, most between €2,500 and €8,000 excl. VAT. To rework the product journey after journey, the Product Partners subscription starts at €1,900 excl. VAT per month.",
+  "faq.a_t_2": "See pricing",
+  "faq.summary_2": "Why not one big redesign all at once?",
+  "faq.p": "Because we’ve done it before, and it went badly. We delivered a complete redesign in one block. The tech team had to keep the product running at the same time, and building it took far too long. Since then, we deliver one journey at a time. Each part is built and released before we move on to the next. You see the effects within the first few weeks.",
+  "faq.summary_3": "How long does a redesign take?",
+  "faq.p_2": "You get first deliveries within 5 days of approving the quote. Then we move journey by journey, at the pace your team can build them. No big-bang launch. Each reworked journey goes live as soon as it’s ready.",
+  "faq.summary_4": "Do you work with our tech team?",
+  "faq.p_3": "Yes. Your developers stay in charge of the code. We hand them decisions and ready-to-build screens, in step with your sprints. If you don’t have a tech team, we build it ourselves.",
+  "faq.summary_5": "My product was built with Lovable, Claude or Supabase. Can you take it over?",
+  "faq.p_4": "Yes. We look at what holds up, then most often rebuild on a solid base, connected to your existing data. Your users keep their accounts and history, with no downtime. After that, we can host and maintain it.",
+  "faq.summary_6": "With AI, can’t our team redo the interface on its own?",
+  "faq.p_5": "It can produce screens very fast, and that’s good news. What AI doesn’t do is decide which journeys to rework and what to remove. Or check with your users that it’s simpler. That’s the work we bring, with a Design System that keeps everything consistent.",
+  "faq.summary_7": "Our product is confidential. Will you sign an NDA?",
+  "faq.p_6": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time.",
+  "s8.span": "<b>06</b> · Your other needs",
+  "s8.h2": "Not quite your situation?",
+  "s8.h3": "Simplify onboarding",
+  "s8.p": "Your new customers get lost and use only a fraction of the product.",
+  "s8.span_t": "See",
+  "s8.h3_2": "Win the demo",
+  "s8.p_2": "Your sales reps avoid some screens in front of prospects.",
+  "s8.span_t_2": "See",
+  "s8.h3_3": "Design System",
+  "s8.p_3": "Your developers and their AI tools ship fast, but the product is losing consistency.",
+  "s8.span_t_3": "See",
+  "contact.span": "30 minutes with Célestin · By video",
+  "contact.h2": "Show us the journey that costs you the most.",
+  "contact.p": "Show us your product on a screen share: the journey that blocks, the demo that stalls, what costs you support. In 30 minutes, we’ll tell you honestly what we would simplify first.",
+  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
+  "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
+  "contact.img@alt": "Célestin Lebéhot",
+  "contact.strong": "Célestin Lebéhot",
+  "contact.span_5": "Strategy, business & profitability",
+  "contact.a_t": "Book my 30 minutes",
+  "contact.span_6": "Free · By video · No commitment",
+  "contact.span_t": "No product live yet?",
+  "contact.a_t_2": "See Build software",
+  "meta.jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a UX redesign cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can start with an audit of one key journey, for €990 excl. VAT. We review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. Redesigning a specific module is a set-price project, most between €2,500 and €8,000 excl. VAT. To rework the product journey after journey, the Product Partners subscription starts at €1,900 excl. VAT per month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not one big redesign all at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because we’ve done it before, and it went badly. We delivered a complete redesign in one block. The tech team had to keep the product running at the same time, and building it took far too long. Since then, we deliver one journey at a time. Each part is built and released before we move on to the next. You see the effects within the first few weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a redesign take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You get first deliveries within 5 days of approving the quote. Then we move journey by journey, at the pace your team can build them. No big-bang launch. Each reworked journey goes live as soon as it’s ready."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with our tech team?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Your developers stay in charge of the code. We hand them decisions and ready-to-build screens, in step with your sprints. If you don’t have a tech team, we build it ourselves."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My product was built with Lovable, Claude or Supabase. Can you take it over?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We look at what holds up, then most often rebuild on a solid base, connected to your existing data. Your users keep their accounts and history, with no downtime. After that, we can host and maintain it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "With AI, can’t our team redo the interface on its own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can produce screens very fast, and that’s good news. What AI doesn’t do is decide which journeys to rework and what to remove. Or check with your users that it’s simpler. That’s the work we bring, with a Design System that keeps everything consistent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Our product is confidential. Will you sign an NDA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, of course. We sign a non-disclosure agreement (NDA). Your data, roadmap and screens are never shown publicly without your consent. And we never work for a direct competitor at the same time."
+          }
+        }
+      ]
+    }
+  ]
+}

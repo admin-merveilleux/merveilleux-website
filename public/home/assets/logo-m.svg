@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 174.41 121.6">
+  <defs>
+    <style>
+      .cls-1 {
+        mask: url(#mask);
+      }
+
+      .cls-2 {
+        filter: url(#luminosity-invert);
+      }
+
+      .cls-3 {
+        fill: url(#Dégradé_sans_nom_7);
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        stroke-width: 0px;
+      }
+
+      .cls-6 {
+        isolation: isolate;
+      }
+
+      .cls-7 {
+        mix-blend-mode: hard-light;
+        opacity: .09;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="Dégradé_sans_nom_7" data-name="Dégradé sans nom 7" x1="13.6" y1="13.94" x2="45.74" y2="45.65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="aqua"/>
+      <stop offset=".51" stop-color="#7fff00"/>
+      <stop offset=".98" stop-color="#deff00"/>
+    </linearGradient>
+    <filter id="luminosity-invert" x="-2.47" y="-2.54" width="52" height="53" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask" x="-2.47" y="-2.54" width="52" height="53" maskUnits="userSpaceOnUse">
+      <g class="cls-2">
+        <image width="52" height="53" transform="translate(-2.47 -2.54)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADQAAAA1CAYAAAAOJMhOAAAACXBIWXMAAAsSAAALEgHS3X78AAAHNklEQVRogd2aa1PizhKHnwQSckFWBQW5rKK1WuWnPF9xX64oiLABZLlpgEBCcl5YMwdZd1e5/M8521VToGimH34z3T2dKEDEX2Tqf9uBbdtfBxTf+QTxOPH4yzRBEBAEwW7n2+nVAdM0SSaTKIqC67o8PT3tdL6dAtm2TSaTkUCmaaIoCqPRaGdz7hTo8PCQTCbD3t4eqqoynU7RNI0oinam1M6Astks+Xye4+Nj9vb2UBQFz/PQdR3f9/+/gNLpNKenpxSLRTKZDLZtoygKs9kMwzAIw5DpdIrjOFufeydAJycnlEolCoUC6XQay7IkkGmaACwWC8IwpN1ub3XurQOVy2XK5TKlUomTkxMODg4kkOd5mKZJLBYjiiJc1/3fBiqXy1xfX3NxcUGpVCKXy5FKpWR0m81mJJNJEokEALPZDNd1ub293ZoPWwMSMF++fOHs7Ix8Pk86nWZvb49EIoGiKPi+j23b6LqOoigsFgt83ycMQ6rV6lb82ArQ+fk519fXXF5ecnZ2RqFQ4Pj4WC43oUgQBFiWha7rxGIx+f9RFKEoCnd3dxv7sjGQUOby8pJyuUyxWCSbzUp1TNOUpc9isSCRSBCPx1HV/5SRAiiKoo2V2ghIKHN1dSUDQTabJZPJkEqlpDrC+TAM0XWdeDxOLBZDVVUURQGQQJsqtTaQUObq6orz83OKxSK5XI5MJsOnT5/kXllWQlVVCbIMIyyKIvm6rlJrAS0rc35+LiPaKsyqw/CixK8+W7V1oD4M9NaeWYZJJpNomvZbhwWUeC9sWSHxWqvVdge0CrOqzHtglk1AvQUiXhVF+ZBS7wZazTMimq0LI0xACQB4CR5iCHsv1B+Bjo6OyOVynJ2dcXFx8SaMbdtrwQjTNA3btomiiCiKZJ0ngFRVxbZtOp0Oj4+P6wNls1lOT08plUqUSiU+f/5MPp/n6OiIdDpNKpX6bQB4rymKIqHCMCQIAhaLhXyNoghd12UJ1el0PgZk2zaHh4cUCgWKxSKFQoF8Pi9VOTg4kHlmU5hVKNM0SaVS+L7PbDbD931835fqqaqKYRj0ej1c1/3pOjHgX8u/sCyLbDZLLpeTI5vNcnx8TCaT4fDwkP39fZLJJJZlvSphtgGlqiphGLJYLKRKQqkwDGWgWP675b0mFYrFYui6Lr99MWzbxrIsLMvCNE0MwyCRSKBp2lZhhInkq+s6iUQC0zTl/LZtk0ql8DyP+XyO7/sAuK4ru0kyjYvcoGmaLE3EELWXyO7bWGK/MzGHGGLuVZ+EX8v+SKAoipjP58xmM/kNiDGbzZjP51L+IAh+CqvbMrGMgiCQ+0jsJeGPeC8+e3PJLRYLptOp3HyapmEYBoZhkEwmSSaTuK4rl6BhGLJW25ZiYRji+z6e5zGZTBiPx4zHY1zXZTQayTEcDuUYj8evrvFTlPM8j3a7je/7sgKOxWJomkYikZDLUuwhVVXRNG1jmCiK8H2fyWQiAYbDIf1+nx8/ftDpdGi1WnS7XTqdDsPh8M0o98s81Ov1CMOQyWRCGIZy7aqqKtev+Nm2bXnm2RTm+fmZ0WhEv9/n8fGRdrtNo9GgXq/TbDb58eMHvV7vl9f6rReDwYDBYIDnea/2jrDlALEulIAZj8eMRiMGg4EEcRyHer1OtVqlVqtRr9f/eL13eVCv12W8X84Jq/ZRqGWY5+dnBoOBXFrfv3+XMNVqlYeHh3dd892zN5tNwjDk6emJ6XSK7/sy+YlAAi+J+T17alWZfr8vYZrN5lowHwICcBwHx3F4fn5mPp9LmFX7E9SqMv1+Xy6xRqMhl1etVqPRaHzExfVOrDc3Nz9VxKtmWRbxePzNY/Z8PpcBoNfr0el0cByH+/t7KpUKlUqFdrtNq9X6sG9rh6a7u7tXDY7lIRw3TRNN01BVlSiKZJ4RobnX69Htdmm1WjQaDSqVCl+/fuXbt2/rurVZ1+f29vZVsSiGONMEQYBhGMTjcaIoIggCPM/DdV2GwyHdbhfHcWg2m9RqNSqVykYwGwPBi1KxWEwm3eWWlWgsisgn1BkOh/R6Pdrttoxm9Xp9K33urXROb25usG1bNhFFm3c+n8ujudg7ruvKXOM4DrVaTeaZdfbMqm2tt91qtdjf38c0TbnsgiBgOp3KvsFsNuPp6Yler0er1eL+/l6G5o9Gs1/Z1oDa7farnrUASqVSEsjzPEajEY+Pjzw8PFCtVrm7u/tQnvmTbfV2inBM1Hmigk8kEkRRxHQ6ZTgc4jiOBNomDOzghtfDw4PcN+LWo2EYAEwmE/r9vkyg76nNPmo7uSXZbrdlh0bctQMYj8eyKuh2u7uYejdA/X5f7qX5fC6BptMp3W6XZrP52yPAJraz2/rdbhdd14miCMuygJcl955m4Sa20wcvBoMB8Xgcz/MAZA7apSns+Hk50Y8AZHW9S9v5w0vitAvs/Eks+AcU+qftr3sA8K8D+je275cUJUshOgAAAABJRU5ErkJggg=="/>
+      </g>
+    </mask>
+  </defs>
+  <g class="cls-6">
+    <g id="Calque_2" data-name="Calque 2">
+      <g id="Calque_1-2" data-name="Calque 1">
+        <g>
+          <g>
+            <path class="cls-5" d="M113.66,121.6h-24.61c-.05,0-.09-.04-.09-.09v-49.65c0-9.38-6.94-17.63-16.29-18.47-10.63-.95-19.59,7.43-19.59,17.86v50.25c0,.05-.04.09-.09.09h-24.61c-.05,0-.09-.04-.09-.09v-49.13c0-25.18,20.61-45.49,45.73-43.74,22.16,1.55,39.72,20.07,39.72,42.62v50.25c0,.05-.04.09-.09.09Z"/>
+            <path class="cls-5" d="M174.32,121.37h-24.61c-.05,0-.09-.04-.09-.09v-49.65c0-9.38-6.94-17.63-16.29-18.47-10.63-.96-19.59,7.43-19.59,17.86v50.48c0,.05-.04.09-.09.09h-24.61c-.05,0-.09-.04-.09-.09v-49.36c0-25.18,20.61-45.49,45.73-43.74,22.16,1.55,39.72,20.07,39.72,42.62v50.25c0,.05-.04.09-.09.09Z"/>
+          </g>
+          <g>
+            <path class="cls-3" d="M22.83,47.17C17.95,37.51,10.11,29.6.5,24.64c-.66-.34-.66-1.27,0-1.61C10.11,18.08,17.95,10.17,22.83.51c.34-.67,1.28-.67,1.62,0,4.88,9.66,12.71,17.57,22.33,22.53.66.34.66,1.27,0,1.61-9.61,4.96-17.45,12.87-22.33,22.53-.34.67-1.28.67-1.62,0Z"/>
+            <g class="cls-1">
+              <g class="cls-7">
+                <path class="cls-4" d="M22.83,47.17C17.95,37.51,10.11,29.6.5,24.64c-.66-.34-.66-1.27,0-1.61C10.11,18.08,17.95,10.17,22.83.51c.34-.67,1.28-.67,1.62,0,4.88,9.66,12.71,17.57,22.33,22.53.66.34.66,1.27,0,1.61-9.61,4.96-17.45,12.87-22.33,22.53-.34.67-1.28.67-1.62,0Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
