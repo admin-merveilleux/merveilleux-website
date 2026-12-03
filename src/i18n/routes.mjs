@@ -26,6 +26,7 @@ export const routes = {
   'mentions-legales': { fr: '/mentions-legales', en: '/legal-notice' },
   'outils/e-book-gestion-couleurs-saas': { fr: '/outils/e-book-gestion-couleurs-saas', en: '/resources/saas-color-ebook' },
   'politique-de-confidentialite': { fr: '/politique-de-confidentialite', en: '/privacy-policy' },
+  rdv: { fr: '/rdv', en: '/book' },
   realisations: { fr: '/realisations', en: '/work' },
   tarifs: { fr: '/tarifs', en: '/pricing' },
 }

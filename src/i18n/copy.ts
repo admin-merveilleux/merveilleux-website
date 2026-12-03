@@ -180,5 +180,7 @@ export function pageMetadata(id: string, market: MarketId): Metadata {
     title: copy['meta.title'] as string,
     description: copy['meta.description'] as string,
     alternates: { canonical: SITE_URL + pageUrl(id, market), languages },
+    // Pages à partager par lien (ex. /rdv) : hors des moteurs de recherche.
+    ...(copy['meta.noindex'] === true ? { robots: { index: false, follow: false } } : {}),
   }
 }

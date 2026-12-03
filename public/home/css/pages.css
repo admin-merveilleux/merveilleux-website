@@ -635,3 +635,28 @@
   .pg .booking-times .slot { padding: var(--sp-8) var(--sp-10); font-size: var(--fs-13); }
   .pg .booking .contact-submit { height: 46px; }
 }
+
+/* Page /rdv : lien à partager, on choisit d'abord le créneau */
+.pg .rdv-layout { display: flex; flex-direction: column; align-items: stretch; gap: var(--sp-32); max-width: 760px; margin-inline: auto; }
+.pg .rdv-intro { text-align: center; }
+.pg .rdv-intro h1 { text-wrap: balance; }
+.pg .rdv-intro .contact-lead { margin-inline: auto; max-width: 52ch; }
+.pg .rdv-host { justify-content: center; border: 0; padding: 0; }
+.pg .rdv-intro h1 { font-size: var(--fs-h2, 2.5rem); margin-bottom: var(--sp-16); }
+.pg .rdv-intro .contact-lead { margin-bottom: var(--sp-20); }
+.pg .rdv-box { position: static; }
+.pg .rdv-recap { margin: 0 0 var(--sp-20); padding: var(--sp-12) var(--sp-14); border-radius: var(--r-md); border: 1px solid var(--border-strong); font-weight: 600; font-size: var(--fs-15); }
+@media (min-width: 720px) {
+  .pg .rdv-box { padding: var(--sp-28) var(--sp-32); }
+  .pg .rdv-box .booking-pick { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--sp-24); align-items: start; margin-bottom: var(--sp-16); }
+  .pg .rdv-box .booking-pick .cal { margin-bottom: 0; }
+  .pg .rdv-box .booking > .form-label { margin: 0 0 var(--sp-16); }
+  .pg .rdv-box .cal-head { margin-bottom: var(--sp-8); }
+  .pg .rdv-box .cal-nav { width: 30px; height: 30px; }
+  .pg .rdv-box .cal-day { aspect-ratio: auto; height: 36px; font-size: var(--fs-13); border-radius: var(--r-sm, 8px); }
+  .pg .rdv-box .booking-times { display: flex; flex-direction: column; min-height: 0; }
+  .pg .rdv-box .booking-times .cal-day-label { margin: 0 0 var(--sp-8); }
+  .pg .rdv-box .booking-times .slot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-6); margin: 0; max-height: 340px; overflow-y: auto; padding-right: 2px; }
+  .pg .rdv-box .booking-times .slot { padding: var(--sp-8) var(--sp-10); font-size: var(--fs-13); }
+  .pg .rdv-box .contact-submit { height: 46px; }
+}

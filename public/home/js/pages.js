@@ -49,7 +49,8 @@
     });
   });
 
-  // Contact : demande -> créneau lu dans Google Agenda -> réservation
+  // Contact : demande -> créneau lu dans Google Agenda -> réservation.
+  // Page /rdv (data-flow="slot-first") : créneau d'abord, puis coordonnées, pour un lien à partager.
   const form = document.getElementById('step1');
   const step2 = document.getElementById('step2');
   if (form && step2) {
@@ -57,6 +58,7 @@
     const steps = document.querySelector('.contact-steps');
     const ind1 = document.getElementById('ind1');
     const ind2 = document.getElementById('ind2');
+    const slotFirst = step2.dataset.flow === 'slot-first';
     const q = (sel) => step2.querySelector(sel);
     // Tous les textes viennent de la copy (gabarit contact.html), pour le multilingue.
     const T = step2.dataset;
@@ -70,6 +72,9 @@
     const dayLabel = q('[data-day-label]');
     const errEl = q('[data-booking-error]');
     const confirmBtn = q('[data-booking-confirm]');
+    // Bouton qui lance la réservation : celui du calendrier (Contact) ou celui des coordonnées (/rdv).
+    const bookBtn = slotFirst ? form.querySelector('[type="submit"]') : confirmBtn;
+    const recap = form.querySelector('[data-slot-recap]');
     const pad = (n) => String(n).padStart(2, '0');
     const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
     const dateOf = (iso) => new Date(iso + 'T12:00:00Z');
@@ -185,31 +190,34 @@
       }
     }
 
+    // 1 = coordonnées, 2 = créneau (sur /rdv : 2 puis 1).
     const toStep = (n) => {
       form.style.display = n === 1 ? '' : 'none';
       step2.style.display = n === 2 ? 'block' : 'none';
-      ind1.classList.toggle('is-active', n === 1);
-      ind2.classList.toggle('is-active', n === 2);
+      if (ind1) ind1.classList.toggle('is-active', n === 1);
+      if (ind2) ind2.classList.toggle('is-active', n === 2);
     };
 
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      if (!form.checkValidity()) { form.reportValidity(); return; }
-      toStep(2);
-      loadSlots();
-    });
-    q('[data-booking-back]').addEventListener('click', () => toStep(1));
-
-    confirmBtn.addEventListener('click', async () => {
+    async function book() {
       if (!picked || !time || busy) return;
       busy = true; updateConfirm(); showError('');
-      confirmBtn.textContent = T.confirming;
+      bookBtn.disabled = true;
+      bookBtn.textContent = T.confirming;
       const data = Object.fromEntries(new FormData(form).entries());
       // Réponses à choix : le libellé affiché (dans la langue du visiteur), pas une valeur codée en dur.
       ['situation', 'budget'].forEach((name) => {
         const on = form.querySelector('input[name="' + name + '"]:checked');
         data[name] = on ? on.closest('label').textContent.trim() : '';
       });
+      const failed = async (message, reload) => {
+        busy = false;
+        bookBtn.disabled = false;
+        if (slotFirst) { toStep(2); }
+        if (reload) await loadSlots();
+        showError(message);
+        updateConfirm();
+        if (slotFirst) bookBtn.textContent = T.submitLabel;
+      };
       try {
         const res = await fetch('/api/booking/create', {
           method: 'POST',
@@ -220,23 +228,44 @@
           step3.querySelector('[data-confirm-when]').textContent = fill(T.when, { day: fmtDay(picked), time: fmtTime(time) });
           step3.querySelector('[data-confirm-email]').textContent = data.email || '';
           step2.style.display = 'none';
+          form.style.display = 'none';
           step3.style.display = 'block';
-          steps.style.display = 'none';
+          if (steps) steps.style.display = 'none';
           return;
         }
-        if (res.status === 409) {
-          showError(T.taken);
-          busy = false;
-          await loadSlots();
-          showError(T.taken);
-          return;
-        }
-        showError(res.status === 429 ? T.rate : T.errorBook);
+        if (res.status === 409) return failed(T.taken, true);
+        return failed(res.status === 429 ? T.rate : T.errorBook, false);
       } catch (e) {
-        showError(T.errorBook);
+        return failed(T.errorBook, false);
       }
-      busy = false; updateConfirm();
-    });
+    }
+
+    if (slotFirst) {
+      // Créneau d'abord : le calendrier se charge tout de suite, « Continuer » ouvre les coordonnées.
+      toStep(2);
+      loadSlots();
+      confirmBtn.addEventListener('click', () => {
+        if (!picked || !time) return;
+        if (recap) recap.textContent = fill(T.recap, { day: fmtDay(picked), time: fmtTime(time) });
+        showError('');
+        toStep(1);
+      });
+      form.querySelector('[data-details-back]').addEventListener('click', () => toStep(2));
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        book();
+      });
+    } else {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        toStep(2);
+        loadSlots();
+      });
+      q('[data-booking-back]').addEventListener('click', () => toStep(1));
+      confirmBtn.addEventListener('click', book);
+    }
 
     // Sujet pré-rempli depuis le lien (?sujet=creer|ameliorer)
     const sujet = new URLSearchParams(location.search).get('sujet');

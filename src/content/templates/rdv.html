@@ -1,0 +1,75 @@
+<section class="contact-section rdv-section">
+    <div class="container rdv-layout">
+      <div class="rdv-intro">
+        <span class="eyebrow">{{s1.span}}</span>
+        <h1>{{s1.h1}}</h1>
+        <p class="contact-lead">{{s1.p}}</p>
+        <div class="contact-host rdv-host">
+          <img src="/home/assets/celestin.png" alt="{{s1.img@alt}}" />
+          <div><strong>{{s1.strong}}</strong><span>{{s1.span_2}}</span></div>
+        </div>
+      </div>
+      <div class="contact-form-box rdv-box">
+        <div id="step2" class="booking" data-flow="slot-first"
+          data-locale="{{booking.locale@data}}"
+          data-time="{{booking.time@data}}"
+          data-title-n="{{booking.title_n@data}}"
+          data-loading="{{booking.loading@data}}"
+          data-confirm-label="{{booking.confirm@data}}"
+          data-confirm-pick="{{booking.confirm_pick@data}}"
+          data-confirming="{{booking.confirming@data}}"
+          data-submit-label="{{booking.submit@data}}"
+          data-recap="{{booking.recap@data}}"
+          data-when="{{booking.when@data}}"
+          data-taken="{{booking.taken@data}}"
+          data-rate="{{booking.rate@data}}"
+          data-error-load="{{booking.error_load@data}}"
+          data-error-book="{{booking.error_book@data}}"
+          data-empty="{{booking.empty@data}}">
+          <p class="form-label" data-slot-title>{{booking.title}}</p>
+          <div class="booking-pick">
+            <div class="cal" data-cal aria-live="polite">
+              <div class="cal-head">
+                <button type="button" class="cal-nav cal-prev" aria-label="{{booking.prev@aria-label}}" data-cal-prev><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                <strong class="cal-title" data-cal-title></strong>
+                <button type="button" class="cal-nav cal-next" aria-label="{{booking.next@aria-label}}" data-cal-next><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              </div>
+              <div class="cal-dow" aria-hidden="true"><span>{{booking.dow_1}}</span><span>{{booking.dow_2}}</span><span>{{booking.dow_3}}</span><span>{{booking.dow_4}}</span><span>{{booking.dow_5}}</span><span>{{booking.dow_6}}</span><span>{{booking.dow_7}}</span></div>
+              <div class="cal-grid" data-cal-grid></div>
+            </div>
+            <div class="booking-times">
+              <p class="form-label cal-day-label" data-day-label></p>
+              <div class="slot-grid" data-slots></div>
+            </div>
+          </div>
+          <p class="contact-error" data-booking-error role="alert" hidden></p>
+          <button type="button" class="btn btn--primary contact-submit" data-booking-confirm disabled>{{booking.confirm@data}}</button>
+          <p class="contact-note">{{booking.note}}</p>
+        </div>
+        <form id="step1" novalidate style="display: none;">
+          <button type="button" class="booking-back" data-details-back><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg> {{booking.change}}</button>
+          <p class="rdv-recap" data-slot-recap></p>
+          <div class="form-group">
+            <div class="input-row" style="margin-bottom: 10px;">
+              <input type="text" name="name" class="text-input" placeholder="{{form.name@placeholder}}" aria-label="{{form.name@aria-label}}" autocomplete="name" required />
+              <input type="email" name="email" class="text-input" placeholder="{{form.email@placeholder}}" aria-label="{{form.email@aria-label}}" autocomplete="email" required />
+            </div>
+            <input type="text" name="company" class="text-input" placeholder="{{form.company@placeholder}}" aria-label="{{form.company@aria-label}}" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="r-msg">{{form.message}}</label>
+            <textarea id="r-msg" name="message" class="text-input" rows="3" placeholder="{{form.message@placeholder}}"></textarea>
+          </div>
+          <div class="hp" aria-hidden="true"><label>{{booking.hp}} <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+          <button type="submit" class="btn btn--primary contact-submit">{{booking.submit@data}}</button>
+          <p class="contact-note">{{booking.note}}</p>
+        </form>
+        <div id="step3" class="contact-confirm" style="display: none;">
+          <span class="pill">{{step3.span_t}} <svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <h2>{{step3.h2}}</h2>
+          <p class="contact-when"><strong data-confirm-when></strong></p>
+          <p>{{booking.sent}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
