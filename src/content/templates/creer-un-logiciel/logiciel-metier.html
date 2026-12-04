@@ -1,6 +1,6 @@
 <div class="breadcrumb container" role="navigation" aria-label="{{top.div@aria-label}}">{{top.div}}</div>
   <section class="hero-section">
-    <div class="container">
+    <div class="container hero-split">
       <div class="hero-top">
         <span class="eyebrow">{{s1.span}}</span>
         <h1>{{s1.h1}}</h1>
@@ -9,6 +9,28 @@
           <a href="/contact?sujet=creer" class="btn btn--primary">{{s1.a_t}} <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           <a href="/tarifs#creer" class="btn btn--glass glass">{{s1.a}}</a>
         </div>
+      </div>
+      <div class="hero-viz" aria-hidden="true">
+        <div class="viz-win">
+          <div class="viz-bar"><i></i><i></i><i></i><span>{{viz.bar}}</span></div>
+          <div class="viz-body">
+            <div class="viz-head">
+              <div><small>{{viz.label}}</small><b>{{viz.client}}</b></div>
+              <span class="st st--run">{{viz.status}}</span>
+            </div>
+            <ol class="viz-steps">
+              <li class="is-done">{{viz.step}}</li>
+              <li class="viz-step-2">{{viz.step_2}}</li>
+              <li class="viz-step-3">{{viz.step_3}}</li>
+            </ol>
+            <ul class="viz-tasks">
+              <li class="viz-task-1"><span class="viz-check"></span><span>{{viz.task}}</span><em>{{viz.who}}</em></li>
+              <li class="viz-task-2"><span class="viz-check"></span><span>{{viz.task_2}}</span><em>{{viz.who_2}}</em></li>
+              <li class="viz-task-3"><span class="viz-check"></span><span>{{viz.task_3}}</span><em>{{viz.who_2}}</em></li>
+            </ul>
+          </div>
+        </div>
+        <div class="viz-toast glass"><svg class="i"><use href="#i-zap"/></svg>{{viz.toast}}</div>
       </div>
       <ul class="trust-bar">
         <li>{{s1.li}}</li>
@@ -85,10 +107,9 @@
       </div></div>
       <ol class="stepper">
         <li><span class="stepper-dot">1</span><strong>{{s4.strong}}</strong><span>{{s4.span_2}}</span></li>
-        <li><span class="stepper-dot">2</span><strong>{{s4.strong_2}}</strong><span>{{s4.span_3}}</span></li>
-        <li><span class="stepper-dot">3</span><strong>{{s4.strong_3}}</strong><span>{{s4.span_4}}</span></li>
-        <li><span class="stepper-dot">4</span><strong>{{s4.strong_4}}</strong><span>{{s4.span_5}}</span></li>
-        <li><span class="stepper-dot">5</span><strong>{{s4.strong_5}}</strong><span>{{s4.span_6}}</span></li>
+        <li><span class="stepper-dot">2</span><strong>{{s4.strong_3}}</strong><span>{{s4.span_4}}</span></li>
+        <li><span class="stepper-dot">3</span><strong>{{s4.strong_4}}</strong><span>{{s4.span_5}}</span></li>
+        <li><span class="stepper-dot">4</span><strong>{{s4.strong_5}}</strong><span>{{s4.span_6}}</span></li>
       </ol>
     </div>
   </section>
