@@ -83,6 +83,37 @@
     const fmtTime = (t) => fill(T.time, { h: t.slice(0, 2), m: t.slice(3, 5) });
     const MAIL = 'hello@merveilleux.design';
 
+    // Fuseau horaire : le serveur donne les créneaux à l'heure de Paris, on les affiche dans le fuseau du visiteur.
+    // La réservation, elle, repart avec la date et l'heure de Paris d'origine.
+    const zoneParts = (ms, tz) => {
+      const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date(ms)).map((x) => [x.type, x.value]));
+      return { date: p.year + '-' + p.month + '-' + p.day, time: p.hour + ':' + p.minute, asUtc: Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute, +p.second) };
+    };
+    // Heure locale d'un fuseau -> instant (ms).
+    const zonedToMs = (date, time, tz) => {
+      const [y, m, d] = date.split('-').map(Number);
+      const [h, mi] = time.split(':').map(Number);
+      const guess = Date.UTC(y, m - 1, d, h, mi);
+      const first = guess - (zoneParts(guess, tz).asUtc - guess);
+      return guess - (zoneParts(first, tz).asUtc - first);
+    };
+    const visitorZone = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } };
+    const zoneLabel = (tz) => {
+      let off = '';
+      try { off = new Intl.DateTimeFormat(locale, { timeZone: tz, timeZoneName: 'shortOffset' }).formatToParts(new Date()).find((x) => x.type === 'timeZoneName').value; } catch (e) {}
+      return tz.replace(/_/g, ' ') + (off ? ' (' + off + ')' : '');
+    };
+    // { 'AAAA-MM-JJ': ['HH:MM'] } à l'heure du serveur -> { jour local: [{ t, d, p }] } (t = heure locale, d/p = date et heure d'origine).
+    const toVisitorDays = (days, serverTz, tz) => {
+      const out = {};
+      Object.keys(days).forEach((d) => days[d].forEach((p) => {
+        const local = tz && tz !== serverTz ? zoneParts(zonedToMs(d, p, serverTz), tz) : { date: d, time: p };
+        (out[local.date] = out[local.date] || []).push({ t: local.time, d, p });
+      }));
+      Object.keys(out).forEach((k) => out[k].sort((a, b) => (a.t < b.t ? -1 : 1)));
+      return out;
+    };
+
     let days = null;
     let month = null;
     let minMonth = null;
@@ -111,7 +142,8 @@
       slotsEl.textContent = '';
       if (!picked) { dayLabel.textContent = ''; return; }
       dayLabel.textContent = fmtDay(picked);
-      (days[picked] || []).forEach((t) => {
+      (days[picked] || []).forEach((slot) => {
+        const t = slot.t;
         const b = document.createElement('button');
         b.type = 'button';
         b.className = 'slot' + (t === time ? ' is-selected' : '');
@@ -169,7 +201,10 @@
         const res = await fetch('/api/booking/slots' + (T.host ? '?host=' + encodeURIComponent(T.host) : ''), { cache: 'no-store' });
         if (!res.ok) throw new Error('slots');
         const payload = await res.json();
-        days = payload.days;
+        const tz = visitorZone();
+        days = toVisitorDays(payload.days, payload.timeZone || 'Europe/Paris', tz);
+        const note = q('[data-tz-note]');
+        if (note) note.textContent = fill(T.tz, { tz: zoneLabel(tz || payload.timeZone || 'Europe/Paris') });
         const lead = q('[data-slot-title]');
         if (lead && payload.slotMinutes) lead.textContent = fill(T.titleN, { n: payload.slotMinutes });
         const keys = Object.keys(days).sort();
@@ -200,6 +235,8 @@
 
     async function book() {
       if (!picked || !time || busy) return;
+      const slot = (days[picked] || []).find((s) => s.t === time);
+      if (!slot) return;
       busy = true; updateConfirm(); showError('');
       bookBtn.disabled = true;
       bookBtn.textContent = T.confirming;
@@ -222,7 +259,7 @@
         const res = await fetch('/api/booking/create', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ ...data, host: T.host || '', date: picked, time }),
+          body: JSON.stringify({ ...data, host: T.host || '', date: slot.d, time: slot.p }),
         });
         if (res.ok) {
           step3.querySelector('[data-confirm-when]').textContent = fill(T.when, { day: fmtDay(picked), time: fmtTime(time) });

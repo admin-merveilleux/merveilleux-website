@@ -671,7 +671,7 @@ export interface BookingHost {
   id: number;
   name: string;
   /**
-   * Le lien à partager est /rdv/<identifiant>. Une page existe pour « celestin » et « jessy » ; une nouvelle personne demande aussi sa page sur le site.
+   * Le lien à partager est /rdv-<identifiant>. Une page existe pour « celestin » et « jessy » ; une nouvelle personne demande aussi sa page sur le site.
    */
   slug: string;
   /**

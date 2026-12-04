@@ -12,6 +12,7 @@
   "booking.sent": "L’invitation Google Agenda, avec le lien de la visio, vient d’être envoyée à <strong data-confirm-email></strong>.",
   "booking.locale@data": "fr-FR",
   "booking.time@data": "{h}h{m}",
+  "booking.tz@data": "Heures affichées dans votre fuseau horaire : {tz}",
   "booking.title_n@data": "Choisissez votre créneau de {n} minutes",
   "booking.loading@data": "Chargement des disponibilités…",
   "booking.confirm@data": "Continuer",

@@ -14,6 +14,7 @@
           data-host="{{host.id@data}}"
           data-locale="{{booking.locale@data}}"
           data-time="{{booking.time@data}}"
+          data-tz="{{booking.tz@data}}"
           data-title-n="{{booking.title_n@data}}"
           data-loading="{{booking.loading@data}}"
           data-confirm-label="{{booking.confirm@data}}"
@@ -41,6 +42,7 @@
             <div class="booking-times">
               <p class="form-label cal-day-label" data-day-label></p>
               <div class="slot-grid" data-slots></div>
+            <p class="booking-tz" data-tz-note></p>
             </div>
           </div>
           <p class="contact-error" data-booking-error role="alert" hidden></p>
