@@ -70,12 +70,23 @@ function dropCii(s: string) {
   return kept.join('').replace(/(\s|<br>)+$/, '').replace(/<sup>†<\/sup>/g, '').trim()
 }
 
+const NO_ACCENTS: [RegExp, string][] = [
+  [/Célestin/g, 'Celestin'],
+  [/Lebéhot/g, 'Lebehot'],
+]
+
 const WORDS: Partial<Record<MarketId, [RegExp, string][]>> = {
   'fr-CA': [
     [/\be-mails\b/g, 'courriels'],
     [/\be-mail\b/g, 'courriel'],
     [/\bEmail\b/g, 'Courriel'],
   ],
+  // En anglais, les noms s'écrivent sans accents (Celestin Lebehot).
+  en: NO_ACCENTS,
+  // Aux USA et au Canada anglophone, Célestin se fait appeler « Cel ». Le nom complet reste,
+  // pour qu'on le retrouve sur Google et LinkedIn ; seul le prénom employé seul devient « Cel ».
+  'en-US': [[/Célestin(?! Lebéhot)/g, 'Cel'], ...NO_ACCENTS],
+  'en-CA': [[/Célestin(?! Lebéhot)/g, 'Cel'], ...NO_ACCENTS],
 }
 
 export function localizeText(s: string, market: MarketId, page: string) {
