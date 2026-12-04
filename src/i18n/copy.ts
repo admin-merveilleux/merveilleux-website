@@ -163,6 +163,8 @@ export function renderTemplate(name: string, market: MarketId, page: string = na
     '$country.items': () => countryItems(page, market, copy),
     '$geo.data': () => geoData(page),
     '$market': () => market,
+    // Bandeau Crédit d'Impôt Innovation (templates/_cii.html) : seulement en France, en français.
+    '$cii': () => (markets[market].cii && markets[market].lang === 'fr' ? renderTemplate('_cii', market, page) : ''),
   }
   const html = readFileSync(path.join(TEMPLATES, `${familyOf(name) ?? name}.html`), 'utf8').replace(/\{\{([^}$]+)\}\}/g, (_, key: string) => {
     const value = copy[key]

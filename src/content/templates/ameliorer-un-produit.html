@@ -178,65 +178,12 @@
       </div>
     </div>
   </section>
-  <section id="livrables">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-header-left">
-          <span class="v2-num">{{livrables.span}}</span>
-          <h2>{{livrables.h2}}</h2>
-        </div>
-      </div>
-      <div class="grid-4">
-        <div class="step-card">
-          <span class="pill" style="margin-bottom: 12px;">{{livrables.span_2}}</span>
-          <h3>{{livrables.h3}}</h3>
-          <ul class="bullet-list">
-            <li><span>{{livrables.span_3}}</span></li>
-            <li><span>{{livrables.span_4}}</span></li>
-            <li><span>{{livrables.span_5}}</span></li>
-            <li><span>{{livrables.span_6}}</span></li>
-          </ul>
-        </div>
-        <div class="step-card">
-          <span class="pill" style="margin-bottom: 12px;">{{livrables.span_7}}</span>
-          <h3>{{livrables.h3_2}}</h3>
-          <ul class="bullet-list">
-            <li><span>{{livrables.span_8}}</span></li>
-            <li><span>{{livrables.span_9}}</span></li>
-            <li><span>{{livrables.span_10}}</span></li>
-            <li><span>{{livrables.span_11}}</span></li>
-          </ul>
-        </div>
-        <div class="step-card">
-          <span class="pill" style="margin-bottom: 12px;">{{livrables.span_12}}</span>
-          <h3>{{livrables.h3_3}}</h3>
-          <ul class="bullet-list">
-            <li><span>{{livrables.span_13}}</span></li>
-            <li><span>{{livrables.span_14}}</span></li>
-            <li><span>{{livrables.span_15}}</span></li>
-            <li><span>{{livrables.span_16}}</span></li>
-          </ul>
-        </div>
-        <div class="step-card">
-          <span class="pill" style="margin-bottom: 12px;">{{livrables.span_17}}</span>
-          <h3>{{livrables.h3_4}}</h3>
-          <ul class="bullet-list">
-            <li><span>{{livrables.span_18}}</span></li>
-            <li><span>{{livrables.span_19}}</span></li>
-            <li><span>{{livrables.span_20}}</span></li>
-            <li><span>{{livrables.span_21}}</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
   <section id="comparaison">
     <div class="container">
       <div class="section-header">
         <div class="section-header-left">
           <span class="v2-num">{{comparaison.span}}</span>
           <h2>{{comparaison.h2}}</h2>
-          <p>{{comparaison.p}}</p>
         </div>
       </div>
       <div class="comp-table-wrap">
@@ -253,44 +200,44 @@
           </thead>
           <tbody>
             <tr>
-              <td>{{comparaison.td}}</td>
-              <td>{{comparaison.td_2}}</td>
-              <td><svg class="i i-no" aria-hidden="true"><use href="#i-x"/></svg>{{comparaison.td_t}}</td>
-              <td>{{comparaison.td_3}}</td>
-              <td><svg class="i i-no" aria-hidden="true"><use href="#i-x"/></svg>{{comparaison.td_t_2}}</td>
-              <td class="highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg>{{comparaison.td_t_3}}</td>
+              <td>{{comparaison.row_1}}</td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
             </tr>
             <tr>
-              <td>{{comparaison.td_4}}</td>
-              <td>{{comparaison.td_5}}</td>
-              <td><svg class="i i-no" aria-hidden="true"><use href="#i-x"/></svg>{{comparaison.td_t_4}}</td>
-              <td>{{comparaison.td_6}}</td>
-              <td><svg class="i i-no" aria-hidden="true"><use href="#i-x"/></svg>{{comparaison.td_t_5}}</td>
-              <td class="highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg>{{comparaison.td_t_6}}</td>
+              <td>{{comparaison.row_2}}</td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
             </tr>
             <tr>
-              <td>{{comparaison.td_7}}</td>
-              <td><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg>{{comparaison.td_t_7}}</td>
-              <td>{{comparaison.td_8}}</td>
-              <td><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg>{{comparaison.td_t_8}}</td>
-              <td><svg class="i i-no" aria-hidden="true"><use href="#i-x"/></svg>{{comparaison.td_t_9}}</td>
-              <td class="highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg>{{comparaison.td_t_10}}</td>
+              <td>{{comparaison.row_3}}</td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
             </tr>
             <tr>
-              <td>{{comparaison.td_9}}</td>
-              <td>{{comparaison.td_10}}</td>
-              <td>{{comparaison.td_11}}</td>
-              <td>{{comparaison.td_12}}</td>
-              <td>{{comparaison.td_13}}</td>
-              <td class="highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg>{{comparaison.td_t_11}}</td>
+              <td>{{comparaison.row_4}}</td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
             </tr>
             <tr>
-              <td>{{comparaison.td_14}}</td>
-              <td>{{comparaison.td_15}}</td>
-              <td>{{comparaison.td_16}}</td>
-              <td>{{comparaison.td_17}}</td>
-              <td>{{comparaison.td_18}}</td>
-              <td class="highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg>{{comparaison.td_t_12}}</td>
+              <td>{{comparaison.row_5}}</td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark"><span class="i-dash" aria-hidden="true"></span><span class="sr-only">{{comparaison.no}}</span></td>
+              <td class="c-mark"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
+              <td class="c-mark highlight"><svg class="i i-yes" aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only">{{comparaison.yes}}</span></td>
             </tr>
           </tbody>
         </table>
@@ -299,7 +246,6 @@
         <p style="color: var(--text-secondary); margin-bottom: 18px;">
           {{comparaison.p_2}}
         </p>
-        <a href="/contact?sujet=ameliorer" class="btn btn--primary">{{comparaison.a_t}} <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
       </div>
     </div>
   </section>
@@ -357,7 +303,6 @@
           <ul class="bullet-list">
             <li><span>{{contact.span_2}}</span></li>
             <li><span>{{contact.span_3}}</span></li>
-            <li><span>{{contact.span_4}}</span></li>
           </ul>
         </div>
         <div class="booking-host">
