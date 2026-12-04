@@ -12,6 +12,7 @@
   "booking.sent": "The Google Calendar invitation, with the video link, has just been sent to <strong data-confirm-email></strong>.",
   "booking.locale@data": "en-GB",
   "booking.time@data": "{h}:{m}",
+  "booking.tz@data": "Times shown in your time zone: {tz}",
   "booking.title_n@data": "Choose your {n}-minute slot",
   "booking.loading@data": "Loading availability…",
   "booking.confirm@data": "Continue",
