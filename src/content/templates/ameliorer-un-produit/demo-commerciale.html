@@ -1,6 +1,6 @@
 <div class="breadcrumb container" role="navigation" aria-label="{{top.div@aria-label}}">{{top.div}}</div>
   <section class="hero-section">
-    <div class="container">
+    <div class="container hero-split">
       <div class="hero-top">
         <span class="eyebrow">{{s1.span}}</span>
         <h1>{{s1.h1}}</h1>
@@ -9,6 +9,25 @@
           <a href="/contact?sujet=ameliorer" class="btn btn--primary">{{s1.a_t}} <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           <a href="/tarifs#ameliorer" class="btn btn--glass glass">{{s1.a}}</a>
         </div>
+      </div>
+      <div class="hero-viz" aria-hidden="true">
+        <div class="viz-win">
+          <div class="viz-bar"><i></i><i></i><i></i><span>{{viz.bar}}</span></div>
+          <div class="viz-body">
+            <div class="viz-head">
+              <div><small>{{viz.label}}</small><b>{{viz.title}}</b></div>
+              <span class="st st--warn">{{viz.status}}</span>
+            </div>
+            <div class="viz-kpis">
+              <div class="is-up" data-on="1">{{viz.k}}<b>{{viz.k_v}}</b></div>
+              <div data-on="2">{{viz.k_2}}<b>{{viz.k_v_2}}</b></div>
+              <div class="is-up" data-on="3">{{viz.k_3}}<b>{{viz.k_v_3}}</b></div>
+            </div>
+            <svg class="viz-chart" viewBox="0 0 300 70" preserveAspectRatio="none"><defs><linearGradient id="viz-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FFF00" stop-opacity=".25"/><stop offset="1" stop-color="#7FFF00" stop-opacity="0"/></linearGradient></defs><path class="area" d="M4 60 L50 52 L95 55 L140 38 L185 42 L230 22 L296 10 L296 70 L4 70 Z"/><path d="M4 60 L50 52 L95 55 L140 38 L185 42 L230 22 L296 10"/></svg>
+            <svg class="viz-cursor"><use href="#i-pointer"/></svg>
+          </div>
+        </div>
+        <div class="viz-toast glass"><svg class="i"><use href="#i-message"/></svg>{{viz.toast}}</div>
       </div>
       <ul class="trust-bar">
         <li>{{s1.li}}</li>

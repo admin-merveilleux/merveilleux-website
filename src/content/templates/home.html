@@ -28,7 +28,7 @@
 
       <p class="v2-lead">{{s1.p}}</p>
       <div class="v2-actions">
-        <a class="btn btn--primary" href="#rendez-vous">{{s1.a}}</a>
+        <a class="btn btn--primary" href="/contact">{{s1.a}}</a>
         <a class="btn btn--glass glass" href="#avant-apres">{{s1.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
       </div>
     </div>
@@ -100,6 +100,8 @@
   <!-- 4. Deux chemins -->
   <section class="section" id="avant-apres">
     <div class="container">
+      <!-- Version « J'ai une idée » : le tableur -->
+      <div class="ba-variant" data-path="creer">
       <div class="v2-head">
         <div>
           <span class="v2-num">{{avant-apres.span}}</span>
@@ -111,7 +113,6 @@
       <div class="ba glass">
         <!-- Avant -->
         <div class="ba-layer ba-before sheet" aria-hidden="true">
-          <span class="ba-tag">{{avant-apres.span_2}}</span>
           <div class="sheet-bar"><b>{{avant-apres.b}}</b><div class="sheet-fx">{{avant-apres.div}}</div></div>
           <div class="sheet-grid">
             <div class="h"></div><div class="h">{{avant-apres.div_2}}</div><div class="h">{{avant-apres.div_3}}</div><div class="h">{{avant-apres.div_4}}</div><div class="h x">{{avant-apres.div_5}}</div><div class="h x">{{avant-apres.div_6}}</div><div class="h x">{{avant-apres.div_7}}</div>
@@ -130,7 +131,6 @@
 
         <!-- Après -->
         <div class="ba-layer ba-after app" aria-hidden="true">
-          <span class="ba-tag">{{avant-apres.span_7}}</span>
           <aside class="app-side">
             <div class="app-logo">{{avant-apres.div_40}}</div>
             <span class="on"><svg class="i"><use href="#i-dashboard"/></svg>{{avant-apres.span_t}}</span>
@@ -157,7 +157,76 @@
         </div>
 
         <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="{{avant-apres.input@aria-label}}">
-        <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg class="i"><use href="#i-move-h"/></svg></span></div>
+        <div class="ba-handle" aria-hidden="true"><span class="ba-tag ba-tag--before">{{avant-apres.span_2}}</span><span class="ba-tag ba-tag--after">{{avant-apres.span_7}}</span><span class="ba-knob"><svg class="i"><use href="#i-move-h"/></svg></span></div>
+      </div>
+      </div>
+
+      <!-- Version « J'ai déjà un produit » : l'interface qui a empilé les écrans -->
+      <div class="ba-variant" data-path="ameliorer" hidden>
+      <div class="v2-head">
+        <div>
+          <span class="v2-num">{{avant-apres-produit.span}}</span>
+          <h2 class="h2">{{avant-apres-produit.h2}}</h2>
+        </div>
+        <p>{{avant-apres-produit.p}}</p>
+      </div>
+
+      <div class="ba glass">
+        <!-- Avant -->
+        <div class="ba-layer ba-before legacy" aria-hidden="true">
+          <div class="legacy-bar">
+            <b>{{avant-apres-produit.b}}</b>
+            <span>{{avant-apres-produit.span_3}}</span><span>{{avant-apres-produit.span_4}}</span><span>{{avant-apres-produit.span_5}}</span><span class="x">{{avant-apres-produit.span_6}}</span><span class="x">{{avant-apres-produit.span_7}}</span><span class="x">{{avant-apres-produit.span_8}}</span>
+          </div>
+          <div class="legacy-banner">{{avant-apres-produit.div}}<span>✕</span></div>
+          <div class="legacy-crumb">{{avant-apres-produit.div_2}}</div>
+          <div class="legacy-tools">
+            <span class="b1">{{avant-apres-produit.span_9}}</span><span class="b2">{{avant-apres-produit.span_10}}</span><span class="b3">{{avant-apres-produit.span_11}}</span><span class="x">{{avant-apres-produit.span_12}}</span><span class="x">{{avant-apres-produit.span_13}}</span><span>{{avant-apres-produit.span_14}}</span><span class="x">{{avant-apres-produit.span_15}}</span>
+          </div>
+          <div class="legacy-grid">
+            <div class="th"><input type="checkbox" tabindex="-1"></div><div class="th">{{avant-apres-produit.div_3}}</div><div class="th">{{avant-apres-produit.div_4}}</div><div class="th">{{avant-apres-produit.div_5}}</div><div class="th x">{{avant-apres-produit.div_6}}</div><div class="th x">{{avant-apres-produit.div_7}}</div>
+            <div><input type="checkbox" tabindex="-1"></div><div>CLI-00412</div><div>{{avant-apres-produit.div_8}}</div><div class="code">ST_02</div><div class="x">12/03/2024</div><div class="x">—</div>
+            <div><input type="checkbox" tabindex="-1"></div><div>CLI-00413</div><div>{{avant-apres-produit.div_9}}</div><div class="code">{{avant-apres-produit.div_10}}</div><div class="x">N/A</div><div class="x err">{{avant-apres-produit.div_11}}</div>
+            <div><input type="checkbox" tabindex="-1"></div><div>CLI-00415</div><div>{{avant-apres-produit.div_12}}</div><div class="code">ST_07</div><div class="x">03/04/2024</div><div class="x">—</div>
+            <div><input type="checkbox" tabindex="-1"></div><div>CLI-00418</div><div>{{avant-apres-produit.div_13}}</div><div class="code">{{avant-apres-produit.div_14}}</div><div class="x">15/04/2024</div><div class="x err">{{avant-apres-produit.div_15}}</div>
+            <div><input type="checkbox" tabindex="-1"></div><div>CLI-00421</div><div>{{avant-apres-produit.div_16}}</div><div class="code">ST_02</div><div class="x">—</div><div class="x">—</div>
+            <div><input type="checkbox" tabindex="-1"></div><div>CLI-00422</div><div>{{avant-apres-produit.div_8}}</div><div class="code">{{avant-apres-produit.div_10}}</div><div class="x">22/04/2024</div><div class="x err">{{avant-apres-produit.div_15}}</div>
+            <div><input type="checkbox" tabindex="-1"></div><div>CLI-00425</div><div>{{avant-apres-produit.div_12}}</div><div class="code">ST_07</div><div class="x">—</div><div class="x">—</div>
+          </div>
+          <div class="legacy-help">{{avant-apres-produit.div_17}}</div>
+          <div class="legacy-chat">{{avant-apres-produit.div_18}}<b>3</b></div>
+        </div>
+
+        <!-- Après -->
+        <div class="ba-layer ba-after app" aria-hidden="true">
+          <aside class="app-side">
+            <div class="app-logo">{{avant-apres-produit.div_19}}</div>
+            <span><svg class="i"><use href="#i-dashboard"/></svg>{{avant-apres-produit.span_t}}</span>
+            <span class="on"><svg class="i"><use href="#i-users"/></svg>{{avant-apres-produit.span_t_2}}</span>
+            <span><svg class="i"><use href="#i-file"/></svg>{{avant-apres-produit.span_t_3}}</span>
+            <span><svg class="i"><use href="#i-calendar"/></svg>{{avant-apres-produit.span_t_4}}</span>
+          </aside>
+          <div class="app-main">
+            <div class="app-top"><h4>{{avant-apres-produit.h4}}</h4><div class="app-search"><svg class="i"><use href="#i-search"/></svg>{{avant-apres-produit.div_t}}</div></div>
+            <div class="app-kpis">
+              <div class="kpi glass"><span>{{avant-apres-produit.span_17}}</span><b>1&nbsp;240</b></div>
+              <div class="kpi glass"><span>{{avant-apres-produit.span_18}}</span><b>38</b></div>
+              <div class="kpi glass"><span>{{avant-apres-produit.span_19}}</span><b>4</b></div>
+            </div>
+            <div class="app-rows">
+              <div class="app-row"><span>{{avant-apres-produit.span_20}}</span><span>{{avant-apres-produit.span_21}}</span><b>{{avant-apres-produit.b_2}}</b></div>
+              <div class="app-row"><span>{{avant-apres-produit.div_8}}</span><span class="st st--ok">{{avant-apres-produit.span_22}}</span><b>{{avant-apres-produit.b_3}}</b></div>
+              <div class="app-row"><span>{{avant-apres-produit.div_9}}</span><span class="st st--run">{{avant-apres-produit.span_23}}</span><b>{{avant-apres-produit.b_4}}</b></div>
+              <div class="app-row"><span>{{avant-apres-produit.div_12}}</span><span class="st st--ok">{{avant-apres-produit.span_22}}</span><b>{{avant-apres-produit.b_5}}</b></div>
+              <div class="app-row"><span>{{avant-apres-produit.div_13}}</span><span class="st st--warn">{{avant-apres-produit.span_24}}</span><b>{{avant-apres-produit.b_6}}</b></div>
+              <div class="app-row"><span>{{avant-apres-produit.div_16}}</span><span class="st st--ok">{{avant-apres-produit.span_22}}</span><b>{{avant-apres-produit.b_7}}</b></div>
+            </div>
+          </div>
+        </div>
+
+        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="{{avant-apres-produit.input@aria-label}}">
+        <div class="ba-handle" aria-hidden="true"><span class="ba-tag ba-tag--before">{{avant-apres-produit.span_2}}</span><span class="ba-tag ba-tag--after">{{avant-apres-produit.span_16}}</span><span class="ba-knob"><svg class="i"><use href="#i-move-h"/></svg></span></div>
+      </div>
       </div>
       <p class="ba-caption"><svg class="i"><use href="#i-move-h"/></svg>{{avant-apres.p_t}}</p>
     </div>
@@ -229,7 +298,6 @@
       </div>
       <ol class="steps">
         <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-message"/></svg></span><span class="step-time">{{deroule.span_2}}</span><h3>{{deroule.h3}}</h3><p>{{deroule.p_2}}</p></li>
-        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-file"/></svg></span><span class="step-time">{{deroule.span_3}}</span><h3>{{deroule.h3_2}}</h3><p>{{deroule.p_3}}</p></li>
         <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-zap"/></svg></span><span class="step-time">{{deroule.span_4}}</span><h3>{{deroule.h3_3}}</h3><p>{{deroule.p_4}}</p></li>
         <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-wrench"/></svg></span><span class="step-time">{{deroule.span_5}}</span><h3>{{deroule.h3_4}}</h3><p>{{deroule.p_5}}</p></li>
       </ol>
@@ -239,6 +307,7 @@
         <li class="chip"><svg class="i"><use href="#i-check"/></svg>{{deroule.li_t_3}}</li>
         <li class="chip"><svg class="i"><use href="#i-check"/></svg>{{deroule.li_t_4}}</li>
       </ul>
+      {{$cii}}
     </div>
   </section>
 

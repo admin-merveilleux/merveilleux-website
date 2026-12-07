@@ -25,7 +25,7 @@
   "s3.a_t": "Build software",
   "s3.span_3": "Improve an existing product",
   "s3.p_3": "For companies whose product is already live, even if you built it yourself. More sales, better adoption, new features shipped faster. Alongside your tech team, or in its place if you don’t have one.",
-  "s3.p_4": "Single-journey audit €990 excl. VAT",
+  "s3.p_4": "Single-journey audit from €990 excl. VAT",
   "s3.a_t_2": "Improve a product",
   "s3.p_5": "We’re also in <a href=\"/agence-paris\">Paris</a>. See <a href=\"/realisations\">our work</a> and <a href=\"/tarifs\">our pricing</a>.",
   "nous-rencontrer.figcaption": "To supply: photo of the Mitwit room in Lyon, or a static map of both rooms<code>assets/salle-lyon.webp</code>",
@@ -54,11 +54,11 @@
   "faq.summary": "Do I need to be in Lyon to work with you?",
   "faq.p": "No. Most of the work happens remotely, and we work with clients across France and Europe. Being in Lyon just makes it easy to meet for the important moments.",
   "faq.summary_2": "Do you come to our offices, in and around Lyon?",
-  "faq.p_2": "Yes. For a workshop, Célestin comes to your offices in Lyon and the metropolitan area. Jessy also travels for the design workshops. Elsewhere in Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), we discuss it on the first call.",
+  "faq.p_2": "Yes. For a workshop, Célestin comes to your offices in Lyon and the metropolitan area. Jessy also travels for the design workshops. Elsewhere in Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy...), we discuss it on the first call.",
   "faq.summary_3": "How much does custom software cost in Lyon?",
   "faq.p_t": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, ",
   "faq.strong": "business software from €3,900 excl. VAT",
-  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
   "faq.a_t": "See all pricing",
   "faq.summary_4": "Can we also work with Jessy, who’s in Paris?",
   "faq.p_3": "Yes. Jessy designs your software’s screens. He joins the second call by video, then comes to Lyon to run the design workshops with your teams. You work with both of us, whatever your city.",
@@ -157,7 +157,7 @@
               "name": "Do you come to our offices, in and around Lyon?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. For a workshop, Célestin comes to your offices in Lyon and the metropolitan area. Jessy also travels for the design workshops. Elsewhere in Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), we discuss it on the first call."
+                "text": "Yes. For a workshop, Célestin comes to your offices in Lyon and the metropolitan area. Jessy also travels for the design workshops. Elsewhere in Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy...), we discuss it on the first call."
               }
             },
             {
@@ -165,7 +165,7 @@
               "name": "How much does custom software cost in Lyon?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+                "text": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
               }
             },
             {

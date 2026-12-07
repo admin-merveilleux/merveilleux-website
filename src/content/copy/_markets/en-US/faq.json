@@ -1,4 +1,7 @@
 {
   "prix.summary_5": "Do you charge VAT or sales tax?",
-  "prix.p_5": "No. We’re a French company working for a US business, so we invoice without French VAT, and we don’t charge sales tax. Our prices are in US dollars."
+  "prix.p_5": "No. We’re a French company working for a US business, so we invoice without French VAT, and we don’t charge sales tax. Our prices are in US dollars.",
+  "prix.p_3": "A deposit at kick-off, then the balance according to the schedule written in the quote. We invoice in US dollars. The first two calls are free.",
+  "studio.summary_2": "Where are you based, and how do we handle the time difference?",
+  "studio.p_2": "In France. Cel is in Lyon, Jessy in Paris. We take calls until 10 pm French time. That’s 4 pm Eastern, 2 pm Mountain and 1 pm Pacific. Then the work moves forward while you sleep, and you wake up to something to review. Workshops run over video. And if you’re visiting France, we’d love to host you in Lyon or Paris. <a href=\"/agence\">Discover our studio</a>."
 }

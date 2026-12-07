@@ -16,7 +16,7 @@
   "s1.a_7": "Travailler avec nous",
   "prix.h2": "Prix & financement",
   "prix.summary": "Combien coûte un logiciel sur mesure ?",
-  "prix.p": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours coûte 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. <a href=\"/tarifs\">Voir les tarifs</a>.",
+  "prix.p": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours démarre à 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. <a href=\"/tarifs\">Voir les tarifs</a>.",
   "prix.summary_2": "Avec l’IA, un logiciel sur mesure ne devrait-il pas coûter moins cher ?",
   "prix.p_2": "Si, et c’est une bonne nouvelle. Les outils actuels, IA comprise, ont fait baisser le coût et le temps de développement. Un logiciel sur mesure n’est plus réservé aux grandes entreprises. C’est le bon moment pour se lancer. Ce qui fait la différence aujourd’hui, ce n’est plus le temps passé à coder. C’est de décider ce qu’il faut construire, et ce qu’il faut laisser de côté.",
   "prix.summary_3": "Comment se passe le paiement ?",
@@ -55,7 +55,7 @@
   "ameliorer.summary_5": "Faut-il tout refaire ?",
   "ameliorer.p_5": "Rarement. On commence par le parcours qui vous coûte le plus : une démo qui bloque, une prise en main ratée, un écran qui génère du support. Puis on avance à votre rythme.",
   "ameliorer.summary_6": "Comment saurons-nous que ça a marché ?",
-  "ameliorer.p_6": "Avant de démarrer, on choisit avec vous les indicateurs à faire bouger : activation des nouveaux comptes, démos qui aboutissent, tickets de support sur un parcours… On les suit avec vous après la mise en ligne.",
+  "ameliorer.p_6": "Avant de démarrer, on choisit avec vous les indicateurs à faire bouger : activation des nouveaux comptes, démos qui aboutissent, tickets de support sur un parcours... On les suit avec vous après la mise en ligne.",
   "ameliorer.summary_7": "Comment fonctionne l’abonnement Partenaires Produit ?",
   "ameliorer.p_7": "Chaque mois, vous disposez d’un volume de travail selon la formule choisie, à partir de 1 900 € HT. Chaque demande est estimée en crédits avant de démarrer. Vous validez, on réalise, et rien n’est décompté avant que vous ayez validé le résultat. Vous pouvez arrêter chaque mois, et vous récupérez vos fichiers propres et documentés.",
   "reprise.h2": "Reprendre un produit construit seul",
@@ -84,7 +84,7 @@
   "studio.summary_3": "Pouvez-vous aussi créer notre site internet ou notre identité visuelle ?",
   "studio.p_3": "Oui, en complément de votre logiciel. Un site internet sur mesure démarre à 1 500 € HT, et le branding (logo, identité visuelle) se fait sur devis. Notre cœur de métier reste votre logiciel.",
   "studio.summary_4": "Vous n’êtes que deux : est-ce un risque pour mon projet ?",
-  "studio.p_4": "C’est pour ça qu’on limite le nombre de projets en parallèle : chaque client a vraiment notre attention. Quand un projet le demande (analyse des données d’usage, branding…), on travaille avec des partenaires de confiance, qu’on connaît et avec qui on a déjà collaboré. Et le code, les données et les fichiers sont à vous, sur des technologies très répandues. Votre produit ne dépend jamais de nous seuls.",
+  "studio.p_4": "C’est pour ça qu’on limite le nombre de projets en parallèle : chaque client a vraiment notre attention. Quand un projet le demande (analyse des données d’usage, branding...), on travaille avec des partenaires de confiance, qu’on connaît et avec qui on a déjà collaboré. Et le code, les données et les fichiers sont à vous, sur des technologies très répandues. Votre produit ne dépend jamais de nous seuls.",
   "contact.span": "30 minutes avec Célestin · En visio",
   "contact.h2": "Une autre question ? Posez-la directement.",
   "contact.p": "Montrez-nous où vous en êtes : une idée, des maquettes, votre façon de travailler ou votre produit en ligne. En 30 minutes, on vous dit honnêtement ce qu’on simplifierait en premier.",
@@ -106,7 +106,7 @@
           "name": "Combien coûte un logiciel sur mesure ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours coûte 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. Voir les tarifs."
+            "text": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours démarre à 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. Voir les tarifs."
           }
         },
         {
@@ -250,7 +250,7 @@
           "name": "Comment saurons-nous que ça a marché ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Avant de démarrer, on choisit avec vous les indicateurs à faire bouger : activation des nouveaux comptes, démos qui aboutissent, tickets de support sur un parcours… On les suit avec vous après la mise en ligne."
+            "text": "Avant de démarrer, on choisit avec vous les indicateurs à faire bouger : activation des nouveaux comptes, démos qui aboutissent, tickets de support sur un parcours... On les suit avec vous après la mise en ligne."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Vous n’êtes que deux : est-ce un risque pour mon projet ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "C’est pour ça qu’on limite le nombre de projets en parallèle : chaque client a vraiment notre attention. Quand un projet le demande (analyse des données d’usage, branding…), on travaille avec des partenaires de confiance, qu’on connaît et avec qui on a déjà collaboré. Et le code, les données et les fichiers sont à vous, sur des technologies très répandues. Votre produit ne dépend jamais de nous seuls."
+            "text": "C’est pour ça qu’on limite le nombre de projets en parallèle : chaque client a vraiment notre attention. Quand un projet le demande (analyse des données d’usage, branding...), on travaille avec des partenaires de confiance, qu’on connaît et avec qui on a déjà collaboré. Et le code, les données et les fichiers sont à vous, sur des technologies très répandues. Votre produit ne dépend jamais de nous seuls."
           }
         }
       ]

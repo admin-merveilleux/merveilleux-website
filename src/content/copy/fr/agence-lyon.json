@@ -25,7 +25,7 @@
   "s3.a_t": "Créer un logiciel",
   "s3.span_3": "Améliorer un produit existant",
   "s3.p_3": "Pour les entreprises dont le produit est déjà en ligne, même si vous l’avez construit vous-même. Plus de ventes, une meilleure adoption, des nouveautés livrées plus vite. Avec votre équipe technique, ou à sa place si vous n’en avez pas.",
-  "s3.p_4": "Audit d’un parcours 990 € HT",
+  "s3.p_4": "Audit d’un parcours dès 990 € HT",
   "s3.a_t_2": "Améliorer un produit",
   "s3.p_5": "On est aussi à <a href=\"/agence-paris\">Paris</a>. Voir <a href=\"/realisations\">nos réalisations</a> et <a href=\"/tarifs\">nos tarifs</a>.",
   "nous-rencontrer.figcaption": "À fournir : photo de la salle Mitwit à Lyon, ou carte fixe des deux salles<code>assets/salle-lyon.webp</code>",
@@ -54,11 +54,11 @@
   "faq.summary": "Faut-il être à Lyon pour travailler avec vous ?",
   "faq.p": "Non. L’essentiel du travail avance à distance, et on travaille avec des clients partout en France et en Europe. Être à Lyon permet simplement de se voir facilement pour les moments importants.",
   "faq.summary_2": "Venez-vous dans nos locaux, à Lyon et autour ?",
-  "faq.p_2": "Oui. Pour un atelier, Célestin vient dans vos locaux à Lyon et dans la métropole. Jessy se déplace aussi pour les ateliers de conception. Ailleurs en Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), on en parle dès le premier appel.",
+  "faq.p_2": "Oui. Pour un atelier, Célestin vient dans vos locaux à Lyon et dans la métropole. Jessy se déplace aussi pour les ateliers de conception. Ailleurs en Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy...), on en parle dès le premier appel.",
   "faq.summary_3": "Combien coûte un logiciel sur mesure à Lyon ?",
   "faq.p_t": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un ",
   "faq.strong": "logiciel métier dès 3 900 € HT",
-  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
   "faq.a_t": "Voir tous les tarifs",
   "faq.summary_4": "Pourrons-nous aussi travailler avec Jessy, qui est à Paris ?",
   "faq.p_3": "Oui. Jessy conçoit les écrans de votre logiciel. Il participe au second appel en visio, puis vient à Lyon pour animer les ateliers de conception avec vos équipes. Vous travaillez avec nous deux, quelle que soit votre ville.",
@@ -157,7 +157,7 @@
               "name": "Venez-vous dans nos locaux, à Lyon et autour ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Oui. Pour un atelier, Célestin vient dans vos locaux à Lyon et dans la métropole. Jessy se déplace aussi pour les ateliers de conception. Ailleurs en Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy…), on en parle dès le premier appel."
+                "text": "Oui. Pour un atelier, Célestin vient dans vos locaux à Lyon et dans la métropole. Jessy se déplace aussi pour les ateliers de conception. Ailleurs en Auvergne-Rhône-Alpes (Grenoble, Saint-Étienne, Annecy...), on en parle dès le premier appel."
               }
             },
             {
@@ -165,7 +165,7 @@
               "name": "Combien coûte un logiciel sur mesure à Lyon ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+                "text": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
               }
             },
             {

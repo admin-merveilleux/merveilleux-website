@@ -16,7 +16,7 @@
   "s1.a_7": "Working with us",
   "prix.h2": "Pricing & funding",
   "prix.summary": "How much does custom software cost?",
-  "prix.p": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit costs €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. <a href=\"/tarifs\">See pricing</a>.",
+  "prix.p": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit starts at €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. <a href=\"/tarifs\">See pricing</a>.",
   "prix.summary_2": "With AI, shouldn’t custom software cost less?",
   "prix.p_2": "Yes, and that’s good news. Today’s tools, AI included, have lowered the cost and time of development. Custom software is no longer just for large companies. It’s a good time to get started. What makes the difference today is no longer the time spent coding. It’s deciding what to build, and what to leave out.",
   "prix.summary_3": "How does payment work?",
@@ -55,7 +55,7 @@
   "ameliorer.summary_5": "Do we need to redo everything?",
   "ameliorer.p_5": "Rarely. We start with the journey that costs you the most: a demo that stalls, a failed onboarding, a screen that creates support tickets. Then we move at your pace.",
   "ameliorer.summary_6": "How will we know it worked?",
-  "ameliorer.p_6": "Before we start, we pick the metrics to move with you: activation of new accounts, demos that convert, support tickets on a journey… We track them with you after launch.",
+  "ameliorer.p_6": "Before we start, we pick the metrics to move with you: activation of new accounts, demos that convert, support tickets on a journey... We track them with you after launch.",
   "ameliorer.summary_7": "How does the Product Partners subscription work?",
   "ameliorer.p_7": "Each month, you get a volume of work based on your plan, from €1,900 excl. VAT. Each request is estimated in credits before it starts. You approve, we deliver, and nothing is counted until you’ve approved the result. You can stop any month, and you get your files back clean and documented.",
   "reprise.h2": "Take over a product you built yourself",
@@ -84,7 +84,7 @@
   "studio.summary_3": "Can you also create our website or visual identity?",
   "studio.p_3": "Yes, alongside your software. A custom website starts at €1,500 excl. VAT, and branding (logo, visual identity) is on quote. Our core work remains your software.",
   "studio.summary_4": "There are only two of you. Is that a risk for my project?",
-  "studio.p_4": "That’s why we limit how many projects we run at once: every client really gets our attention. When a project needs it (usage analytics, branding…), we work with trusted partners we know and have worked with before. And the code, data and files are yours, on very widespread technologies. Your product never depends on us alone.",
+  "studio.p_4": "That’s why we limit how many projects we run at once: every client really gets our attention. When a project needs it (usage analytics, branding...), we work with trusted partners we know and have worked with before. And the code, data and files are yours, on very widespread technologies. Your product never depends on us alone.",
   "contact.span": "30 minutes with Célestin · By video",
   "contact.h2": "Another question? Ask us directly.",
   "contact.p": "Show us where you are: an idea, mockups, the way you work today or your live product. In 30 minutes, we’ll tell you honestly what we would simplify first.",
@@ -106,7 +106,7 @@
           "name": "How much does custom software cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit costs €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. See pricing."
+            "text": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit starts at €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. See pricing."
           }
         },
         {
@@ -250,7 +250,7 @@
           "name": "How will we know it worked?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Before we start, we pick the metrics to move with you: activation of new accounts, demos that convert, support tickets on a journey… We track them with you after launch."
+            "text": "Before we start, we pick the metrics to move with you: activation of new accounts, demos that convert, support tickets on a journey... We track them with you after launch."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "There are only two of you. Is that a risk for my project?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That’s why we limit how many projects we run at once: every client really gets our attention. When a project needs it (usage analytics, branding…), we work with trusted partners we know and have worked with before. And the code, data and files are yours, on very widespread technologies. Your product never depends on us alone."
+            "text": "That’s why we limit how many projects we run at once: every client really gets our attention. When a project needs it (usage analytics, branding...), we work with trusted partners we know and have worked with before. And the code, data and files are yours, on very widespread technologies. Your product never depends on us alone."
           }
         }
       ]

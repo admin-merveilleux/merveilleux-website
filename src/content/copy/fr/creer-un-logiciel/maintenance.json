@@ -12,6 +12,19 @@
   "s1.li_2": "Surveillance continue",
   "s1.li_3": "Sans durée minimale",
   "s1.li_4": "Code 100 % à vous",
+  "viz.bar": "Votre logiciel · Supervision",
+  "viz.label": "État du service",
+  "viz.title": "Votre logiciel",
+  "viz.status": "En ligne",
+  "viz.uptime": "Disponibilité · 30 jours",
+  "viz.uptime_v": "99,9 %",
+  "viz.task": "Sauvegarde du jour",
+  "viz.when": "3 h 00",
+  "viz.task_2": "Mises à jour de sécurité",
+  "viz.when_2": "Lundi",
+  "viz.task_3": "Certificat HTTPS",
+  "viz.when_3": "Renouvelé",
+  "viz.toast": "Rien à faire de votre côté",
   "s2.span": "<b>01</b> · Ce que vous vivez",
   "s2.h2": "Vous vous reconnaissez ?",
   "s2.h3": "Personne pour surveiller",
@@ -74,7 +87,7 @@
   "s7.p_t": "Dès 330 € HT par mois pour un logiciel, et dès 90 € HT par mois pour un site internet. Le montant exact dépend de la taille du logiciel et de son hébergement. On le chiffre dans le devis de départ, avec le reste du projet.",
   "s7.a_t_2": "Voir les tarifs",
   "s7.summary_2": "Que se passe-t-il si le logiciel tombe en panne ?",
-  "s7.p": "Il est surveillé en continu, et on reçoit une alerte automatique. Vous n’avez pas besoin de nous prévenir. Si c’est urgent (logiciel inaccessible, paiements bloqués…), on intervient dans les heures qui suivent. Pour un problème moins grave, on intervient dans les premiers jours ouvrés.",
+  "s7.p": "Il est surveillé en continu, et on reçoit une alerte automatique. Vous n’avez pas besoin de nous prévenir. Si c’est urgent (logiciel inaccessible, paiements bloqués...), on intervient dans les heures qui suivent. Pour un problème moins grave, on intervient dans les premiers jours ouvrés.",
   "s7.summary_3": "Qu’est-ce qu’une « petite évolution » ?",
   "s7.p_2": "Un ajustement qui ne change pas l’organisation du logiciel. Par exemple un champ en plus, un libellé, une règle de calcul ou un export. Au-delà, on vous annonce un prix au forfait avant de commencer.",
   "s7.summary_4": "Mes données sont-elles sauvegardées ?",
@@ -126,7 +139,7 @@
           "name": "Que se passe-t-il si le logiciel tombe en panne ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Il est surveillé en continu, et on reçoit une alerte automatique. Vous n’avez pas besoin de nous prévenir. Si c’est urgent (logiciel inaccessible, paiements bloqués…), on intervient dans les heures qui suivent. Pour un problème moins grave, on intervient dans les premiers jours ouvrés."
+            "text": "Il est surveillé en continu, et on reçoit une alerte automatique. Vous n’avez pas besoin de nous prévenir. Si c’est urgent (logiciel inaccessible, paiements bloqués...), on intervient dans les heures qui suivent. Pour un problème moins grave, on intervient dans les premiers jours ouvrés."
           }
         },
         {

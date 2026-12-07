@@ -1,6 +1,6 @@
 {
   "meta.title": "SaaS onboarding: improve activation and adoption | merveilleUX",
-  "meta.description": "New customers get lost and use only part of your SaaS? We redesign onboarding, how they get started. At Geolid, a completion score changed adoption. Single-journey audit for €990 excl. VAT.",
+  "meta.description": "New customers get lost and use only part of your SaaS? We redesign onboarding, how they get started. At Geolid, a completion score changed adoption. Single-journey audit from €990 excl. VAT.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>Simplify onboarding</span>",
   "s1.span": "Improve a product · Simplify onboarding",
@@ -8,10 +8,23 @@
   "s1.p": "A customer who doesn’t understand your product in the first few days doesn’t stay. We redesign onboarding: how people arrive and first use the product. Every new account quickly gets what it paid for.",
   "s1.a_t": "Book my 30 minutes",
   "s1.a": "See pricing",
-  "s1.li": "Single-journey audit €990 excl. VAT",
+  "s1.li": "Single-journey audit from €990 excl. VAT",
   "s1.li_2": "Quote within 48 h",
   "s1.li_3": "First deliveries within 5 days",
   "s1.li_4": "No downtime",
+  "viz.bar": "Your product · Getting started",
+  "viz.label": "Getting started",
+  "viz.title": "Welcome, Julie",
+  "viz.status": "New account",
+  "viz.prog": "Setup",
+  "viz.prog_v": "3 steps",
+  "viz.task": "Create your first project",
+  "viz.when": "1 min",
+  "viz.task_2": "Invite a colleague",
+  "viz.when_2": "30 s",
+  "viz.task_3": "Import your contacts",
+  "viz.when_3": "2 min",
+  "viz.toast": "Account activated in 4 minutes",
   "s1.p_t": "At Geolid, a completion score changed how the module was adopted.",
   "s1.a_t_2": "See the case",
   "s2.span": "<b>01</b> · What you’re going through",
@@ -25,10 +38,10 @@
   "s2.p_3": "Your customers pay for ten features and use only two.",
   "s3.span": "<b>02</b> · Our approach",
   "s3.h2": "First, we define the moment the customer “gets it”.",
-  "s3.p": "We watch real users discover your product. With you, we find the action that makes a customer stay, like the first report generated or the first campaign launched. Then we remove everything between sign-up and that moment. We track the activation rate before and after, meaning the share of new accounts that reach it.",
+  "s3.p": "We watch real users discover your product. We give them a task and see where they get stuck. With you, we find the action that makes a customer stay, such as the first report generated or the first campaign launched. We map the path from sign-up to that moment, then remove whatever slows it down. We track the activation rate before and after, meaning the share of new accounts that reach it.",
   "s3.h3": "What we do first",
   "s3.li": "The shortest path to the first real result",
-  "s3.li_2": "Empty screens and setup steps",
+  "s3.li_2": "Empty states and setup steps",
   "s3.li_3": "Help messages at the right time, in the right place",
   "s3.h3_2": "What we leave aside",
   "s3.li_4": "Endless guided tours",
@@ -66,11 +79,11 @@
   "s5.span_8": "Rating given: 5 / 5 · our own end-of-project survey",
   "s6.span": "What it costs",
   "s6.h2": "An audit to find out, a project to fix it.",
-  "s6.p": "An audit of your onboarding, for €990 excl. VAT, tells you where new customers drop off. You know what to fix first. The fix itself is usually a set-price project.",
+  "s6.p": "An audit of your onboarding, from €990 excl. VAT, tells you where new customers drop off. You know what to fix first. The fix itself is usually a set-price project.",
   "s6.a_t": "See all pricing",
   "s6.a": "Key journey audit",
   "s6.em": "Most common here",
-  "s6.strong": "€990 excl. VAT",
+  "s6.strong": "from €990 excl. VAT",
   "s6.span_2": "One-off set-price project",
   "s6.strong_2": "€2,500 to €8,000 excl. VAT",
   "s6.span_3": "Product Partners subscription",
@@ -79,18 +92,18 @@
   "faq.h2": "What people often ask us.",
   "faq.a_t": "All questions",
   "faq.summary": "How much does improving onboarding cost?",
-  "faq.p_t": "An audit of your onboarding costs €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a set-price project, most between €2,500 and €8,000 excl. VAT.",
+  "faq.p_t": "An audit of your onboarding starts at €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a set-price project, most between €2,500 and €8,000 excl. VAT.",
   "faq.a_t_2": "See pricing",
   "faq.summary_2": "How do we measure the improvement?",
   "faq.p": "Before we start, we pick a metric together: activation rate, support tickets or use of a feature. We track it after release.",
   "faq.summary_3": "Will you talk to our users?",
-  "faq.p_2": "Yes, when possible. A few interviews or observation sessions are often enough to see where people get stuck. We set them up with you, and your usage data fills in what we observe.",
+  "faq.p_2": "Yes, when possible. Five interviews or user tests are often enough to see where people get stuck. We set them up with you, and your usage data fills in what we observe.",
   "faq.summary_4": "Do we need to rework the whole product?",
   "faq.p_3": "No. Onboarding can often be improved on its own, without touching the rest.",
   "faq.summary_5": "With AI, can’t we just add an assistant to guide users?",
   "faq.p_4": "An assistant can help, but it doesn’t simplify a complicated journey. It explains it. We start by removing what blocks people. Then we see with you whether in-context help, with or without AI, still adds something.",
   "faq.summary_6": "Do you work within our sprints?",
-  "faq.p_5": "Yes. We deliver ready-to-build screens, split to fit your sprints. If you don’t have a tech team, we build them ourselves.",
+  "faq.p_5": "Yes. We deliver prototyped Figma designs, with empty states, help messages and their display rules. They’re split to fit your sprints. If you have no tech team, we build them ourselves.",
   "s8.span": "<b>06</b> · Your other needs",
   "s8.h2": "Not quite your situation?",
   "s8.h3": "SaaS UX redesign",
@@ -125,7 +138,7 @@
           "name": "How much does improving onboarding cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An audit of your onboarding costs €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a set-price project, most between €2,500 and €8,000 excl. VAT."
+            "text": "An audit of your onboarding starts at €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a set-price project, most between €2,500 and €8,000 excl. VAT."
           }
         },
         {
@@ -141,7 +154,7 @@
           "name": "Will you talk to our users?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, when possible. A few interviews or observation sessions are often enough to see where people get stuck. We set them up with you, and your usage data fills in what we observe."
+            "text": "Yes, when possible. Five interviews or user tests are often enough to see where people get stuck. We set them up with you, and your usage data fills in what we observe."
           }
         },
         {
@@ -165,7 +178,7 @@
           "name": "Do you work within our sprints?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We deliver ready-to-build screens, split to fit your sprints. If you don’t have a tech team, we build them ourselves."
+            "text": "Yes. We deliver prototyped Figma designs, with empty states, help messages and their display rules. They’re split to fit your sprints. If you have no tech team, we build them ourselves."
           }
         }
       ]

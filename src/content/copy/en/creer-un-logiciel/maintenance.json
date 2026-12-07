@@ -12,6 +12,19 @@
   "s1.li_2": "Continuous monitoring",
   "s1.li_3": "No minimum term",
   "s1.li_4": "You own 100% of the code",
+  "viz.bar": "Your software · Monitoring",
+  "viz.label": "Service status",
+  "viz.title": "Your software",
+  "viz.status": "Online",
+  "viz.uptime": "Uptime · 30 days",
+  "viz.uptime_v": "99.9%",
+  "viz.task": "Daily backup",
+  "viz.when": "3:00 am",
+  "viz.task_2": "Security updates",
+  "viz.when_2": "Monday",
+  "viz.task_3": "HTTPS certificate",
+  "viz.when_3": "Renewed",
+  "viz.toast": "Nothing to do on your side",
   "s2.span": "<b>01</b> · Where you are now",
   "s2.h2": "Sound familiar?",
   "s2.h3": "No one keeping watch",
@@ -74,7 +87,7 @@
   "s7.p_t": "From €330 excl. VAT per month for software, and from €90 excl. VAT per month for a website. The exact amount depends on the size of the software and its hosting. We price it in the initial quote, along with the rest of the project.",
   "s7.a_t_2": "See pricing",
   "s7.summary_2": "What happens if the software goes down?",
-  "s7.p": "It’s monitored continuously, and we get an automatic alert. You don’t need to tell us. If it’s urgent (software unreachable, payments blocked…), we step in within hours. For a less serious problem, we step in within the first few working days.",
+  "s7.p": "It’s monitored continuously, and we get an automatic alert. You don’t need to tell us. If it’s urgent (software unreachable, payments blocked...), we step in within hours. For a less serious problem, we step in within the first few working days.",
   "s7.summary_3": "What is a “small improvement”?",
   "s7.p_2": "An adjustment that doesn’t change how the software is organised. For example an extra field, a label, a calculation rule or an export. Beyond that, we give you a set price before we start.",
   "s7.summary_4": "Is my data backed up?",
@@ -126,7 +139,7 @@
           "name": "What happens if the software goes down?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It’s monitored continuously, and we get an automatic alert. You don’t need to tell us. If it’s urgent (software unreachable, payments blocked…), we step in within hours. For a less serious problem, we step in within the first few working days."
+            "text": "It’s monitored continuously, and we get an automatic alert. You don’t need to tell us. If it’s urgent (software unreachable, payments blocked...), we step in within hours. For a less serious problem, we step in within the first few working days."
           }
         },
         {

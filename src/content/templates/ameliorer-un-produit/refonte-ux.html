@@ -1,6 +1,6 @@
 <div class="breadcrumb container" role="navigation" aria-label="{{top.div@aria-label}}">{{top.div}}</div>
   <section class="hero-section">
-    <div class="container">
+    <div class="container hero-split">
       <div class="hero-top">
         <span class="eyebrow">{{s1.span}}</span>
         <h1>{{s1.h1}}</h1>
@@ -9,6 +9,30 @@
           <a href="/contact?sujet=ameliorer" class="btn btn--primary">{{s1.a_t}} <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
           <a href="/tarifs#ameliorer" class="btn btn--glass glass">{{s1.a}}</a>
         </div>
+      </div>
+      <div class="hero-viz" aria-hidden="true">
+        <div class="viz-win">
+          <div class="viz-bar"><i></i><i></i><i></i><span>{{viz.bar}}</span></div>
+          <div class="viz-body">
+            <div class="viz-head">
+              <div><small>{{viz.label}}</small><b>{{viz.title}}</b></div>
+              <span class="st st--ok">{{viz.status}}</span>
+            </div>
+            <div class="viz-ba">
+              <div class="viz-before">
+                <small>{{viz.before}}</small>
+                <span class="viz-sk" style="width:80%"></span><span class="viz-sk" style="width:60%"></span><span class="viz-sk-input"></span><span class="viz-sk-input"></span><span class="viz-sk-input"></span><span class="viz-sk" style="width:90%"></span><span class="viz-sk" style="width:50%"></span><span class="viz-sk-btn"></span>
+              </div>
+              <div class="viz-after" data-on="3">
+                <small>{{viz.after}}</small>
+                <span class="viz-sk" style="width:55%"></span><span class="viz-sk-input"></span>
+                <span class="viz-btn">{{viz.cta}}</span>
+              </div>
+            </div>
+            <div class="viz-metric" data-on="4"><span>{{viz.metric}}</span><b>{{viz.metric_v}}</b></div>
+          </div>
+        </div>
+        <div class="viz-toast glass"><svg class="i"><use href="#i-check"/></svg>{{viz.toast}}</div>
       </div>
       <ul class="trust-bar">
         <li>{{s1.li}}</li>
