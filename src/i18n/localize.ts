@@ -59,15 +59,15 @@ function localizeTax(s: string, market: MarketId) {
   return s.replace(/[  ]{2,}/g, ' ').replace(/(^|>)[  ]+/g, '$1').replace(/[  ]+([.,)])/g, '$1')
 }
 
-/** Retire les phrases qui parlent du CII, et le renvoi † qui pointe vers elles. */
+/** Retire les phrases qui parlent du CII, et le renvoi ** qui pointe vers elles. */
 function dropCii(s: string) {
-  if (!CII.test(s)) return s.replace(/<sup>†<\/sup>/g, '')
+  if (!CII.test(s)) return s.replace(/<sup>\*\*<\/sup>/g, '')
   const parts = s.split(/(?<=[.!?])(\s+|<br>)/)
   const kept: string[] = []
   for (let i = 0; i < parts.length; i += 2) {
     if (!CII.test(parts[i])) kept.push(parts[i], parts[i + 1] ?? '')
   }
-  return kept.join('').replace(/(\s|<br>)+$/, '').replace(/<sup>†<\/sup>/g, '').trim()
+  return kept.join('').replace(/(\s|<br>)+$/, '').replace(/<sup>\*\*<\/sup>/g, '').trim()
 }
 
 const NO_ACCENTS: [RegExp, string][] = [

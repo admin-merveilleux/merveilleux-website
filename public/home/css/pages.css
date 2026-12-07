@@ -181,6 +181,8 @@
 .pg .bento-tall::after { content: ""; position: absolute; right: -120px; top: -120px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(closest-side, rgb(from var(--accent) r g b / .18), transparent); pointer-events: none; }
 .pg .lucide-box { width: 48px; height: 48px; flex: none; display: grid; place-items: center; border-radius: var(--r-md); color: var(--text-highlight); background: color-mix(in srgb, var(--highlight) 10%, transparent); border: 1px solid color-mix(in srgb, var(--text-highlight) 22%, transparent); }
 .pg .lucide-box svg { width: 22px; height: 22px; }
+/* Icône imbriquée avec le titre (grandes cartes « Ce que vous vivez ») : même écart que le gap des autres cartes */
+.pg .bento-card > div > .lucide-box:first-child { margin-bottom: var(--sp-20); }
 .pg .pain-quote { font-weight: 500; position: relative; margin-top: var(--sp-8); padding: var(--sp-20) 0 0 var(--sp-24); border-left: 2px solid var(--accent); font-size: var(--fs-26); line-height: 1.25; color: var(--text); }
 .pg .bento-tall .pain-quote { font-size: clamp(26px, 2.6vw, 34px); padding-top: var(--sp-4); }
 
@@ -559,6 +561,7 @@
 .pg .pricer-label { font-size: var(--fs-11); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-highlight); }
 .pg .pricer-delay { display: inline-flex; align-items: center; gap: var(--sp-8); padding: var(--sp-6) var(--sp-12); border-radius: var(--r-full); border: 1px solid var(--border-strong); font-size: var(--fs-13); color: var(--text-2); }
 .pg .pricer-title { font-size: var(--fs-h3-lg); letter-spacing: -.035em; max-width: 18em; text-wrap: balance; }
+.pg .pricer-price { display: flex; flex-direction: column; gap: var(--sp-8); }
 .pg .pricer-amount { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-8) var(--sp-12); color: var(--text); }
 .pg .pricer-amount b { font-weight: 600; font-size: clamp(56px, 7.5vw, 104px); line-height: .9; letter-spacing: -.03em; color: var(--text); }
 .pg .pricer-amount em { font-style: normal; font-size: var(--fs-18); font-weight: 600; color: var(--text-2); }
@@ -857,16 +860,16 @@
 @media (max-width: 640px) { .pg .hero-viz { display: none; } }
 
 /* ---------- Carte Crédit d'Impôt Innovation (templates/_cii.html, France seulement) ---------- */
-.cii-card { position: relative; overflow: hidden; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--sp-32); margin-top: var(--sp-48); padding: var(--sp-32) var(--sp-40); border-radius: var(--r-xl); border: 1px solid var(--border); background: var(--card-bg); box-shadow: var(--card-edge); }
-.cii-card::after { content: ""; position: absolute; right: -140px; top: 50%; width: 380px; height: 380px; transform: translateY(-50%); border-radius: 50%; background: radial-gradient(closest-side, rgb(from var(--highlight) r g b / .12), transparent); pointer-events: none; }
+.cii-card { position: relative; overflow: hidden; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--sp-32); margin-top: var(--sp-48); padding: var(--sp-32) var(--sp-40); border-radius: var(--r-xl); border: 1px solid color-mix(in srgb, var(--highlight) 45%, transparent); background: linear-gradient(100deg, color-mix(in srgb, var(--highlight) 10%, transparent), transparent 55%), var(--card-bg); box-shadow: var(--card-edge), 0 0 0 4px color-mix(in srgb, var(--highlight) 6%, transparent), 0 20px 60px rgb(from var(--highlight) r g b / .12); }
+.cii-card::after { content: ""; position: absolute; right: -140px; top: 50%; width: 380px; height: 380px; transform: translateY(-50%); border-radius: 50%; background: radial-gradient(closest-side, rgb(from var(--highlight) r g b / .28), transparent); pointer-events: none; }
 .cii-logo { width: 112px; height: 112px; flex: none; }
-.cii-body { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-8); max-width: 560px; }
+.cii-body { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-8); max-width: 620px; }
 .cii-body .eyebrow { margin: 0; }
-.cii-body h3 { font-size: var(--fs-22); margin: 0; }
+.cii-body h3 { font-size: var(--fs-26); letter-spacing: -.02em; text-wrap: balance; margin: 0; }
 .cii-body p { color: var(--text-2); margin: 0 0 var(--sp-4); }
-.cii-stat { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-end; text-align: right; margin: 0; padding-left: var(--sp-32); border-left: 1px solid var(--border); }
-.cii-stat strong { font-size: 56px; line-height: 1; font-weight: 600; letter-spacing: -.03em; color: var(--text); }
-.cii-stat span { max-width: 150px; margin-top: var(--sp-8); font-size: var(--fs-13); color: var(--text-3); }
+.cii-stat { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-end; text-align: right; margin: 0; padding-left: var(--sp-32); border-left: 1px solid color-mix(in srgb, var(--highlight) 30%, transparent); }
+.cii-stat strong { font-size: 72px; line-height: 1; font-weight: 600; letter-spacing: -.04em; color: var(--text-highlight); }
+.cii-stat span { max-width: 160px; margin-top: var(--sp-8); font-size: var(--fs-14); color: var(--text-2); }
 @media (max-width: 860px) {
   .cii-card { grid-template-columns: auto 1fr; }
   .cii-stat { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: var(--sp-12); text-align: left; padding: var(--sp-20) 0 0; border-left: 0; border-top: 1px solid var(--border); }

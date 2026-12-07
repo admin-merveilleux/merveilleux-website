@@ -25,7 +25,7 @@
   "s3.a_t": "Créer un logiciel",
   "s3.span_3": "Améliorer un produit existant",
   "s3.p_3": "Pour les entreprises dont le produit est déjà en ligne, même si vous l’avez construit vous-même. Plus de ventes, une meilleure adoption, des nouveautés livrées plus vite. Avec votre équipe technique, ou à sa place si vous n’en avez pas.",
-  "s3.p_4": "Audit d’un parcours 990 € HT",
+  "s3.p_4": "Audit d’un parcours dès 990 € HT",
   "s3.a_t_2": "Améliorer un produit",
   "s3.p_5": "On est aussi à <a href=\"/agence-lyon\">Lyon</a>. Voir <a href=\"/realisations\">nos réalisations</a> et <a href=\"/tarifs\">nos tarifs</a>.",
   "nous-rencontrer.figcaption": "À fournir : photo d’une salle Mitwit à Paris<code>assets/salle-paris.webp</code>",
@@ -47,7 +47,7 @@
   "faq.summary_3": "Combien coûte un logiciel sur mesure à Paris ?",
   "faq.p_t": "Pas de tarif parisien, les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un ",
   "faq.strong": "logiciel métier dès 3 900 € HT",
-  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
   "faq.a_t": "Voir tous les tarifs",
   "faq.summary_4": "Pourquoi le premier appel se fait-il avec Célestin, qui est à Lyon ?",
   "faq.p_3": "Célestin mène tous les premiers appels, en visio. Il comprend votre activité et vérifie avec vous ce qui vous rapportera le plus. Si on peut vous aider, le second appel se fait avec Jessy. Il vous suit ensuite à Paris, pour les ateliers et la conception.",
@@ -128,7 +128,7 @@
               "name": "Combien coûte un logiciel sur mesure à Paris ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pas de tarif parisien, les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+                "text": "Pas de tarif parisien, les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
               }
             },
             {

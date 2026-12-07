@@ -1,6 +1,6 @@
 {
   "meta.title": "SaaS UX redesign agency, step by step with no downtime | merveilleUX",
-  "meta.description": "A UX redesign of your SaaS, one journey at a time, with your tech team or in its place, with no downtime. At Geolid, the redesigned module became a selling point. Single-journey audit for €990 excl. VAT.",
+  "meta.description": "A UX redesign of your SaaS, one journey at a time, with your tech team or in its place, with no downtime. At Geolid, the redesigned module became a selling point. Single-journey audit from €990 excl. VAT.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>UX redesign</span>",
   "s1.span": "Improve a product · UX redesign",
@@ -8,7 +8,7 @@
   "s1.p": "Your product runs and your customers use it. But its interface hasn’t kept up with your ambitions. We rework its UX, meaning how your customers use it, one journey at a time. Alongside your tech team, or in its place if you don’t have one. Your product stays live the whole time.",
   "s1.a_t": "Book my 30 minutes",
   "s1.a": "See pricing",
-  "s1.li": "Single-journey audit €990 excl. VAT",
+  "s1.li": "Single-journey audit from €990 excl. VAT",
   "s1.li_2": "Quote within 48 h",
   "s1.li_3": "First deliveries within 5 days",
   "s1.li_4": "No downtime",
@@ -35,11 +35,11 @@
   "s2.p_3": "“It’s complicated”, “I can’t find it”. Your support team answers questions the interface could solve.",
   "s3.span": "<b>02</b> · Our approach",
   "s3.h2": "Not just a new skin. We aim for real use.",
-  "s3.p": "A redesign that only “looks nice” doesn’t change the numbers. First, we look at how your customers really use the product. Then we choose the journeys that matter with you, like activation, regular use or upgrades. We rework them one by one, with a metric for each.",
+  "s3.p": "A redesign that only “looks better” doesn’t move the numbers. We start with research. Interviews with your users, usage data, support tickets. Then we map your journeys, screen by screen, to see where things get stuck. We pick the ones that matter with you, such as activation, regular use or upgrades. We rework them one by one, each with its own metric.",
   "s3.h3": "What we do first",
-  "s3.li": "An audit of key journeys, with your usage data and your users",
+  "s3.li": "A map of your key journeys (user flows), built from your usage data and your users",
   "s3.li_2": "The journey that weighs most on activation or support",
-  "s3.li_3": "Screens ready for your developers to build, or built by us",
+  "s3.li_3": "Prototyped Figma designs, tested with your users, then ready to build",
   "s3.h3_2": "What we leave aside",
   "s3.li_4": "Rarely used screens",
   "s3.li_5": "A full rebrand before the journeys are fixed",
@@ -48,8 +48,8 @@
   "s4.h2": "A step-by-step redesign, without stopping the product.",
   "s4.strong": "30-min call",
   "s4.span_2": "We look at your product",
-  "s4.strong_2": "Single-journey audit",
-  "s4.span_3": "€990 excl. VAT, known upfront",
+  "s4.strong_2": "Audit & mapping",
+  "s4.span_3": "From €990 excl. VAT, known upfront",
   "s4.strong_3": "First deliveries",
   "s4.span_4": "Within 5 days",
   "s4.strong_4": "Release",
@@ -83,7 +83,7 @@
   "s6.p": "An audit of one key journey lets you judge our work on something real. After that, most redesigns move forward with the Product Partners subscription. Each request is estimated in credits and approved before it starts, from your client portal. You can stop whenever you want.",
   "s6.a_t": "See all pricing",
   "s6.a": "Key journey audit",
-  "s6.strong": "€990 excl. VAT",
+  "s6.strong": "from €990 excl. VAT",
   "s6.span_2": "One-off set-price project",
   "s6.strong_2": "€2,500 to €8,000 excl. VAT",
   "s6.span_3": "Product Partners subscription <em class=\"price-tag\">Most common here</em>",
@@ -92,14 +92,14 @@
   "faq.h2": "What people often ask us.",
   "faq.a_t": "All questions",
   "faq.summary": "How much does a UX redesign cost?",
-  "faq.p_t": "You can start with an audit of one key journey, for €990 excl. VAT. We review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. Redesigning a specific module is a set-price project, most between €2,500 and €8,000 excl. VAT. To rework the product journey after journey, the Product Partners subscription starts at €1,900 excl. VAT per month.",
+  "faq.p_t": "You can start with an audit of one key journey, from €990 excl. VAT. We review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. Redesigning a specific module is a set-price project, most between €2,500 and €8,000 excl. VAT. To rework the product journey after journey, the Product Partners subscription starts at €1,900 excl. VAT per month.",
   "faq.a_t_2": "See pricing",
   "faq.summary_2": "Why not one big redesign all at once?",
   "faq.p": "Because we’ve done it before, and it went badly. We delivered a complete redesign in one block. The tech team had to keep the product running at the same time, and building it took far too long. Since then, we deliver one journey at a time. Each part is built and released before we move on to the next. You see the effects within the first few weeks.",
   "faq.summary_3": "How long does a redesign take?",
   "faq.p_2": "You get first deliveries within 5 days of approving the quote. Then we move journey by journey, at the pace your team can build them. No big-bang launch. Each reworked journey goes live as soon as it’s ready.",
   "faq.summary_4": "Do you work with our tech team?",
-  "faq.p_3": "Yes. Your developers stay in charge of the code. We hand them decisions and ready-to-build screens, in step with your sprints. If you don’t have a tech team, we build it ourselves.",
+  "faq.p_3": "Yes. Your developers keep control of the code. We hand them annotated Figma designs, with every screen state (empty, loading, error) and the Design System components. It’s all split to fit your sprints. If you have no tech team, we build it ourselves.",
   "faq.summary_5": "My product was built with Lovable, Claude or Supabase. Can you take it over?",
   "faq.p_4": "Yes. We look at what holds up, then most often rebuild on a solid base, connected to your existing data. Your users keep their accounts and history, with no downtime. After that, we can host and maintain it.",
   "faq.summary_6": "With AI, can’t our team redo the interface on its own?",
@@ -140,7 +140,7 @@
           "name": "How much does a UX redesign cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can start with an audit of one key journey, for €990 excl. VAT. We review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. Redesigning a specific module is a set-price project, most between €2,500 and €8,000 excl. VAT. To rework the product journey after journey, the Product Partners subscription starts at €1,900 excl. VAT per month."
+            "text": "You can start with an audit of one key journey, from €990 excl. VAT. We review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. Redesigning a specific module is a set-price project, most between €2,500 and €8,000 excl. VAT. To rework the product journey after journey, the Product Partners subscription starts at €1,900 excl. VAT per month."
           }
         },
         {
@@ -164,7 +164,7 @@
           "name": "Do you work with our tech team?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Your developers stay in charge of the code. We hand them decisions and ready-to-build screens, in step with your sprints. If you don’t have a tech team, we build it ourselves."
+            "text": "Yes. Your developers keep control of the code. We hand them annotated Figma designs, with every screen state (empty, loading, error) and the Design System components. It’s all split to fit your sprints. If you have no tech team, we build it ourselves."
           }
         },
         {
