@@ -18,7 +18,7 @@
   "creer.p": "Did you build your product yourself and it’s reaching its limits? These tiers also cover rebuilding it on a solid base. You keep your data.",
   "creer.div@aria-label": "Choose a tier",
   "creer-t0.span": "A clickable prototype",
-  "creer-t0.span_2": "€1,500",
+  "creer-t0.span_2": "€1,500<sup>**</sup>",
   "creer-t1.span": "Business software that fits the way you work",
   "creer-t1.span_2": "€3,900<sup>**</sup>",
   "creer-t2.span": "The first version of your app, live",
