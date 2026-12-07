@@ -26,13 +26,15 @@
     addEventListener('scroll', update, { passive: true }); addEventListener('resize', update); update();
   }
 
-  // Avant / Après
-  const ba = document.querySelector('.ba');
-  const range = ba?.querySelector('.ba-range');
-  if (range) {
+  // Avant / Après (une version par onglet : tableur pour « J'ai une idée », produit pour « J'ai déjà un produit »)
+  document.querySelectorAll('.ba').forEach(ba => {
+    const range = ba.querySelector('.ba-range');
+    if (!range) return;
     const set = () => ba.style.setProperty('--pos', range.value + '%');
     range.addEventListener('input', set); set();
-  }
+  });
+  const variants = [...document.querySelectorAll('.ba-variant')];
+  const showVariant = path => variants.forEach(v => { v.hidden = v.dataset.path !== path; });
 
   // Onglets « Où en êtes-vous ? »
   const tabs = [...document.querySelectorAll('.paths-tabs [role="tab"]')];
@@ -40,6 +42,7 @@
     const on = t === tab;
     t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
     document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    if (on) showVariant(t.id === 't-produit' ? 'ameliorer' : 'creer');
   });
   // Rubrique visitée pendant la visite (voir pages.js) : on ouvre « J'ai déjà un produit » si c'est elle.
   const PATH = 'mx-path';
