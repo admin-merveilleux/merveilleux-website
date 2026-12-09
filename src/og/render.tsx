@@ -22,12 +22,13 @@ export const ogFonts = [
 
 const DOMAIN = 'merveilleux.design'
 
+// Le logo officiel du site (public/home/assets/logo.svg, 325 × 41).
+const LOGO = `data:image/svg+xml;base64,${readFileSync(path.join(process.cwd(), 'public/home/assets/logo.svg')).toString('base64')}`
+
 function Logo({ size = 30 }: { size?: number }) {
-  return (
-    <div style={{ display: 'flex', fontFamily: SANS, fontWeight: 700, fontSize: size, letterSpacing: '-0.03em', color: C.text }}>
-      merveille<span style={{ color: C.lime }}>UX</span>
-    </div>
-  )
+  const h = Math.round(size * 1.05)
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src={LOGO} alt="merveilleUX" width={Math.round((h * 325) / 41)} height={h} />
 }
 
 function Glow({ color, x, y, d, o }: { color: string; x: number; y: number; d: number; o: number }) {
