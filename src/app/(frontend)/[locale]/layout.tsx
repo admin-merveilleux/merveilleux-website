@@ -1,4 +1,5 @@
 import React from 'react'
+import Script from 'next/script'
 import { notFound } from 'next/navigation'
 import { fontClasses } from '@/components/site/fonts'
 import '../blog.css'
@@ -32,6 +33,7 @@ export default async function BlogLayout({ children, params }: { children: React
         ))}
       </head>
       <body>
+        <Script src="/home/js/consent.js" strategy="beforeInteractive" />
         <SiteNav market={market} />
         <main>{children}</main>
         <SiteFooter market={market} />

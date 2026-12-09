@@ -79,7 +79,7 @@
   const TEXT = {
     fr: {
       title: 'Votre vie privée',
-      body: 'Avec votre accord, nous mesurons l’audience du site avec Umami, hébergé par nos soins, et nous retenons la rubrique qui vous intéresse (créer ou améliorer) pour ouvrir le bon onglet à votre prochaine visite. Rien n’est activé avant votre choix.',
+      body: 'Avec votre accord, nous mesurons l’audience du site avec un outil hébergé chez nous, sans transmission à un tiers, et nous retenons la rubrique qui vous intéresse (créer ou améliorer) pour ouvrir le bon onglet à votre prochaine visite. Rien n’est activé avant votre choix.',
       more: 'En savoir plus',
       deny: 'Refuser',
       accept: 'Accepter',
@@ -87,7 +87,7 @@
     },
     en: {
       title: 'Your privacy',
-      body: 'With your consent, we measure site audience with Umami, hosted by us, and remember the section you care about (build or improve) to open the right tab on your next visit. Nothing is enabled before you choose.',
+      body: 'With your consent, we measure site audience with a tool hosted by us, with no third party involved, and remember the section you care about (build or improve) to open the right tab on your next visit. Nothing is enabled before you choose.',
       more: 'Learn more',
       deny: 'Decline',
       accept: 'Accept',
