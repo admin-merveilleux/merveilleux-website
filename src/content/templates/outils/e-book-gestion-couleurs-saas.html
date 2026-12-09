@@ -11,7 +11,24 @@
             <li><span>{{s1.span_3}}</span></li>
             <li><span>{{s1.span_4}}</span></li>
           </ul>
-          <a href="/contact" class="btn btn--primary">{{s1.a_t}} <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <form id="ebook-form" class="ebook-form contact-form-box" novalidate>
+            <p class="form-label">{{form.title}}</p>
+            <div class="input-row">
+              <input type="text" name="name" class="text-input" placeholder="{{form.name@placeholder}}" aria-label="{{form.name@aria-label}}" autocomplete="name" required />
+              <input type="email" name="email" class="text-input" placeholder="{{form.email@placeholder}}" aria-label="{{form.email@aria-label}}" autocomplete="email" required />
+            </div>
+            <input type="text" name="company" class="text-input" placeholder="{{form.company@placeholder}}" aria-label="{{form.company@aria-label}}" autocomplete="organization" />
+            <label class="ebook-consent"><input type="checkbox" name="recontact" /> <span>{{form.recontact}}</span></label>
+            <div class="hp" aria-hidden="true"><label>{{form.hp}} <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+            <p class="contact-error" data-ebook-error role="alert" hidden>{{form.error}}</p>
+            <button type="submit" class="btn btn--primary contact-submit">{{s1.a_t}} <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <p class="form-privacy">{{form.privacy}}</p>
+          </form>
+          <div class="ebook-done contact-form-box" data-ebook-done hidden>
+            <p class="form-label">{{done.title}}</p>
+            <p>{{done.p}}</p>
+            <a class="btn btn--primary" data-ebook-link href="/downloads/e-book-color-system-merveilleux.pdf" target="_blank" rel="noopener">{{done.a}}</a>
+          </div>
         </div>
         <div><img src="/home/assets/ebook-couleurs.png" alt="{{s1.img@alt}}" style="max-width:100%; border-radius:8px;" /></div>
       </div>

@@ -451,6 +451,8 @@
 .pg .input-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-10); }
 .pg .contact-submit { width: 100%; height: 52px; margin-top: var(--sp-8); font-size: var(--fs-15); }
 .pg .contact-note { margin-top: var(--sp-12); text-align: center; font-size: var(--fs-13); color: var(--text-3); }
+.pg .form-privacy { margin-top: var(--sp-8); text-align: center; font-size: var(--fs-12); line-height: 1.5; color: var(--text-3); }
+.pg .form-privacy a { color: inherit; text-decoration: underline; }
 .pg .slot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-8); }
 .pg .slot { padding: var(--sp-14); border-radius: var(--r-md); border: 1px solid var(--border-strong); font-size: var(--fs-14); font-weight: 500; color: var(--text); transition: border-color var(--dur-fast), background var(--dur-fast), color var(--dur-fast); }
 .pg .slot:hover { border-color: var(--text-highlight); color: var(--text-highlight); background: color-mix(in srgb, var(--highlight) 8%, transparent); }
@@ -879,3 +881,14 @@
   .cii-card { grid-template-columns: 1fr; padding: var(--sp-24); gap: var(--sp-20); }
   .cii-logo { width: 80px; height: 80px; }
 }
+
+/* E-book : formulaire dans le hero */
+.pg .ebook-form, .pg .ebook-done { position: static; margin-top: var(--sp-24); padding: var(--sp-24); }
+.pg .ebook-form .text-input { margin-bottom: var(--sp-10); }
+.pg .ebook-form .input-row .text-input { margin-bottom: 0; }
+.pg .ebook-form .input-row { margin-bottom: var(--sp-10); }
+.pg .ebook-consent { display: flex; gap: var(--sp-10); align-items: flex-start; margin: var(--sp-6) 0 var(--sp-16); font-size: var(--fs-14); color: var(--text-2); cursor: pointer; }
+.pg .ebook-consent input { margin-top: 3px; flex: none; }
+.pg .ebook-done p { margin-bottom: var(--sp-16); color: var(--text-2); }
+
+.pg .ebook-form[hidden], .pg .ebook-done[hidden] { display: none; }

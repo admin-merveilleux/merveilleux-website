@@ -32,6 +32,7 @@
   "booking.recap@data": "{day} at {time}",
   "booking.change": "Change the slot",
   "booking.note": "Free · By video · No commitment",
+  "form.privacy": "merveilleUX uses your details only to arrange this call and follow up on it. To learn more and exercise your rights, see our <a href=\"/politique-de-confidentialite\">privacy policy</a>.",
   "form.name@placeholder": "First and last name *",
   "form.name@aria-label": "First and last name",
   "form.email@placeholder": "Email *",
