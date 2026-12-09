@@ -39,7 +39,7 @@ Attendu : `301` puis `location: https://www.merveilleux.design/agence`.
 | `UPLOAD_DIR` | dossier des médias Payload sur le serveur |
 
 - [ ] **J** — Connexion Google à l'admin : ajouter l'adresse de production dans les URL de redirection autorisées.
-- [ ] **J** — Umami (statistiques sans cookies) branché sur le domaine de production.
+- [ ] **J** — Umami branché sur le domaine de production (chargé seulement après accord dans le bandeau cookies).
 - [ ] **J** — Photos définitives.
 
 ## 3. Tests en production
@@ -48,6 +48,7 @@ Attendu : `301` puis `location: https://www.merveilleux.design/agence`.
 - [ ] **C** — Demander l'e-book : e-mails **P30** et **A20**, le lien du PDF fonctionne.
 - [ ] **C** — Faire la même chose sur une page anglaise (`/en/contact`).
 - [ ] **C** — Coller quelques pages dans le [Post Inspector de LinkedIn](https://www.linkedin.com/post-inspector/) : image de partage, titre, description.
+- [ ] **C** — Bandeau cookies : refuser, puis vérifier qu'Umami ne se charge pas ; accepter, puis vérifier qu'il se charge et que les clics remontent.
 - [ ] **C** — Ouvrir une adresse inconnue (`/test-404`, `/en/test-404`) : page 404 personnalisée, statut 404.
 - [ ] **J** — Vérifier `https://www.merveilleux.design/robots.txt` et `/sitemap.xml` (environ 280 adresses).
 
@@ -59,7 +60,7 @@ Attendu : `301` puis `location: https://www.merveilleux.design/agence`.
 
 ## 5. Sortie de HubSpot (24 €/mois)
 
-Le nouveau site n'utilise plus HubSpot (réservation intégrée, pas de bandeau cookies, pas de formulaire HubSpot). Avant de résilier :
+Le nouveau site n'utilise plus HubSpot (réservation intégrée, bandeau cookies maison, pas de formulaire HubSpot). Avant de résilier :
 
 - [ ] **C** — Remplacer partout l'ancien lien de rendez-vous `engage.merveilleux.design/meetings/clebehot` par `https://www.merveilleux.design/contact` : signatures e-mail, LinkedIn, fiche Google, modèles de devis.
 - [ ] **C** — Exporter ce qu'il faut garder : contacts, deals, devis.
@@ -82,4 +83,5 @@ Le nouveau site n'utilise plus HubSpot (réservation intégrée, pas de bandeau 
 - Blog bilingue : 63 articles français et 60 anglais publiés, reliés entre eux ; liens internes des articles corrigés.
 - Images de partage générées pour chaque page (`/og/…`).
 - Page 404 en français et en anglais.
-- E-mails Resend (rendez-vous, e-book) et RGPD sans bandeau cookies.
+- E-mails Resend (rendez-vous, e-book).
+- RGPD : bandeau cookies maison (site et blog) ; Umami et le suivi des clics ne se chargent qu'après accord.
