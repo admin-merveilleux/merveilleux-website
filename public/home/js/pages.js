@@ -2,12 +2,11 @@
 (() => {
   /*
    * Rubrique qui intéresse le visiteur (« creer » ou « ameliorer »), pour ouvrir le bon onglet
-   * sur l'accueil et les tarifs. Gardée dans le navigateur le temps de la visite seulement
-   * (sessionStorage), jamais envoyée au serveur ni aux statistiques : pas de consentement à demander.
+   * sur l'accueil et les tarifs. Pendant la visite, elle reste dans le navigateur (sessionStorage) ;
+   * d'une visite à l'autre, seulement si le visiteur a accepté (voir consent.js).
    */
-  const PATH = 'mx-path';
-  const savePath = (v) => { try { sessionStorage.setItem(PATH, v); } catch {} };
-  const savedPath = () => { try { return sessionStorage.getItem(PATH); } catch { return null; } };
+  const savePath = (v) => window.mx?.path.save(v);
+  const savedPath = () => window.mx?.path.get() ?? null;
   const page = document.querySelector('main[data-page]')?.dataset.page || '';
   if (page.startsWith('creer-un-logiciel')) savePath('creer');
   if (page.startsWith('ameliorer-un-produit')) savePath('ameliorer');

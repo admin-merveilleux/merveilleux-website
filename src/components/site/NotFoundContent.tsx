@@ -5,7 +5,7 @@ import React from 'react'
  * (/en, /en-us, /en-ca → anglais), avant l'affichage, par le petit script en tête.
  * Version provisoire : à peaufiner (illustration, ton, liens).
  */
-const pick = `(function(){var en=/^\\/en(-[a-z]{2})?(\\/|$)/.test(location.pathname);document.documentElement.lang=en?'en':'fr';document.documentElement.dataset.nf=en?'en':'fr';if(en){var T='Page not found | merveilleUX',t=function(){if(document.title!==T)document.title=T};t();new MutationObserver(t).observe(document.head,{subtree:true,childList:true,characterData:true});}})();`
+const pick = `(function(){var en=/^\\/en(-[a-z]{2})?(\\/|$)/.test(location.pathname);document.documentElement.lang=en?'en':'fr';document.documentElement.dataset.nf=en?'en':'fr';var m=location.pathname.match(/^\\/(fr-be|fr-ch|fr-ca|en-us|en-ca)(\\/|$)/);if(m){var P='/'+m[1];document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.nf-'+(en?'en':'fr')+' a[data-p]').forEach(function(a){var h=a.getAttribute('href');a.setAttribute('href',en?h.replace(/^\\/en/,P):(h==='/'?P:P+h))})})}if(en){var T='Page not found | merveilleUX',t=function(){if(document.title!==T)document.title=T};t();new MutationObserver(t).observe(document.head,{subtree:true,childList:true,characterData:true});}})();`
 
 const css = `
 .nf{min-height:100vh;display:grid;place-items:center;padding:48px 24px;text-align:center}
@@ -27,7 +27,7 @@ function Block({ lang }: { lang: 'fr' | 'en' }) {
   const p = fr ? '' : '/en'
   return (
     <div className={`nf-in nf-${lang}`} lang={lang}>
-      <a className="nf-logo" href={fr ? '/' : '/en'}>
+      <a data-p className="nf-logo" href={fr ? '/' : '/en'}>
         <img src="/home/assets/logo.svg" alt="merveilleUX" width="190" height="24" />
       </a>
       <div className="nf-code" aria-hidden="true">
@@ -40,19 +40,19 @@ function Block({ lang }: { lang: 'fr' | 'en' }) {
           : 'The link may be old, or the address may contain a typo. No worries: everything else is still here.'}
       </p>
       <div className="nf-actions">
-        <a className="btn btn--glass" href={`${p}/contact`}>
+        <a data-p className="btn btn--glass" href={`${p}/contact`}>
           {fr ? 'Réserver mes 30 minutes' : 'Book my 30 minutes'}
         </a>
-        <a className="btn btn--primary" href={fr ? '/' : '/en'}>
+        <a data-p className="btn btn--primary" href={fr ? '/' : '/en'}>
           {fr ? 'Retour à l’accueil' : 'Back to home'}
         </a>
       </div>
       <nav className="nf-links" aria-label={fr ? 'Pages utiles' : 'Useful pages'}>
-        <a href={fr ? '/creer-un-logiciel' : '/en/build-software'}>{fr ? 'Créer un logiciel' : 'Build software'}</a>
-        <a href={fr ? '/ameliorer-un-produit' : '/en/improve-a-product'}>{fr ? 'Améliorer un produit' : 'Improve a product'}</a>
-        <a href={fr ? '/realisations' : '/en/work'}>{fr ? 'Réalisations' : 'Work'}</a>
-        <a href={fr ? '/tarifs' : '/en/pricing'}>{fr ? 'Tarifs' : 'Pricing'}</a>
-        <a href="/fr/blog">Blog</a>
+        <a data-p href={fr ? '/creer-un-logiciel' : '/en/build-software'}>{fr ? 'Créer un logiciel' : 'Build software'}</a>
+        <a data-p href={fr ? '/ameliorer-un-produit' : '/en/improve-a-product'}>{fr ? 'Améliorer un produit' : 'Improve a product'}</a>
+        <a data-p href={fr ? '/realisations' : '/en/work'}>{fr ? 'Réalisations' : 'Work'}</a>
+        <a data-p href={fr ? '/tarifs' : '/en/pricing'}>{fr ? 'Tarifs' : 'Pricing'}</a>
+        <a href={fr ? '/fr/blog' : '/en/blog'}>Blog</a>
       </nav>
     </div>
   )

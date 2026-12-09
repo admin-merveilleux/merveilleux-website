@@ -133,10 +133,10 @@ export default buildConfig({
       uploadsCollection: 'media',
       generateTitle: ({ doc }) => `${doc?.title} | Merveilleux Design`,
       generateDescription: ({ doc }) => doc?.meta?.description || '',
-      generateURL: ({ doc, collectionSlug }) => {
+      generateURL: ({ doc, collectionSlug, locale }) => {
         const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.merveilleux.design'
         if (collectionSlug === 'articles') {
-          return `${baseUrl}/fr/blog/article/${doc?.slug}`
+          return `${baseUrl}/${locale === 'en' ? 'en' : 'fr'}/blog/article/${doc?.slug}`
         }
         return `${baseUrl}/${doc?.slug || ''}`
       },

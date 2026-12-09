@@ -44,10 +44,9 @@
     document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
     if (on) showVariant(t.id === 't-produit' ? 'ameliorer' : 'creer');
   });
-  // Rubrique visitée pendant la visite (voir pages.js) : on ouvre « J'ai une idée de logiciel » si c'est elle.
-  const PATH = 'mx-path';
-  const savePath = (v) => { try { sessionStorage.setItem(PATH, v); } catch {} };
-  let saved; try { saved = sessionStorage.getItem(PATH); } catch {}
+  // Rubrique qui intéresse le visiteur (voir pages.js et consent.js) : on ouvre « J'ai une idée de logiciel » si c'est elle.
+  const savePath = (v) => window.mx?.path.save(v);
+  const saved = window.mx?.path.get() ?? null;
   const idee = tabs.find(t => t.id === 't-idee');
   if (saved === 'creer' && idee) select(idee);
   tabs.forEach((t, i) => {

@@ -1,4 +1,5 @@
 import React from 'react'
+import Script from 'next/script'
 import { fontClasses } from './fonts'
 import { siteStyles } from './SiteChrome'
 
@@ -13,7 +14,11 @@ export function SiteDocument({ lang, children }: { lang: string; children: React
           <link key={s} rel="stylesheet" href={`/home/css/${s}.css`} />
         ))}
       </head>
-      <body>{children}</body>
+      <body>
+        {/* Consentement et statistiques : chargé avant les scripts des pages, qui lisent window.mx. */}
+        <Script src="/home/js/consent.js" strategy="beforeInteractive" />
+        {children}
+      </body>
     </html>
   )
 }

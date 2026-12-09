@@ -22,11 +22,22 @@ const OLD_SITE = {
   '/mentions-legales': '/mentions-legales',
   '/outils/e-book-gestion-couleurs-saas': '/outils/e-book-gestion-couleurs-saas',
 }
+// Anciennes adresses anglaises non couvertes par la liste plus bas (citées dans des articles du blog).
+const OLD_SITE_EN = {
+  '/en/services': '/en/improve-a-product',
+  '/services/en/ux-audit': '/en/improve-a-product/ux-audit',
+  '/en/services/partners': '/en/pricing',
+  '/en/tools': '/en/resources/saas-color-ebook',
+  '/en/tools/consultation/:path*': '/en/contact',
+}
 function oldSiteRedirects() {
-  return Object.entries(OLD_SITE).flatMap(([from, to]) => [
-    ...(from === to ? [] : [{ source: from, destination: to, permanent: true }]),
-    { source: '/fr' + from, destination: to, permanent: true },
-  ])
+  return [
+    ...Object.entries(OLD_SITE).flatMap(([from, to]) => [
+      ...(from === to ? [] : [{ source: from, destination: to, permanent: true }]),
+      { source: '/fr' + from, destination: to, permanent: true },
+    ]),
+    ...Object.entries(OLD_SITE_EN).map(([source, destination]) => ({ source, destination, permanent: true })),
+  ]
 }
 
 const nextConfig = {
@@ -54,6 +65,7 @@ const nextConfig = {
   // Redirect old URLs for SEO preservation
   async redirects() {
     return [
+      { source: '/blog', destination: '/fr/blog', permanent: true },
       {
         source: '/audit',
         destination: '/ameliorer-un-produit/audit-ux',

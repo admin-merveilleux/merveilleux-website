@@ -34,26 +34,39 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  // Blog : la liste et les articles publiés, dans chaque langue.
+  // Blog : les deux listes et les articles publiés dans chaque langue, reliés entre eux (hreflang).
+  const blog = { fr: `${SITE_URL}/fr/blog`, en: `${SITE_URL}/en/blog`, 'x-default': `${SITE_URL}/en/blog` }
+  for (const l of ['fr', 'en'] as const) pages.push({ url: blog[l], changeFrequency: 'weekly', priority: 0.7, alternates: { languages: blog } })
   try {
     const payload = await getPayload({ config })
-    for (const locale of ['fr', 'en'] as const) {
-      pages.push({ url: `${SITE_URL}/${locale}/blog`, changeFrequency: 'weekly', priority: 0.7 })
+    const byLocale = async (locale: 'fr' | 'en') => {
       const { docs } = await payload.find({
         collection: 'articles',
         locale,
+        fallbackLocale: false,
         where: { _status: { equals: 'published' } },
         limit: 1000,
         depth: 0,
         select: { slug: true, updatedAt: true },
-      })
-      for (const a of docs as { slug?: string; updatedAt?: string }[]) {
-        if (!a.slug) continue
+      } as any)
+      return new Map((docs as { id: number; slug?: string; updatedAt?: string }[]).filter((a) => a.slug).map((a) => [a.id, a]))
+    }
+    const found = { fr: await byLocale('fr'), en: await byLocale('en') }
+    const url = (l: 'fr' | 'en', slug: string) => `${SITE_URL}/${l}/blog/article/${encodeURIComponent(slug)}`
+    for (const l of ['fr', 'en'] as const) {
+      for (const [id, a] of found[l]) {
+        const languages: Record<string, string> = {}
+        for (const o of ['fr', 'en'] as const) {
+          const d = found[o].get(id)
+          if (d?.slug) languages[o] = url(o, d.slug)
+        }
+        languages['x-default'] = languages.en ?? url(l, a.slug!)
         pages.push({
-          url: `${SITE_URL}/${locale}/blog/article/${encodeURIComponent(a.slug)}`,
+          url: url(l, a.slug!),
           lastModified: a.updatedAt ? new Date(a.updatedAt) : undefined,
           changeFrequency: 'yearly',
-          priority: 0.6,
+          priority: l === 'fr' ? 0.6 : 0.5,
+          ...(Object.keys(languages).length > 2 ? { alternates: { languages } } : {}),
         })
       }
     }
