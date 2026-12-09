@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, languages: { fr: `${SITE_URL}/fr/blog`, en: `${SITE_URL}/en/blog`, 'x-default': `${SITE_URL}/en/blog` } },
     ...shareMetadata({ title, description, url, market, image: ogImageUrl(market, 'blog') }),
   }
 }
