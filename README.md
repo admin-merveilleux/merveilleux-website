@@ -70,6 +70,10 @@ Pour conserver l'intégralité du trafic organique et du référencement histori
 
 ---
 
+## 🚦 Mise en ligne
+
+Checklist de la bascule (redirection sans www, variables de production, tests, Search Console, sortie de HubSpot) : [docs/mise-en-ligne.md](docs/mise-en-ligne.md).
+
 ## ✉️ E-mails
 
 Rendez-vous et e-book : templates Resend, variables d'environnement et décisions (dont l'absence d'e-mails prospect en anglais) dans [docs/emails.md](docs/emails.md).
