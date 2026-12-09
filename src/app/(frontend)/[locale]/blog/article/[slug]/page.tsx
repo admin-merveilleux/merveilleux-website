@@ -59,10 +59,18 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     // Image de l'article si elle existe (champ SEO de Payload), sinon l'image de partage par défaut (A).
     const image = own ? (own.startsWith('/') ? SITE_URL + own : own) : ogImageUrl(market)
     const url = `${SITE_URL}/${currentLocale}/blog/article/${encodeURIComponent(slug)}`
+    // Même article dans l'autre langue (un seul article Payload, plusieurs versions) : balises hreflang réciproques.
+    const urls: Record<string, string> = { [currentLocale]: url }
+    const other = currentLocale === 'en' ? 'fr' : 'en'
+    try {
+      const twin = (await payload.findByID({ collection: 'articles', id: a.id, locale: other, depth: 0 })) as any
+      if (twin?.slug && twin._status === 'published') urls[other] = `${SITE_URL}/${other}/blog/article/${encodeURIComponent(twin.slug)}`
+    } catch {}
+    const languages = Object.keys(urls).length > 1 ? { ...urls, 'x-default': urls.en } : undefined
     return {
       title,
       description,
-      alternates: { canonical: url },
+      alternates: { canonical: url, ...(languages ? { languages } : {}) },
       ...shareMetadata({ title, description: description ?? '', url, market, image, type: 'article' }),
     }
   } catch {
