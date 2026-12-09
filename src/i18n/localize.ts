@@ -56,7 +56,10 @@ function localizeTax(s: string, market: MarketId) {
   if ((lang === 'fr' && tax === 'HT') || (lang === 'en' && tax === 'excl. VAT')) return s
   s = s.replace(from, tax)
   // Mention vide : on nettoie les espaces restants (« 1 700 $ / month », « to get started »).
-  return s.replace(/[  ]{2,}/g, ' ').replace(/(^|>)[  ]+/g, '$1').replace(/[  ]+([.,)])/g, '$1')
+  return s.replace(/[  ]{2,}/g, ' ').replace(/(^|>)[  ]+/g, '$1')
+    // « <strong>$4,500 </strong> » : l'espace restante sort de la balise fermante.
+    .replace(/[  ]+(<\/[a-z]+>)/g, '$1')
+    .replace(/[  ]+([.,)])/g, '$1')
 }
 
 /** Retire les phrases qui parlent du CII, et le renvoi ** qui pointe vers elles. */
