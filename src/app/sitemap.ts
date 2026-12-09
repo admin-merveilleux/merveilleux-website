@@ -1,3 +1,4 @@
+import { AUTHOR_PROFILES, authorPath } from '@/lib/author-profiles'
 import type { MetadataRoute } from 'next'
 import { getPayload } from 'payload'
 import config from '@payload-config'
@@ -37,6 +38,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Blog : les deux listes et les articles publiés dans chaque langue, reliés entre eux (hreflang).
   const blog = { fr: `${SITE_URL}/fr/blog`, en: `${SITE_URL}/en/blog`, 'x-default': `${SITE_URL}/en/blog` }
   for (const l of ['fr', 'en'] as const) pages.push({ url: blog[l], changeFrequency: 'weekly', priority: 0.7, alternates: { languages: blog } })
+  // Pages auteur, reliées entre FR et EN.
+  for (const profile of AUTHOR_PROFILES) {
+    const languages = {
+      fr: SITE_URL + authorPath('fr', profile.slug),
+      en: SITE_URL + authorPath('en', profile.slug),
+      'x-default': SITE_URL + authorPath('en', profile.slug),
+    }
+    for (const l of ['fr', 'en'] as const) pages.push({ url: languages[l], changeFrequency: 'monthly', priority: 0.5, alternates: { languages } })
+  }
   try {
     const payload = await getPayload({ config })
     const byLocale = async (locale: 'fr' | 'en') => {

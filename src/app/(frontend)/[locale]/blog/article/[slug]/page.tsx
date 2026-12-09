@@ -8,6 +8,8 @@ import { getMediaUrl } from '@/utilities/getMediaUrl'
 import type { Metadata } from 'next'
 import { SITE_URL } from '@/i18n/markets'
 import { ogImageUrl, shareMetadata } from '@/i18n/copy'
+import { AUTHOR_AVATARS, AUTHOR_COLORS, authorName as displayName, authorRole as displayRole } from '@/lib/authors'
+import { authorPath, profileByName } from '@/lib/author-profiles'
 
 export const revalidate = 60
 
@@ -41,6 +43,16 @@ const decodeSlug = (raw: string) => {
     return raw
   }
 }
+
+/** Lien vers la page auteur quand elle existe, sinon simple conteneur. */
+const Wrap = ({ href, children }: { href: string | null; children: React.ReactNode }) =>
+  href ? (
+    <Link href={href} className="author-byline-link" tabIndex={-1} aria-hidden="true">
+      {children}
+    </Link>
+  ) : (
+    <>{children}</>
+  )
 
 const articleUrl = (locale: 'fr' | 'en', slug: string) => `${SITE_URL}/${locale}/blog/article/${encodeURIComponent(slug)}`
 
@@ -125,10 +137,14 @@ export default async function ArticleDetailPage({
     : 'UX Design'
 
   const author = typeof article.author === 'object' && article.author ? article.author : null
-  const authorName = author?.name || 'Jessy Nankou'
   const en = currentLocale === 'en'
-  // Le rôle n'est saisi qu'une fois (en français) dans Payload : traduit ici pour le blog anglais.
-  const authorRole = (author?.role || 'Lead Product Designer').replace(/^Co-fondateur/, en ? 'Co-founder' : 'Co-fondateur')
+  const authorKey = author?.name || 'Jessy Nankou'
+  // Nom et rôle saisis en français dans Payload : sans accents et traduits pour le blog anglais.
+  const authorName = displayName(authorKey, en)
+  const profile = profileByName(authorKey)
+  // Rôle : celui du site (page auteur) quand l'auteur a un profil, sinon celui saisi dans Payload.
+  const authorRole = profile ? profile[currentLocale].role : displayRole(author?.role || 'Associé', en)
+  const authorHref = profile ? authorPath(currentLocale, profile.slug) : null
 
   const dateStr = article.publishDate
     ? new Date(article.publishDate).toLocaleDateString(currentLocale === 'en' ? 'en-GB' : 'fr-FR', {
@@ -137,6 +153,61 @@ export default async function ArticleDetailPage({
         day: 'numeric',
       })
     : null
+
+  // Données structurées (E-E-A-T) : article, auteur, éditeur et fil d'Ariane.
+  // dateModified = date de publication : updatedAt de Payload bouge à chaque import ou réenregistrement,
+  // il ne dit pas si le contenu a vraiment été revu.
+  const url = articleUrl(currentLocale, slug)
+  const abs = (u: string) => (u.startsWith('/') ? SITE_URL + u : u)
+  const avatarSrc =
+    typeof author?.avatar === 'object' && author.avatar?.url ? getMediaUrl(author.avatar.url) : AUTHOR_AVATARS[authorKey]
+  const authorAvatar = avatarSrc ? abs(avatarSrc) : undefined
+  const meta = (article as any).meta
+  const description = meta?.description || (article.intro ? String(article.intro).slice(0, 300) : undefined)
+  const image = coverUrl ? abs(coverUrl) : ogImageUrl(en ? 'en' : 'fr-FR')
+  const person = {
+    '@type': 'Person',
+    name: authorName,
+    jobTitle: authorRole,
+    url: authorHref ? SITE_URL + authorHref : `${SITE_URL}${en ? '/en/studio' : '/agence'}`,
+    ...(profile ? { '@id': `${SITE_URL}${authorPath('fr', profile.slug)}#person` } : {}),
+    ...(authorAvatar ? { image: authorAvatar } : {}),
+    ...(author?.linkedinUrl ? { sameAs: [author.linkedinUrl] } : {}),
+    ...(author?.bio ? { description: author.bio } : {}),
+    worksFor: { '@id': `${SITE_URL}/#studio` },
+  }
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': `${url}#article`,
+      headline: article.title,
+      ...(description ? { description } : {}),
+      image,
+      url,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+      inLanguage: en ? 'en' : 'fr-FR',
+      articleSection: category,
+      ...(article.publishDate ? { datePublished: article.publishDate, dateModified: article.publishDate } : {}),
+      author: person,
+      publisher: {
+        '@type': 'Organization',
+        '@id': `${SITE_URL}/#studio`,
+        name: 'merveilleUX',
+        url: `${SITE_URL}/`,
+        logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.svg` },
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: en ? 'Home' : 'Accueil', item: `${SITE_URL}${en ? '/en' : '/'}` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/${currentLocale}/blog` },
+        { '@type': 'ListItem', position: 3, name: article.title, item: url },
+      ],
+    },
+  ]
 
   const funnelLabels: Record<string, string> = en
     ? { tofu: 'Discovery', mofu: 'Method', bofu: 'Decision' }
@@ -191,6 +262,13 @@ export default async function ArticleDetailPage({
 
   return (
     <article className="container article-container">
+      {jsonLd.map((data, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}
+        />
+      ))}
       {/* Breadcrumb */}
       <nav className="breadcrumb">
         <Link href={`/${currentLocale}/blog`}>
@@ -218,13 +296,33 @@ export default async function ArticleDetailPage({
         <h1 className="article-h1">{article.h1Tag || article.title}</h1>
 
         <div className="article-author-bar">
-          <div className="author-avatar">
-            {authorName.charAt(0)}
-          </div>
+          <Wrap href={authorHref}>
+            {avatarSrc ? (
+              <span className="author-photo" style={{ '--c': AUTHOR_COLORS[authorKey] ?? 'var(--highlight)' } as React.CSSProperties}>
+                <img src={avatarSrc} alt={authorName} width={52} height={52} />
+                <i className="presence" aria-hidden="true" />
+              </span>
+            ) : (
+              <div className="author-avatar">{authorName.charAt(0)}</div>
+            )}
+          </Wrap>
           <div>
-            <div className="author-info-name">{authorName}</div>
+            <div className="author-info-name">
+              {authorHref ? (
+                <Link href={authorHref} className="author-byline-link" rel="author">
+                  {authorName}
+                </Link>
+              ) : (
+                authorName
+              )}
+            </div>
             <div className="author-info-meta">
-              {authorRole} {dateStr && `• ${en ? 'Published on' : 'Publié le'} ${dateStr}`}
+              {authorRole}{' '}
+              {dateStr && (
+                <>
+                  • {en ? 'Published on' : 'Publié le'} <time dateTime={article.publishDate ?? undefined}>{dateStr}</time>
+                </>
+              )}
             </div>
           </div>
         </div>
