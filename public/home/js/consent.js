@@ -2,13 +2,16 @@
  * Consentement (RGPD) : statistiques Umami et mémoire de la rubrique qui intéresse le visiteur.
  * Chargé dans <head> avant les autres scripts : il expose window.mx (consent, path).
  *
- *   - Rien n'est chargé ni retenu durablement avant l'accord du visiteur.
+ *   - Sans accord : Umami compte seulement les visites et les pages vues, sans cookie ni stockage
+ *     (mesure d'audience exemptée de consentement par la CNIL). Opposition possible (data-mx-optout).
+ *   - Avec accord : en plus, les clics sur les appels à l'action et la mémoire de la rubrique.
  *   - « Refuser » aussi simple et visible qu'« Accepter ». Le choix est gardé 6 mois puis redemandé.
  *   - Le choix se modifie à tout moment depuis le lien « Cookies » du pied de page.
  */
 (() => {
   const CONSENT = 'mx-consent';
   const PATH = 'mx-path';
+  const OPTOUT = 'umami.disabled'; // lu par Umami lui-même : plus aucune mesure sur ce navigateur
   const MONTHS_6 = 1000 * 60 * 60 * 24 * 182;
   const UMAMI = { src: 'https://stats.merveilleux.design/script.js', id: '9c777a70-5d66-4490-8162-078acb1e6ec1', domains: 'www.merveilleux.design,merveilleux.design' };
 
@@ -49,7 +52,7 @@
   try {
     const q = new URLSearchParams(location.search);
     if (q.has(IGNORE)) {
-      if (q.get(IGNORE) === 'off') ls.del(IGNORE); else ls.set(IGNORE, '1');
+      if (q.get(IGNORE) === 'off') { ls.del(IGNORE); ls.del(OPTOUT); } else ls.set(IGNORE, '1');
       q.delete(IGNORE);
       const rest = q.toString();
       history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
@@ -61,25 +64,25 @@
   const loadUmami = () => {
     if (umamiLoaded) return;
     umamiLoaded = true;
-    if (ignored()) { ls.set('umami.disabled', '1'); return; }
-    ls.del('umami.disabled');
+    // Équipe (?mx-ignore) ou opposition du visiteur : rien n'est chargé.
+    if (ignored()) { ls.set(OPTOUT, '1'); return; }
+    if (ls.get(OPTOUT)) return;
     const s = document.createElement('script');
     s.defer = true;
     s.src = UMAMI.src;
     s.dataset.websiteId = UMAMI.id;
     // Les pages de test (sandbox, localhost) ne comptent pas dans les statistiques.
     s.dataset.domains = UMAMI.domains;
+    s.dataset.doNotTrack = 'true'; // respecte le réglage « Ne pas me suivre » du navigateur
     document.head.appendChild(s);
   };
 
   const apply = (granted) => {
     if (granted) {
-      loadUmami();
       const current = ss.get(PATH);
       if (current) ls.set(PATH, current);
     } else {
-      // Retrait ou refus : on arrête les mesures et on efface ce qui avait été gardé.
-      ls.set('umami.disabled', '1');
+      // Retrait ou refus : plus de suivi des clics, et on efface la rubrique gardée.
       ls.del(PATH);
     }
   };
@@ -89,9 +92,12 @@
     apply(granted);
   };
 
-  /* Événements de mesure (Umami). Sans accord, window.umami n'existe pas : l'appel ne fait rien.
+  // Visites et pages vues : comptées pour tous, sans cookie (sauf opposition ou « Ne pas me suivre »).
+  loadUmami();
+
+  /* Événements (clics, rendez-vous, e-book) : seulement après accord.
      Aucune donnée personnelle n'est jamais envoyée : seulement le nom de l'action et la page. */
-  const track = (name, data) => { try { window.umami?.track(name, data); } catch {} };
+  const track = (name, data) => { if (state() !== 'granted') return; try { window.umami?.track(name, data); } catch {} };
   const pageId = () => document.querySelector('main[data-page]')?.dataset.page || location.pathname;
 
   window.mx = { consent: { state }, path, track };
@@ -113,7 +119,7 @@
   const TEXT = {
     fr: {
       title: 'Votre vie privée',
-      body: 'Avec votre accord, nous mesurons l’audience du site avec un outil hébergé chez nous, sans transmission à un tiers, et nous retenons la rubrique qui vous intéresse (créer ou améliorer) pour ouvrir le bon onglet à votre prochaine visite. Rien n’est activé avant votre choix.',
+      body: 'Nous comptons les visites de façon anonyme, sans cookie, avec un outil hébergé chez nous. Avec votre accord, nous mesurons aussi les clics sur nos boutons et retenons la rubrique qui vous intéresse (créer ou améliorer) pour votre prochaine visite.',
       more: 'En savoir plus',
       deny: 'Refuser',
       accept: 'Accepter',
@@ -121,7 +127,7 @@
     },
     en: {
       title: 'Your privacy',
-      body: 'With your consent, we measure site audience with a tool hosted by us, with no third party involved, and remember the section you care about (build or improve) to open the right tab on your next visit. Nothing is enabled before you choose.',
+      body: 'We count visits anonymously, without cookies, using a tool hosted by us. With your consent, we also measure clicks on our buttons and remember the section you care about (build or improve) for your next visit.',
       more: 'Learn more',
       deny: 'Decline',
       accept: 'Accept',
@@ -181,6 +187,9 @@
     if (!state()) open();
     document.addEventListener('click', (e) => {
       if (e.target.closest('[data-mx-cookies]')) { e.preventDefault(); open(); banner.querySelector('.cookie-btn--accept').focus(); }
+      // Opposition à la mesure d'audience (lien de la politique de confidentialité).
+      const out = e.target.closest('[data-mx-optout]');
+      if (out) { e.preventDefault(); ls.set(OPTOUT, '1'); out.replaceWith(document.createTextNode(out.dataset.done || 'OK')); }
     });
   };
   // On attend la fin du chargement et de l'hydratation de la page : ajouter un élément au <body> avant ferait

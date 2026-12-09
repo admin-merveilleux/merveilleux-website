@@ -39,7 +39,7 @@ Attendu : `301` puis `location: https://www.merveilleux.design/agence`.
 | `UPLOAD_DIR` | dossier des médias Payload sur le serveur |
 
 - [ ] **J** — Connexion Google à l'admin : ajouter l'adresse de production dans les URL de redirection autorisées.
-- [ ] **J** — Umami branché sur le domaine de production (chargé seulement après accord dans le bandeau cookies).
+- [ ] **J** — Umami branché sur le domaine de production. Il compte les visites sans accord (sans cookie) : vérifier qu'il ne garde pas les adresses IP complètes et que la conservation est de 25 mois au plus (conditions de l'exemption CNIL).
 - [ ] **J** — Photos définitives.
 
 ## 3. Tests en production
@@ -48,7 +48,7 @@ Attendu : `301` puis `location: https://www.merveilleux.design/agence`.
 - [ ] **C** — Demander l'e-book : e-mails **P30** et **A20**, le lien du PDF fonctionne.
 - [ ] **C** — Faire la même chose sur une page anglaise (`/en/contact`).
 - [ ] **C** — Coller quelques pages dans le [Post Inspector de LinkedIn](https://www.linkedin.com/post-inspector/) : image de partage, titre, description.
-- [ ] **C** — Bandeau cookies : refuser, puis vérifier qu'Umami ne se charge pas ; accepter, puis vérifier qu'il se charge et que les clics remontent.
+- [ ] **C** — Statistiques : sans rien accepter, la visite est comptée dans Umami (sans cookie) ; après « Accepter », les clics remontent aussi ; le lien « ne plus être compté » de la politique de confidentialité arrête tout.
 - [ ] **C** — Ouvrir une adresse inconnue (`/test-404`, `/en/test-404`) : page 404 personnalisée, statut 404.
 - [ ] **J** — Vérifier `https://www.merveilleux.design/robots.txt` et `/sitemap.xml` (environ 280 adresses).
 
@@ -84,4 +84,4 @@ Le nouveau site n'utilise plus HubSpot (réservation intégrée, bandeau cookies
 - Images de partage générées pour chaque page (`/og/…`).
 - Page 404 en français et en anglais.
 - E-mails Resend (rendez-vous, e-book).
-- RGPD : bandeau cookies maison (site et blog) ; Umami et le suivi des clics ne se chargent qu'après accord.
+- RGPD : bandeau cookies maison (site et blog). Visites comptées pour tous par Umami, sans cookie ; suivi des clics et mémoire de la rubrique seulement après accord.
