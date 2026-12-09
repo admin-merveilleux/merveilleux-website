@@ -1,6 +1,6 @@
 {
   "meta.title": "Design System agency: build one for your SaaS | merveilleUX",
-  "meta.description": "A Design System so your developers, and their AI tools, ship consistent screens faster. Designed with your team, ready to build. Set price, most between €2,500 and €8,000 excl. VAT.",
+  "meta.description": "A Design System so your developers, and their AI tools, ship consistent screens faster. Designed with your team, ready to build. Most between €2,500 and €8,000 excl. VAT.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>Design System</span>",
   "s1.span": "Improve a product · Design System",
@@ -75,20 +75,20 @@
   "s5.span_4": "CEO, Katech",
   "s5.span_5": "Rating given: 4.8 / 5 · our own end-of-project survey",
   "s6.span": "What it costs",
-  "s6.h2": "A set-price Design System, ready to build.",
-  "s6.p": "Creating a Design System is usually a set-price project. To keep it alive with your team afterwards, the Product Partners subscription takes over, with no commitment.",
+  "s6.h2": "A Design System, ready to build.",
+  "s6.p": "Creating a Design System is usually a one-off project. To keep it alive with your team afterwards, the Product Partners subscription takes over, with no commitment.",
   "s6.a_t": "See all pricing",
   "s6.a": "Key journey audit",
   "s6.strong": "from €990 excl. VAT",
-  "s6.span_2": "One-off set-price project <em class=\"price-tag\">Most common here</em>",
+  "s6.span_2": "One-off project",
   "s6.strong_2": "€2,500 to €8,000 excl. VAT",
-  "s6.span_3": "Product Partners subscription",
+  "s6.span_3": "Product Partners subscription <em class=\"price-tag\">Most common here</em>",
   "s6.strong_3": "from €1,900 excl. VAT / month",
   "faq.span": "<b>05</b> · FAQ",
   "faq.h2": "What people often ask us.",
   "faq.a_t": "All questions",
   "faq.summary": "How much does a Design System cost?",
-  "faq.p_t": "It’s usually a set-price project, most between €2,500 and €8,000 excl. VAT depending on the size of the product. To evolve it with your team afterwards, the Product Partners subscription starts at €1,900 excl. VAT per month.",
+  "faq.p_t": "It’s usually a one-off project, most between €2,500 and €8,000 excl. VAT depending on the size of the product. To evolve it with your team afterwards, the Product Partners subscription starts at €1,900 excl. VAT per month.",
   "faq.a_t_2": "See pricing",
   "faq.summary_2": "With AI, do we still need a Design System?",
   "faq.p": "More than ever. Your developers generate screens in minutes. Without shared rules, each one produces their own variant. The Design System gives your team, and their AI tools, the same components and the same rules. The product stays consistent.",
@@ -134,7 +134,7 @@
           "name": "How much does a Design System cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It’s usually a set-price project, most between €2,500 and €8,000 excl. VAT depending on the size of the product. To evolve it with your team afterwards, the Product Partners subscription starts at €1,900 excl. VAT per month."
+            "text": "It’s usually a one-off project, most between €2,500 and €8,000 excl. VAT depending on the size of the product. To evolve it with your team afterwards, the Product Partners subscription starts at €1,900 excl. VAT per month."
           }
         },
         {

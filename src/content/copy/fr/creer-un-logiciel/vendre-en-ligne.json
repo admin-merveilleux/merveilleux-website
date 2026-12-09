@@ -1,6 +1,6 @@
 {
   "meta.title": "Créer une application web pour vendre votre service en ligne | merveilleUX",
-  "meta.description": "Faites de votre savoir-faire une application web qui encaisse vos clients : comptes, parcours, paiement en ligne et livraison du service. Au forfait, clé en main.",
+  "meta.description": "Faites de votre savoir-faire une application web qui encaisse vos clients : comptes, parcours, paiement en ligne et livraison du service. Clé en main, construite par étapes avec vous.",
   "top.div@aria-label": "Fil d’Ariane",
   "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/creer-un-logiciel\">Créer un logiciel</a> / <span>Vendre en ligne</span>",
   "s1.span": "Créer un logiciel · Vendre en ligne",
@@ -69,7 +69,7 @@
   "s5.span_6": "conception, développement et maintenance",
   "s6.span": "Combien ça coûte",
   "s6.h2": "Commencez petit, encaissez vite.",
-  "s6.p": "D’abord un prototype pour tester votre idée auprès de vrais clients. Puis une première version qui encaisse. Vous connaissez le prix par écrit avant de commencer.",
+  "s6.p": "D’abord un prototype pour tester votre idée auprès de vrais clients. Puis une première version qui encaisse. Vous partez d’un budget clair, et on avance par étapes avec vous.",
   "s6.a_t": "Voir tous les tarifs",
   "s6.span_2": "Prototype pour tester l’idée",
   "s6.strong": "1 500 € HT",
@@ -81,7 +81,7 @@
   "s7.h2": "Ce qu’on nous demande souvent.",
   "s7.a_t": "Toutes les questions",
   "s7.summary": "Combien coûte une plateforme pour vendre mon service en ligne ?",
-  "s7.p_t": "Un prototype pour tester votre idée démarre à 1 500 € HT. La première version, avec les comptes clients, le parcours principal et le paiement en ligne, démarre à 7 800 € HT. Une application complète coûte environ 15 000 € HT. Tout est au forfait, et vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "s7.p_t": "Un prototype pour tester votre idée démarre à 1 500 € HT. La première version, avec les comptes clients, le parcours principal et le paiement en ligne, démarre à 7 800 € HT. Une application complète coûte environ 15 000 € HT. Vous partez d’un budget clair, et on valide chaque étape avec vous avant de la lancer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
   "s7.a_t_2": "Voir les tarifs",
   "s7.summary_2": "En combien de temps puis-je encaisser mon premier client ?",
   "s7.p": "Comptez à partir de 4 semaines pour une première version. On commence par le parcours qui encaisse. Vous pouvez donc ouvrir à vos premiers clients dès qu’il est prêt, sans attendre le reste. Vous recevez le devis sous 48 h après le second appel, avec le délai exact. Il dépend aussi de la rapidité de vos retours.",
@@ -125,7 +125,7 @@
           "name": "Combien coûte une plateforme pour vendre mon service en ligne ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un prototype pour tester votre idée démarre à 1 500 € HT. La première version, avec les comptes clients, le parcours principal et le paiement en ligne, démarre à 7 800 € HT. Une application complète coûte environ 15 000 € HT. Tout est au forfait, et vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+            "text": "Un prototype pour tester votre idée démarre à 1 500 € HT. La première version, avec les comptes clients, le parcours principal et le paiement en ligne, démarre à 7 800 € HT. Une application complète coûte environ 15 000 € HT. Vous partez d’un budget clair, et on valide chaque étape avec vous avant de la lancer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
           }
         },
         {

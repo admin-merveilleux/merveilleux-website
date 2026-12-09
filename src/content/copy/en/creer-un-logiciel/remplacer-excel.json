@@ -1,6 +1,6 @@
 {
   "meta.title": "Replace Excel with custom software | merveilleUX",
-  "meta.description": "Are your teams losing hours in Excel files that have become fragile? We design and build simple internal software, at a set price, that you own.",
+  "meta.description": "Are your teams losing hours in Excel files that have become fragile? We design and build simple internal software that you own.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/creer-un-logiciel\">Build software</a> / <span>Replace an Excel file</span>",
   "s1.span": "Build software · Replace an Excel file",
@@ -81,7 +81,7 @@
   "s7.h2": "What people often ask us.",
   "s7.a_t": "All questions",
   "s7.summary": "How much does it cost to replace an Excel file?",
-  "s7.p_t": "Business software starts at €3,900 excl. VAT, at a set price. The price depends mostly on the number of steps and rules to bring over, not on the number of tabs. To test the idea before you commit, a prototype starts at €1,500 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s7.p_t": "Business software starts at €3,900 excl. VAT. The price depends mostly on the number of steps and rules to bring over, not on the number of tabs. To test the idea before you commit, a prototype starts at €1,500 excl. VAT. You start from a clear budget, and we move forward in stages with you. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
   "s7.a_t_2": "See pricing",
   "s7.summary_2": "How soon will the software be ready?",
   "s7.p": "Allow 2 weeks or more for a first piece of business software. You get your quote within 48 h of the second call. First deliveries arrive within 5 days of approving it. The exact timeline is written in the quote. It also depends on how quickly you give feedback.",
@@ -90,7 +90,7 @@
   "s7.summary_4": "Will my teams need training?",
   "s7.p_3": "We design the screens so they make sense from the first login. Usually, a short walkthrough is enough.",
   "s7.summary_5": "What if our needs change?",
-  "s7.p_4": "The software changes with you. Small improvements are included in the maintenance subscription. Bigger ones get a set price before we start. And since you own the code, another developer can take it over too.",
+  "s7.p_4": "The software changes with you. Small improvements are included in the maintenance subscription. Bigger ones get a quote before we start. And since you own the code, another developer can take it over too.",
   "s7.summary_6": "Can France’s Innovation Tax Credit (CII) fund part of the project?",
   "s7.p_5": "Partly, yes, because merveilleUX is CII-approved. If your company is a French SME and your project is innovative, part of our invoices can count towards your CII. A new tool or a new feature can count as innovative. We provide the documents you need. Your accountant confirms exact eligibility.",
   "s8.span": "<b>06</b> · Other needs",
@@ -125,7 +125,7 @@
           "name": "How much does it cost to replace an Excel file?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Business software starts at €3,900 excl. VAT, at a set price. The price depends mostly on the number of steps and rules to bring over, not on the number of tabs. To test the idea before you commit, a prototype starts at €1,500 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+            "text": "Business software starts at €3,900 excl. VAT. The price depends mostly on the number of steps and rules to bring over, not on the number of tabs. To test the idea before you commit, a prototype starts at €1,500 excl. VAT. You start from a clear budget, and we move forward in stages with you. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
           }
         },
         {
@@ -157,7 +157,7 @@
           "name": "What if our needs change?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The software changes with you. Small improvements are included in the maintenance subscription. Bigger ones get a set price before we start. And since you own the code, another developer can take it over too."
+            "text": "The software changes with you. Small improvements are included in the maintenance subscription. Bigger ones get a quote before we start. And since you own the code, another developer can take it over too."
           }
         },
         {

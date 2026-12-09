@@ -16,13 +16,13 @@
   "s1.a_7": "Working with us",
   "prix.h2": "Pricing & funding",
   "prix.summary": "How much does custom software cost?",
-  "prix.p": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit starts at €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. <a href=\"/tarifs\">See pricing</a>.",
+  "prix.p": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit starts at €990 excl. VAT, a one-off project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. <a href=\"/tarifs\">See pricing</a>.",
   "prix.summary_2": "With AI, shouldn’t custom software cost less?",
   "prix.p_2": "Yes, and that’s good news. Today’s tools, AI included, have lowered the cost and time of development. Custom software is no longer just for large companies. It’s a good time to get started. What makes the difference today is no longer the time spent coding. It’s deciding what to build, and what to leave out.",
   "prix.summary_3": "How does payment work?",
   "prix.p_3": "A deposit at kick-off, then the balance according to the schedule written in the quote. The first two calls are free.",
   "prix.summary_4": "Can the price go up along the way?",
-  "prix.p_4": "Not for set-price projects. The price and what we deliver, written in the quote, don’t change. If new requests come up during the project, we estimate them separately, and you decide. An app that takes payments is built in stages. In that case we start from an estimate, and approve each stage with you before starting it.",
+  "prix.p_4": "Not without your agreement. We agree on a budget and on what matters most at the start, then move forward in stages: each stage is estimated and approved with you before it begins. If a new idea comes up along the way, we estimate it, and you choose to add it, drop something else or keep it for later. For a well-defined one-off project, the price is written in the quote.",
   "prix.summary_5": "Can France’s Innovation Tax Credit (CII) fund my software?",
   "prix.p_5": "Partly, yes. merveilleUX is CII-approved. If your company is a French SME and your project is innovative (a new product or a new feature), part of our invoices can count towards your CII. We give you the documents you need. Your accountant confirms exact eligibility.",
   "delais.h2": "Timelines & process",
@@ -106,7 +106,7 @@
           "name": "How much does custom software cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit starts at €990 excl. VAT, a set-price project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. See pricing."
+            "text": "Our starting prices are public. To build software, a clickable prototype costs €1,500 excl. VAT. Business software starts at €3,900 excl. VAT, the first version of an app you sell online at €7,800 excl. VAT, and a complete app is around €15,000 excl. VAT. To improve an existing product, a single-journey audit starts at €990 excl. VAT, a one-off project starts at €2,500 excl. VAT, and the Product Partners subscription at €1,900 excl. VAT per month. The exact price is written in the quote. See pricing."
           }
         },
         {
@@ -130,7 +130,7 @@
           "name": "Can the price go up along the way?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not for set-price projects. The price and what we deliver, written in the quote, don’t change. If new requests come up during the project, we estimate them separately, and you decide. An app that takes payments is built in stages. In that case we start from an estimate, and approve each stage with you before starting it."
+            "text": "Not without your agreement. We agree on a budget and on what matters most at the start, then move forward in stages: each stage is estimated and approved with you before it begins. If a new idea comes up along the way, we estimate it, and you choose to add it, drop something else or keep it for later. For a well-defined one-off project, the price is written in the quote."
           }
         },
         {

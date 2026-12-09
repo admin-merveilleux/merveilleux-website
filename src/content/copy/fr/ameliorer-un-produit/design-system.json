@@ -1,6 +1,6 @@
 {
   "meta.title": "Agence Design System : créer celui de votre SaaS | merveilleUX",
-  "meta.description": "Un Design System pour que vos développeurs, et leurs outils d’IA, livrent plus vite des écrans cohérents. Conçu avec votre équipe, prêt à intégrer. Au forfait, la plupart entre 2 500 et 8 000 € HT.",
+  "meta.description": "Un Design System pour que vos développeurs, et leurs outils d’IA, livrent plus vite des écrans cohérents. Conçu avec votre équipe, prêt à intégrer. La plupart entre 2 500 et 8 000 € HT.",
   "top.div@aria-label": "Fil d’Ariane",
   "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/ameliorer-un-produit\">Améliorer un produit</a> / <span>Design System</span>",
   "s1.span": "Améliorer un produit · Design System",
@@ -75,20 +75,20 @@
   "s5.span_4": "CEO, Katech",
   "s5.span_5": "Note donnée : 4,8 / 5 · enquête réalisée par nos soins en fin de projet",
   "s6.span": "Combien ça coûte",
-  "s6.h2": "Un Design System au forfait, prêt à intégrer.",
-  "s6.p": "Créer un Design System, c’est le plus souvent une mission au forfait. Pour le faire vivre ensuite avec votre équipe, l’abonnement Partenaires Produit prend le relais, sans engagement.",
+  "s6.h2": "Un Design System prêt à intégrer.",
+  "s6.p": "Créer un Design System, c’est le plus souvent une mission ponctuelle. Pour le faire vivre ensuite avec votre équipe, l’abonnement Partenaires Produit prend le relais, sans engagement.",
   "s6.a_t": "Voir tous les tarifs",
   "s6.a": "Audit d’un parcours clé",
   "s6.strong": "dès 990 € HT",
-  "s6.span_2": "Mission ponctuelle au forfait <em class=\"price-tag\">Le plus courant ici</em>",
+  "s6.span_2": "Mission ponctuelle",
   "s6.strong_2": "2 500 à 8 000 € HT",
-  "s6.span_3": "Abonnement Partenaires Produit",
+  "s6.span_3": "Abonnement Partenaires Produit <em class=\"price-tag\">Le plus courant ici</em>",
   "s6.strong_3": "dès 1 900 € HT / mois",
   "faq.span": "<b>05</b> · Questions fréquentes",
   "faq.h2": "Ce qu’on nous demande souvent.",
   "faq.a_t": "Toutes les questions",
   "faq.summary": "Combien coûte un Design System ?",
-  "faq.p_t": "C’est le plus souvent une mission au forfait, la plupart entre 2 500 et 8 000 € HT selon la taille du produit. Pour le faire évoluer ensuite avec votre équipe, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois.",
+  "faq.p_t": "C’est le plus souvent une mission ponctuelle, la plupart entre 2 500 et 8 000 € HT selon la taille du produit. Pour le faire évoluer ensuite avec votre équipe, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois.",
   "faq.a_t_2": "Voir les tarifs",
   "faq.summary_2": "Avec l’IA, a-t-on encore besoin d’un Design System ?",
   "faq.p": "Encore plus qu’avant. Vos développeurs génèrent des écrans en quelques minutes. Sans règles communes, chacun produit sa propre variante. Le Design System donne à vos équipes, et à leurs outils d’IA, les mêmes composants et les mêmes règles. Le produit reste cohérent.",
@@ -134,7 +134,7 @@
           "name": "Combien coûte un Design System ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "C’est le plus souvent une mission au forfait, la plupart entre 2 500 et 8 000 € HT selon la taille du produit. Pour le faire évoluer ensuite avec votre équipe, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois."
+            "text": "C’est le plus souvent une mission ponctuelle, la plupart entre 2 500 et 8 000 € HT selon la taille du produit. Pour le faire évoluer ensuite avec votre équipe, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois."
           }
         },
         {

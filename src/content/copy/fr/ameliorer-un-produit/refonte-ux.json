@@ -84,7 +84,7 @@
   "s6.a_t": "Voir tous les tarifs",
   "s6.a": "Audit d’un parcours clé",
   "s6.strong": "dès 990 € HT",
-  "s6.span_2": "Mission ponctuelle au forfait",
+  "s6.span_2": "Mission ponctuelle",
   "s6.strong_2": "2 500 à 8 000 € HT",
   "s6.span_3": "Abonnement Partenaires Produit <em class=\"price-tag\">Le plus courant ici</em>",
   "s6.strong_3": "dès 1 900 € HT / mois",
@@ -92,7 +92,7 @@
   "faq.h2": "Ce qu’on nous demande souvent.",
   "faq.a_t": "Toutes les questions",
   "faq.summary": "Combien coûte une refonte UX ?",
-  "faq.p_t": "Vous pouvez commencer par l’audit d’un parcours clé, dès 990 € HT. On l’analyse avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La refonte d’un module précis est une mission au forfait, la plupart entre 2 500 et 8 000 € HT. Pour reprendre le produit parcours après parcours, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois.",
+  "faq.p_t": "Vous pouvez commencer par l’audit d’un parcours clé, dès 990 € HT. On l’analyse avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La refonte d’un module précis est une mission ponctuelle, la plupart entre 2 500 et 8 000 € HT. Pour reprendre le produit parcours après parcours, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois.",
   "faq.a_t_2": "Voir les tarifs",
   "faq.summary_2": "Pourquoi pas une grande refonte d’un seul coup ?",
   "faq.p": "Parce qu’on l’a déjà fait, et que ça a mal marché. On avait livré une refonte complète d’un bloc. L’équipe technique devait faire tourner le produit en même temps, et l’intégration a pris beaucoup trop de temps. Depuis, on livre parcours par parcours. Chaque partie est intégrée et mise en ligne avant de passer à la suivante. Vous voyez les effets dès les premières semaines.",
@@ -140,7 +140,7 @@
           "name": "Combien coûte une refonte UX ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Vous pouvez commencer par l’audit d’un parcours clé, dès 990 € HT. On l’analyse avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La refonte d’un module précis est une mission au forfait, la plupart entre 2 500 et 8 000 € HT. Pour reprendre le produit parcours après parcours, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois."
+            "text": "Vous pouvez commencer par l’audit d’un parcours clé, dès 990 € HT. On l’analyse avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La refonte d’un module précis est une mission ponctuelle, la plupart entre 2 500 et 8 000 € HT. Pour reprendre le produit parcours après parcours, l’abonnement Partenaires Produit démarre à 1 900 € HT par mois."
           }
         },
         {

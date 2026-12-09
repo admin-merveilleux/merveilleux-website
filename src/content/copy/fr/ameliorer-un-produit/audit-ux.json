@@ -74,11 +74,11 @@
   "s6.span_6": "un Design System livré aux développeurs",
   "s7.span": "Combien ça coûte",
   "s7.h2": "Dès 990 € HT pour un parcours, annoncé avant de commencer.",
-  "s7.p": "Le prix couvre la cartographie et l’analyse d’un parcours, et les recommandations. Il varie selon la longueur du parcours. Plusieurs parcours ou tout le produit ? On vous fait un devis. Pour corriger ensuite, une mission au forfait ou l’abonnement Partenaires Produit prend le relais.",
+  "s7.p": "Le prix couvre la cartographie et l’analyse d’un parcours, et les recommandations. Il varie selon la longueur du parcours. Plusieurs parcours ou tout le produit ? On vous fait un devis. Pour corriger ensuite, une mission ponctuelle ou l’abonnement Partenaires Produit prend le relais.",
   "s7.a_t": "Voir tous les tarifs",
   "s7.span_2": "Audit d’un parcours clé <em class=\"price-tag\">Le plus courant ici</em>",
   "s7.strong": "dès 990 € HT",
-  "s7.span_3": "Mission ponctuelle au forfait",
+  "s7.span_3": "Mission ponctuelle",
   "s7.strong_2": "2 500 à 8 000 € HT",
   "s7.span_4": "Abonnement Partenaires Produit",
   "s7.strong_3": "dès 1 900 € HT / mois",
@@ -97,7 +97,7 @@
   "faq.summary_5": "Quel parcours choisir ?",
   "faq.p_4": "Celui qui pèse le plus sur votre activité. L’inscription, si beaucoup de comptes abandonnent. Les premiers usages, si vos clients n’adoptent pas le produit. Les écrans de démo, si vos commerciaux les évitent. On le choisit ensemble pendant l’appel.",
   "faq.summary_6": "Et après l’audit ?",
-  "faq.p_5": "Vous êtes libre. Vos équipes appliquent les recommandations, ou on les met en œuvre avec vous. Soit en mission au forfait, la plupart entre 2 500 et 8 000 € HT, soit avec l’abonnement Partenaires Produit.",
+  "faq.p_5": "Vous êtes libre. Vos équipes appliquent les recommandations, ou on les met en œuvre avec vous. Soit en mission ponctuelle, la plupart entre 2 500 et 8 000 € HT, soit avec l’abonnement Partenaires Produit.",
   "faq.summary_7": "Avec l’IA, ne peut-on pas faire l’audit soi-même ?",
   "faq.p_6": "Une IA repère les défauts évidents. Elle ne sait pas lesquels comptent vraiment pour vos utilisateurs et votre activité, ni dans quel ordre les corriger. C’est ce tri que vous achetez, fait par des gens qui conçoivent des produits tous les jours.",
   "faq.summary_8": "Notre produit est confidentiel : signez-vous un accord de confidentialité ?",
@@ -176,7 +176,7 @@
           "name": "Et après l’audit ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Vous êtes libre. Vos équipes appliquent les recommandations, ou on les met en œuvre avec vous. Soit en mission au forfait, la plupart entre 2 500 et 8 000 € HT, soit avec l’abonnement Partenaires Produit."
+            "text": "Vous êtes libre. Vos équipes appliquent les recommandations, ou on les met en œuvre avec vous. Soit en mission ponctuelle, la plupart entre 2 500 et 8 000 € HT, soit avec l’abonnement Partenaires Produit."
           }
         },
         {

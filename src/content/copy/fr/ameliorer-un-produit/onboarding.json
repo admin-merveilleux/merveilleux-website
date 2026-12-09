@@ -79,12 +79,12 @@
   "s5.span_8": "Note donnée : 5 / 5 · enquête réalisée par nos soins en fin de projet",
   "s6.span": "Combien ça coûte",
   "s6.h2": "Un audit pour savoir, une mission pour corriger.",
-  "s6.p": "L’audit de votre prise en main, dès 990 € HT, vous dit où vos nouveaux clients décrochent. Vous savez quoi corriger en premier. La correction elle-même est le plus souvent une mission au forfait.",
+  "s6.p": "L’audit de votre prise en main, dès 990 € HT, vous dit où vos nouveaux clients décrochent. Vous savez quoi corriger en premier. La correction elle-même est le plus souvent une mission ponctuelle.",
   "s6.a_t": "Voir tous les tarifs",
   "s6.a": "Audit d’un parcours clé",
   "s6.em": "Le plus courant ici",
   "s6.strong": "dès 990 € HT",
-  "s6.span_2": "Mission ponctuelle au forfait",
+  "s6.span_2": "Mission ponctuelle",
   "s6.strong_2": "2 500 à 8 000 € HT",
   "s6.span_3": "Abonnement Partenaires Produit",
   "s6.strong_3": "dès 1 900 € HT / mois",
@@ -92,7 +92,7 @@
   "faq.h2": "Ce qu’on nous demande souvent.",
   "faq.a_t": "Toutes les questions",
   "faq.summary": "Combien coûte l’amélioration de la prise en main ?",
-  "faq.p_t": "L’audit de votre prise en main démarre à 990 € HT. On analyse votre inscription et vos premiers écrans avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La correction est ensuite une mission au forfait, la plupart entre 2 500 et 8 000 € HT.",
+  "faq.p_t": "L’audit de votre prise en main démarre à 990 € HT. On analyse votre inscription et vos premiers écrans avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La correction est ensuite une mission ponctuelle, la plupart entre 2 500 et 8 000 € HT.",
   "faq.a_t_2": "Voir les tarifs",
   "faq.summary_2": "Comment mesure-t-on l’amélioration ?",
   "faq.p": "Avant de commencer, on choisit ensemble un indicateur : taux d’activation, tickets de support ou usage d’une fonctionnalité. On le suit après l’intégration.",
@@ -138,7 +138,7 @@
           "name": "Combien coûte l’amélioration de la prise en main ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "L’audit de votre prise en main démarre à 990 € HT. On analyse votre inscription et vos premiers écrans avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La correction est ensuite une mission au forfait, la plupart entre 2 500 et 8 000 € HT."
+            "text": "L’audit de votre prise en main démarre à 990 € HT. On analyse votre inscription et vos premiers écrans avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité. La correction est ensuite une mission ponctuelle, la plupart entre 2 500 et 8 000 € HT."
           }
         },
         {

@@ -1,6 +1,6 @@
 {
   "meta.title": "Custom software development studio in Paris | merveilleUX",
-  "meta.description": "Custom software design and development in Paris. You work directly with Jessy Nankou, partner at merveilleUX. Set prices, from €990 excl. VAT.",
+  "meta.description": "Custom software design and development in Paris. You work directly with Jessy Nankou, partner at merveilleUX. From €990 excl. VAT.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/agence\">Our studio</a> / <span>Studio in Paris</span>",
   "s1.span": "Studio in Paris",
@@ -20,7 +20,7 @@
   "s3.span": "<b>01</b> · What we do in Paris",
   "s3.h2": "Two ways to work together.",
   "s3.span_2": "Build custom software",
-  "s3.p": "For business owners and founders in the Paris region, without a tech team. An idea, the way you work or an app made with Lovable or Claude becomes real software. You know the price before we start.",
+  "s3.p": "For business owners and founders in the Paris region, without a tech team. An idea, the way you work or an app made with Lovable or Claude becomes real software. You start from a clear budget, and we move forward in stages with you.",
   "s3.p_2": "Business software from €3,900 excl. VAT",
   "s3.a_t": "Build software",
   "s3.span_3": "Improve an existing product",
@@ -47,7 +47,7 @@
   "faq.summary_3": "How much does custom software cost in Paris?",
   "faq.p_t": "No Paris pricing, the same prices everywhere. A clickable prototype costs €1,500 excl. VAT, ",
   "faq.strong": "business software from €3,900 excl. VAT",
-  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You start from a clear budget, and we move forward in stages with you. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
   "faq.a_t": "See all pricing",
   "faq.summary_4": "Why is the first call with Célestin, who’s in Lyon?",
   "faq.p_3": "Célestin leads every first call, by video. He gets to know your business and checks with you what will pay off most. If we can help, the second call is with Jessy. He then follows you in Paris, for the workshops and the design.",
@@ -128,7 +128,7 @@
               "name": "How much does custom software cost in Paris?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No Paris pricing, the same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+                "text": "No Paris pricing, the same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You start from a clear budget, and we move forward in stages with you. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
               }
             },
             {

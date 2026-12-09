@@ -63,11 +63,11 @@
       </div>
 
       <div class="seg paths-tabs glass" role="tablist" aria-label="{{chemins.div@aria-label}}">
-        <button role="tab" id="t-idee" aria-controls="p-idee" aria-selected="true"><svg class="i"><use href="#i-bulb"/></svg>{{t-idee.button_t}}</button>
-        <button role="tab" id="t-produit" aria-controls="p-produit" aria-selected="false" tabindex="-1"><svg class="i"><use href="#i-dashboard"/></svg>{{t-produit.button_t}}</button>
+        <button role="tab" id="t-produit" aria-controls="p-produit" aria-selected="true"><svg class="i"><use href="#i-dashboard"/></svg>{{t-produit.button_t}}</button>
+        <button role="tab" id="t-idee" aria-controls="p-idee" aria-selected="false" tabindex="-1"><svg class="i"><use href="#i-bulb"/></svg>{{t-idee.button_t}}</button>
       </div>
 
-      <div class="path" role="tabpanel" id="p-idee" aria-labelledby="t-idee">
+      <div class="path" role="tabpanel" id="p-idee" aria-labelledby="t-idee" hidden>
         <div class="path-copy">
           <h3 class="path-title">{{p-idee.h3}}</h3>
           <p>{{p-idee.p}}</p>
@@ -81,7 +81,7 @@
         </div>
       </div>
 
-      <div class="path" role="tabpanel" id="p-produit" aria-labelledby="t-produit" hidden>
+      <div class="path" role="tabpanel" id="p-produit" aria-labelledby="t-produit">
         <div class="path-copy">
           <h3 class="path-title">{{p-produit.h3}}</h3>
           <p>{{p-produit.p}}</p>
@@ -101,7 +101,7 @@
   <section class="section" id="avant-apres">
     <div class="container">
       <!-- Version « J'ai une idée » : le tableur -->
-      <div class="ba-variant" data-path="creer">
+      <div class="ba-variant" data-path="creer" hidden>
       <div class="v2-head">
         <div>
           <span class="v2-num">{{avant-apres.span}}</span>
@@ -162,7 +162,7 @@
       </div>
 
       <!-- Version « J'ai déjà un produit » : l'interface qui a empilé les écrans -->
-      <div class="ba-variant" data-path="ameliorer" hidden>
+      <div class="ba-variant" data-path="ameliorer">
       <div class="v2-head">
         <div>
           <span class="v2-num">{{avant-apres-produit.span}}</span>
@@ -297,7 +297,7 @@
         <p>{{deroule.p}}</p>
       </div>
       <ol class="steps">
-        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-message"/></svg></span><span class="step-time">{{deroule.span_2}}</span><h3>{{deroule.h3}}</h3><p>{{deroule.p_2}}</p></li>
+        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-message"/></svg></span><span class="step-time">{{deroule.span_2}}</span><h3>{{deroule.h3}}</h3><p>{{deroule.p_2}}</p><a class="btn btn--primary btn--sm step-cta" href="/contact">{{deroule.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a></li>
         <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-zap"/></svg></span><span class="step-time">{{deroule.span_4}}</span><h3>{{deroule.h3_3}}</h3><p>{{deroule.p_4}}</p></li>
         <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-wrench"/></svg></span><span class="step-time">{{deroule.span_5}}</span><h3>{{deroule.h3_4}}</h3><p>{{deroule.p_5}}</p></li>
       </ol>
@@ -324,7 +324,7 @@
       <div class="duo">
         <article class="mate glass" style="--c:var(--accent);--on-c:var(--on-accent)">
           <header class="mate-top">
-            <span class="avatar"><img src="/home/assets/celestin.png" alt="{{studio.img@alt}}" loading="lazy"><i class="presence" aria-hidden="true"></i></span>
+            <span class="avatar"><img src="/home/assets/celestin-avatar.png" alt="{{studio.img@alt}}" loading="lazy"><i class="presence" aria-hidden="true"></i></span>
             <div class="mate-id"><h3>{{studio.h3}}</h3><span>{{studio.span_2}}</span></div>
             <span class="mate-cursor" aria-hidden="true"><svg><use href="#i-pointer"/></svg>{{studio.span_t}}</span>
           </header>
@@ -334,7 +334,7 @@
         </article>
         <article class="mate glass" style="--c:var(--highlight);--on-c:var(--on-highlight)">
           <header class="mate-top">
-            <span class="avatar"><img src="/home/assets/jessy.png" alt="{{studio.img@alt_2}}" loading="lazy"><i class="presence" aria-hidden="true"></i></span>
+            <span class="avatar"><img src="/home/assets/jessy-avatar.png" alt="{{studio.img@alt_2}}" loading="lazy"><i class="presence" aria-hidden="true"></i></span>
             <div class="mate-id"><h3>{{studio.h3_2}}</h3><span>{{studio.span_4}}</span></div>
             <span class="mate-cursor" aria-hidden="true"><svg><use href="#i-pointer"/></svg>{{studio.span_t_2}}</span>
           </header>
@@ -357,7 +357,7 @@
           <div class="call-actions">
             <a class="btn btn--primary" href="/contact">{{rendez-vous.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a>
             <div class="call-host">
-              <span class="avatar"><img src="/home/assets/celestin.png" alt="{{rendez-vous.img@alt}}"><i class="presence" aria-hidden="true"></i></span>
+              <span class="avatar"><img src="/home/assets/celestin-avatar.png" alt="{{rendez-vous.img@alt}}"><i class="presence" aria-hidden="true"></i></span>
               <div><b>{{rendez-vous.b}}</b><span>{{rendez-vous.span_2}}</span></div>
             </div>
           </div>

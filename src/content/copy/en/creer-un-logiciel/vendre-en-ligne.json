@@ -1,6 +1,6 @@
 {
   "meta.title": "Build a web app to sell your service online | merveilleUX",
-  "meta.description": "Turn your know-how into a web app that takes payments from your customers: accounts, customer journey, online payment and delivery of the service. Set price, turnkey.",
+  "meta.description": "Turn your know-how into a web app that takes payments from your customers: accounts, customer journey, online payment and delivery of the service. Turnkey, built in stages with you.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/creer-un-logiciel\">Build software</a> / <span>Sell online</span>",
   "s1.span": "Build software · Sell online",
@@ -69,7 +69,7 @@
   "s5.span_6": "design, development and maintenance",
   "s6.span": "What it costs",
   "s6.h2": "Start small, get paid fast.",
-  "s6.p": "First a prototype to test your idea with real customers. Then a first version that takes payments. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s6.p": "First a prototype to test your idea with real customers. Then a first version that takes payments. You start from a clear budget, and we move forward in stages with you. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
   "s6.a_t": "See all pricing",
   "s6.span_2": "Prototype to test the idea",
   "s6.strong": "€1,500 excl. VAT",
@@ -81,7 +81,7 @@
   "s7.h2": "What people often ask us.",
   "s7.a_t": "All questions",
   "s7.summary": "How much does a platform to sell my service online cost?",
-  "s7.p_t": "A prototype to test your idea starts at €1,500 excl. VAT. The first version, with customer accounts, the main journey and online payment, starts at €7,800 excl. VAT. A full app costs around €15,000 excl. VAT. Everything is at a set price, and you know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s7.p_t": "A prototype to test your idea starts at €1,500 excl. VAT. The first version, with customer accounts, the main journey and online payment, starts at €7,800 excl. VAT. A full app costs around €15,000 excl. VAT. You start from a clear budget, and we approve each stage with you before starting it. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
   "s7.a_t_2": "See pricing",
   "s7.summary_2": "How soon can my first customer pay?",
   "s7.p": "Allow 4 weeks or more for a first version. We start with the journey that gets you paid. So you can open to your first customers as soon as it’s ready, without waiting for the rest. You get the quote within 48 h of the second call, with the exact timeline. It also depends on how quickly you give feedback.",
@@ -125,7 +125,7 @@
           "name": "How much does a platform to sell my service online cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A prototype to test your idea starts at €1,500 excl. VAT. The first version, with customer accounts, the main journey and online payment, starts at €7,800 excl. VAT. A full app costs around €15,000 excl. VAT. Everything is at a set price, and you know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+            "text": "A prototype to test your idea starts at €1,500 excl. VAT. The first version, with customer accounts, the main journey and online payment, starts at €7,800 excl. VAT. A full app costs around €15,000 excl. VAT. You start from a clear budget, and we approve each stage with you before starting it. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
           }
         },
         {

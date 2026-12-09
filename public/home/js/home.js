@@ -44,12 +44,12 @@
     document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
     if (on) showVariant(t.id === 't-produit' ? 'ameliorer' : 'creer');
   });
-  // Rubrique visitée pendant la visite (voir pages.js) : on ouvre « J'ai déjà un produit » si c'est elle.
+  // Rubrique visitée pendant la visite (voir pages.js) : on ouvre « J'ai une idée de logiciel » si c'est elle.
   const PATH = 'mx-path';
   const savePath = (v) => { try { sessionStorage.setItem(PATH, v); } catch {} };
   let saved; try { saved = sessionStorage.getItem(PATH); } catch {}
-  const produit = tabs.find(t => t.id === 't-produit');
-  if (saved === 'ameliorer' && produit) select(produit);
+  const idee = tabs.find(t => t.id === 't-idee');
+  if (saved === 'creer' && idee) select(idee);
   tabs.forEach((t, i) => {
     t.addEventListener('click', () => { select(t); savePath(t.id === 't-produit' ? 'ameliorer' : 'creer'); });
     t.addEventListener('keydown', e => {

@@ -1,6 +1,6 @@
 {
   "meta.title": "Logiciel métier sur mesure pour PME | merveilleUX",
-  "meta.description": "Un logiciel interne qui suit vos étapes, vos règles et vos équipes, sans abonnement par utilisateur. Logiciel métier sur mesure dès 3 900 € HT, au forfait, à Lyon et Paris.",
+  "meta.description": "Un logiciel interne qui suit vos étapes, vos règles et vos équipes, sans abonnement par utilisateur. Logiciel métier sur mesure dès 3 900 € HT, à Lyon et Paris.",
   "top.div@aria-label": "Fil d’Ariane",
   "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/creer-un-logiciel\">Créer un logiciel</a> / <span>Logiciel métier</span>",
   "s1.span": "Créer un logiciel · Logiciel métier",
@@ -79,7 +79,7 @@
   "s7.h2": "Ce qu’on nous demande souvent.",
   "s7.a_t": "Toutes les questions",
   "s7.summary": "Combien coûte un logiciel métier sur mesure ?",
-  "s7.p_t": "Un logiciel métier démarre à 3 900 € HT, au forfait. Le prix dépend du nombre d’étapes, de règles et de connexions à vos outils. Ensuite, vous ne payez rien par utilisateur, car le logiciel vous appartient. Face à un logiciel du marché facturé à chaque utilisateur, le calcul change vite. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "s7.p_t": "Un logiciel métier démarre à 3 900 € HT. Le prix dépend du nombre d’étapes, de règles et de connexions à vos outils. Ensuite, vous ne payez rien par utilisateur, car le logiciel vous appartient. Face à un logiciel du marché facturé à chaque utilisateur, le calcul change vite. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
   "s7.a_t_2": "Voir les tarifs",
   "s7.summary_2": "En combien de temps le logiciel sera-t-il prêt ?",
   "s7.p": "Comptez à partir de 2 semaines pour un premier logiciel métier. Vous recevez votre devis sous 48 h après le second appel. Les premières livraisons arrivent sous 5 jours après sa validation. Le délai exact est écrit dans le devis. Il dépend aussi de la rapidité de vos retours.",
@@ -123,7 +123,7 @@
           "name": "Combien coûte un logiciel métier sur mesure ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un logiciel métier démarre à 3 900 € HT, au forfait. Le prix dépend du nombre d’étapes, de règles et de connexions à vos outils. Ensuite, vous ne payez rien par utilisateur, car le logiciel vous appartient. Face à un logiciel du marché facturé à chaque utilisateur, le calcul change vite. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+            "text": "Un logiciel métier démarre à 3 900 € HT. Le prix dépend du nombre d’étapes, de règles et de connexions à vos outils. Ensuite, vous ne payez rien par utilisateur, car le logiciel vous appartient. Face à un logiciel du marché facturé à chaque utilisateur, le calcul change vite. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
           }
         },
         {
