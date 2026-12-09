@@ -42,7 +42,7 @@
   "s3.li_2": "Sauvegardes quotidiennes et mises à jour de sécurité",
   "s3.li_3": "Corrections et petites évolutions chaque mois",
   "s3.h3_2": "Ce qui ne l’est pas",
-  "s3.li_4": "Les grosses évolutions, chiffrées à part au forfait",
+  "s3.li_4": "Les grosses évolutions, chiffrées à part sur devis",
   "s3.li_5": "Les refontes que l’usage ne justifie pas",
   "s3.li_6": "Un logiciel construit par quelqu’un d’autre, tant qu’on ne l’a pas repris",
   "s4.span": "<b>03</b> · Comment ça se passe",
@@ -56,7 +56,7 @@
   "s4.strong_4": "En cas de panne",
   "s4.span_5": "Intervention selon l’urgence",
   "s4.strong_5": "Grosse évolution",
-  "s4.span_6": "Chiffrée au forfait",
+  "s4.span_6": "Chiffrée sur devis",
   "s5.span": "<b>04</b> · Exemple réel",
   "s5.h2": "Une application maintenue depuis sa mise en ligne.",
   "s5.img@alt": "Écrans de l’application ADEMOVA, conçue et développée par merveilleUX",
@@ -79,7 +79,7 @@
   "s6.span_3": "Site internet",
   "s6.strong_2": "dès 90 € HT / mois",
   "s6.span_4": "Grosses évolutions",
-  "s6.strong_3": "au forfait, sur devis",
+  "s6.strong_3": "sur devis",
   "s7.span": "<b>05</b> · Questions fréquentes",
   "s7.h2": "Ce qu’on nous demande souvent.",
   "s7.a_t": "Toutes les questions",
@@ -89,7 +89,7 @@
   "s7.summary_2": "Que se passe-t-il si le logiciel tombe en panne ?",
   "s7.p": "Il est surveillé en continu, et on reçoit une alerte automatique. Vous n’avez pas besoin de nous prévenir. Si c’est urgent (logiciel inaccessible, paiements bloqués...), on intervient dans les heures qui suivent. Pour un problème moins grave, on intervient dans les premiers jours ouvrés.",
   "s7.summary_3": "Qu’est-ce qu’une « petite évolution » ?",
-  "s7.p_2": "Un ajustement qui ne change pas l’organisation du logiciel. Par exemple un champ en plus, un libellé, une règle de calcul ou un export. Au-delà, on vous annonce un prix au forfait avant de commencer.",
+  "s7.p_2": "Un ajustement qui ne change pas l’organisation du logiciel. Par exemple un champ en plus, un libellé, une règle de calcul ou un export. Au-delà, on vous fait un devis avant de commencer.",
   "s7.summary_4": "Mes données sont-elles sauvegardées ?",
   "s7.p_3": "Oui, chaque jour. En cas de problème, on peut restaurer une version récente de vos données.",
   "s7.summary_5": "L’abonnement a-t-il une durée minimale ?",
@@ -147,7 +147,7 @@
           "name": "Qu’est-ce qu’une « petite évolution » ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un ajustement qui ne change pas l’organisation du logiciel. Par exemple un champ en plus, un libellé, une règle de calcul ou un export. Au-delà, on vous annonce un prix au forfait avant de commencer."
+            "text": "Un ajustement qui ne change pas l’organisation du logiciel. Par exemple un champ en plus, un libellé, une règle de calcul ou un export. Au-delà, on vous fait un devis avant de commencer."
           }
         },
         {

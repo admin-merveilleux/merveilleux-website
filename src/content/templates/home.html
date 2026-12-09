@@ -63,11 +63,11 @@
       </div>
 
       <div class="seg paths-tabs glass" role="tablist" aria-label="{{chemins.div@aria-label}}">
-        <button role="tab" id="t-idee" aria-controls="p-idee" aria-selected="true"><svg class="i"><use href="#i-bulb"/></svg>{{t-idee.button_t}}</button>
-        <button role="tab" id="t-produit" aria-controls="p-produit" aria-selected="false" tabindex="-1"><svg class="i"><use href="#i-dashboard"/></svg>{{t-produit.button_t}}</button>
+        <button role="tab" id="t-produit" aria-controls="p-produit" aria-selected="true"><svg class="i"><use href="#i-dashboard"/></svg>{{t-produit.button_t}}</button>
+        <button role="tab" id="t-idee" aria-controls="p-idee" aria-selected="false" tabindex="-1"><svg class="i"><use href="#i-bulb"/></svg>{{t-idee.button_t}}</button>
       </div>
 
-      <div class="path" role="tabpanel" id="p-idee" aria-labelledby="t-idee">
+      <div class="path" role="tabpanel" id="p-idee" aria-labelledby="t-idee" hidden>
         <div class="path-copy">
           <h3 class="path-title">{{p-idee.h3}}</h3>
           <p>{{p-idee.p}}</p>
@@ -81,7 +81,7 @@
         </div>
       </div>
 
-      <div class="path" role="tabpanel" id="p-produit" aria-labelledby="t-produit" hidden>
+      <div class="path" role="tabpanel" id="p-produit" aria-labelledby="t-produit">
         <div class="path-copy">
           <h3 class="path-title">{{p-produit.h3}}</h3>
           <p>{{p-produit.p}}</p>
@@ -101,7 +101,7 @@
   <section class="section" id="avant-apres">
     <div class="container">
       <!-- Version « J'ai une idée » : le tableur -->
-      <div class="ba-variant" data-path="creer">
+      <div class="ba-variant" data-path="creer" hidden>
       <div class="v2-head">
         <div>
           <span class="v2-num">{{avant-apres.span}}</span>
@@ -162,7 +162,7 @@
       </div>
 
       <!-- Version « J'ai déjà un produit » : l'interface qui a empilé les écrans -->
-      <div class="ba-variant" data-path="ameliorer" hidden>
+      <div class="ba-variant" data-path="ameliorer">
       <div class="v2-head">
         <div>
           <span class="v2-num">{{avant-apres-produit.span}}</span>
@@ -297,7 +297,7 @@
         <p>{{deroule.p}}</p>
       </div>
       <ol class="steps">
-        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-message"/></svg></span><span class="step-time">{{deroule.span_2}}</span><h3>{{deroule.h3}}</h3><p>{{deroule.p_2}}</p></li>
+        <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-message"/></svg></span><span class="step-time">{{deroule.span_2}}</span><h3>{{deroule.h3}}</h3><p>{{deroule.p_2}}</p><a class="btn btn--primary btn--sm step-cta" href="/contact">{{deroule.a_t}} <svg class="i"><use href="#i-arrow-right"/></svg></a></li>
         <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-zap"/></svg></span><span class="step-time">{{deroule.span_4}}</span><h3>{{deroule.h3_3}}</h3><p>{{deroule.p_4}}</p></li>
         <li class="step"><span class="step-dot glass"><svg class="i"><use href="#i-wrench"/></svg></span><span class="step-time">{{deroule.span_5}}</span><h3>{{deroule.h3_4}}</h3><p>{{deroule.p_5}}</p></li>
       </ol>

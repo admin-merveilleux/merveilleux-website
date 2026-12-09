@@ -1,6 +1,6 @@
 {
   "meta.title": "Remplacer Excel par un logiciel sur mesure | merveilleUX",
-  "meta.description": "Vos équipes perdent des heures dans des fichiers Excel devenus fragiles ? On conçoit et on développe un logiciel interne simple, au forfait, qui vous appartient.",
+  "meta.description": "Vos équipes perdent des heures dans des fichiers Excel devenus fragiles ? On conçoit et on développe un logiciel interne simple, qui vous appartient.",
   "top.div@aria-label": "Fil d’Ariane",
   "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/creer-un-logiciel\">Créer un logiciel</a> / <span>Remplacer un fichier Excel</span>",
   "s1.span": "Créer un logiciel · Remplacer un fichier Excel",
@@ -81,7 +81,7 @@
   "s7.h2": "Ce qu’on nous demande souvent.",
   "s7.a_t": "Toutes les questions",
   "s7.summary": "Combien coûte le remplacement d’un fichier Excel ?",
-  "s7.p_t": "Un logiciel métier démarre à 3 900 € HT, au forfait. Le prix dépend surtout du nombre d’étapes et de règles à reprendre, pas du nombre d’onglets. Pour tester l’idée avant de vous lancer, un prototype démarre à 1 500 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "s7.p_t": "Un logiciel métier démarre à 3 900 € HT. Le prix dépend surtout du nombre d’étapes et de règles à reprendre, pas du nombre d’onglets. Pour tester l’idée avant de vous lancer, un prototype démarre à 1 500 € HT. Vous partez d’un budget clair, et on avance par étapes avec vous. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
   "s7.a_t_2": "Voir les tarifs",
   "s7.summary_2": "En combien de temps le logiciel sera-t-il prêt ?",
   "s7.p": "Comptez à partir de 2 semaines pour un premier logiciel métier. Vous recevez votre devis sous 48 h après le second appel. Les premières livraisons arrivent sous 5 jours après sa validation. Le délai exact est écrit dans le devis. Il dépend aussi de la rapidité de vos retours.",
@@ -90,7 +90,7 @@
   "s7.summary_4": "Mes équipes vont-elles devoir être formées ?",
   "s7.p_3": "On conçoit les écrans pour qu’ils se comprennent dès la première connexion. En général, une courte prise en main suffit.",
   "s7.summary_5": "Et si nos besoins évoluent ?",
-  "s7.p_4": "Le logiciel évolue avec vous. Les petites évolutions sont comprises dans l’abonnement de maintenance. Les plus grosses sont chiffrées au forfait avant de commencer. Et comme le code vous appartient, un autre développeur peut aussi le reprendre.",
+  "s7.p_4": "Le logiciel évolue avec vous. Les petites évolutions sont comprises dans l’abonnement de maintenance. Les plus grosses font l’objet d’un devis avant de commencer. Et comme le code vous appartient, un autre développeur peut aussi le reprendre.",
   "s7.summary_6": "Le Crédit d’Impôt Innovation peut-il financer une partie du projet ?",
   "s7.p_5": "En partie, oui, car merveilleUX est agréé CII. Si votre entreprise est une PME et que votre projet est innovant, une partie de nos factures peut entrer dans votre CII. Un nouvel outil ou une nouvelle fonctionnalité peuvent compter comme innovants. On vous fournit les documents nécessaires. Votre expert-comptable valide l’éligibilité exacte.",
   "s8.span": "<b>06</b> · Vos autres besoins",
@@ -125,7 +125,7 @@
           "name": "Combien coûte le remplacement d’un fichier Excel ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Un logiciel métier démarre à 3 900 € HT, au forfait. Le prix dépend surtout du nombre d’étapes et de règles à reprendre, pas du nombre d’onglets. Pour tester l’idée avant de vous lancer, un prototype démarre à 1 500 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+            "text": "Un logiciel métier démarre à 3 900 € HT. Le prix dépend surtout du nombre d’étapes et de règles à reprendre, pas du nombre d’onglets. Pour tester l’idée avant de vous lancer, un prototype démarre à 1 500 € HT. Vous partez d’un budget clair, et on avance par étapes avec vous. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
           }
         },
         {
@@ -157,7 +157,7 @@
           "name": "Et si nos besoins évoluent ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Le logiciel évolue avec vous. Les petites évolutions sont comprises dans l’abonnement de maintenance. Les plus grosses sont chiffrées au forfait avant de commencer. Et comme le code vous appartient, un autre développeur peut aussi le reprendre."
+            "text": "Le logiciel évolue avec vous. Les petites évolutions sont comprises dans l’abonnement de maintenance. Les plus grosses font l’objet d’un devis avant de commencer. Et comme le code vous appartient, un autre développeur peut aussi le reprendre."
           }
         },
         {

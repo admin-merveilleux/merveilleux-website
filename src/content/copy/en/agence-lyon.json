@@ -1,6 +1,6 @@
 {
   "meta.title": "Custom software development studio in Lyon | merveilleUX",
-  "meta.description": "Custom software design and development in Lyon. You work directly with Célestin Lebéhot, partner at merveilleUX. Set prices, from €990 excl. VAT.",
+  "meta.description": "Custom software design and development in Lyon. You work directly with Célestin Lebéhot, partner at merveilleUX. From €990 excl. VAT.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/agence\">Our studio</a> / <span>Studio in Lyon</span>",
   "s1.span": "Studio in Lyon",
@@ -20,7 +20,7 @@
   "s3.span": "<b>01</b> · What we do in Lyon",
   "s3.h2": "Two ways to work together.",
   "s3.span_2": "Build custom software",
-  "s3.p": "For business owners and founders in the Lyon area, without a tech team. An idea, the way you work or an app made with Lovable or Claude becomes real software. You know the price before we start.",
+  "s3.p": "For business owners and founders in the Lyon area, without a tech team. An idea, the way you work or an app made with Lovable or Claude becomes real software. You start from a clear budget, and we move forward in stages with you.",
   "s3.p_2": "Business software from €3,900 excl. VAT",
   "s3.a_t": "Build software",
   "s3.span_3": "Improve an existing product",
@@ -58,7 +58,7 @@
   "faq.summary_3": "How much does custom software cost in Lyon?",
   "faq.p_t": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, ",
   "faq.strong": "business software from €3,900 excl. VAT",
-  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "faq.p_t_2": ", the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You start from a clear budget, and we move forward in stages with you. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
   "faq.a_t": "See all pricing",
   "faq.summary_4": "Can we also work with Jessy, who’s in Paris?",
   "faq.p_3": "Yes. Jessy designs your software’s screens. He joins the second call by video, then comes to Lyon to run the design workshops with your teams. You work with both of us, whatever your city.",
@@ -165,7 +165,7 @@
               "name": "How much does custom software cost in Lyon?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You know the price in writing before we start. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+                "text": "The same prices everywhere. A clickable prototype costs €1,500 excl. VAT, business software from €3,900 excl. VAT, the first version of an app you sell online from €7,800 excl. VAT, and an audit of an existing product from €990 excl. VAT. You start from a clear budget, and we move forward in stages with you. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
               }
             },
             {

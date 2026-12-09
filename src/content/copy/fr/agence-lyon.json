@@ -1,6 +1,6 @@
 {
   "meta.title": "Agence développement logiciel sur mesure à Lyon | merveilleUX",
-  "meta.description": "Conception et développement de logiciels sur mesure à Lyon. Vous travaillez en direct avec Célestin Lebéhot, associé de merveilleUX. Au forfait, dès 990 € HT.",
+  "meta.description": "Conception et développement de logiciels sur mesure à Lyon. Vous travaillez en direct avec Célestin Lebéhot, associé de merveilleUX. Dès 990 € HT.",
   "top.div@aria-label": "Fil d’Ariane",
   "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/agence\">Notre studio</a> / <span>Agence à Lyon</span>",
   "s1.span": "Agence à Lyon",
@@ -20,7 +20,7 @@
   "s3.span": "<b>01</b> · Ce qu’on fait à Lyon",
   "s3.h2": "Deux façons de travailler ensemble.",
   "s3.span_2": "Créer un logiciel sur mesure",
-  "s3.p": "Pour les dirigeants et fondateurs de la région lyonnaise, sans équipe technique. Une idée, votre façon de travailler ou une application faite avec Lovable ou Claude devient un vrai logiciel. Vous connaissez le prix avant de commencer.",
+  "s3.p": "Pour les dirigeants et fondateurs de la région lyonnaise, sans équipe technique. Une idée, votre façon de travailler ou une application faite avec Lovable ou Claude devient un vrai logiciel. Vous partez d’un budget clair, et on avance par étapes avec vous.",
   "s3.p_2": "Logiciel métier dès 3 900 € HT",
   "s3.a_t": "Créer un logiciel",
   "s3.span_3": "Améliorer un produit existant",
@@ -58,7 +58,7 @@
   "faq.summary_3": "Combien coûte un logiciel sur mesure à Lyon ?",
   "faq.p_t": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un ",
   "faq.strong": "logiciel métier dès 3 900 € HT",
-  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
+  "faq.p_t_2": ", la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous partez d’un budget clair, et on avance par étapes avec vous. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés.",
   "faq.a_t": "Voir tous les tarifs",
   "faq.summary_4": "Pourrons-nous aussi travailler avec Jessy, qui est à Paris ?",
   "faq.p_3": "Oui. Jessy conçoit les écrans de votre logiciel. Il participe au second appel en visio, puis vient à Lyon pour animer les ateliers de conception avec vos équipes. Vous travaillez avec nous deux, quelle que soit votre ville.",
@@ -165,7 +165,7 @@
               "name": "Combien coûte un logiciel sur mesure à Lyon ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous connaissez le prix par écrit avant de commencer. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
+                "text": "Les mêmes prix partout. Un prototype cliquable coûte 1 500 € HT, un logiciel métier dès 3 900 € HT, la première version d’une application à vendre en ligne dès 7 800 € HT, et l’audit d’un produit existant dès 990 € HT. Vous partez d’un budget clair, et on avance par étapes avec vous. Une partie peut être financée par le Crédit d’Impôt Innovation, pour lequel nous sommes agréés."
               }
             },
             {

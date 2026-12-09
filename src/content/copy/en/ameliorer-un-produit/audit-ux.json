@@ -74,11 +74,11 @@
   "s6.span_6": "a Design System delivered to the developers",
   "s7.span": "What it costs",
   "s7.h2": "From €990 excl. VAT for one journey, stated before we start.",
-  "s7.p": "The price covers mapping and reviewing one journey, plus the recommendations. It depends on how long the journey is. Several journeys or the whole product? We’ll send you a quote. To fix things afterwards, a set-price project or the Product Partners subscription takes over.",
+  "s7.p": "The price covers mapping and reviewing one journey, plus the recommendations. It depends on how long the journey is. Several journeys or the whole product? We’ll send you a quote. To fix things afterwards, a one-off project or the Product Partners subscription takes over.",
   "s7.a_t": "See all pricing",
   "s7.span_2": "Key journey audit <em class=\"price-tag\">Most common here</em>",
   "s7.strong": "from €990 excl. VAT",
-  "s7.span_3": "One-off set-price project",
+  "s7.span_3": "One-off project",
   "s7.strong_2": "€2,500 to €8,000 excl. VAT",
   "s7.span_4": "Product Partners subscription",
   "s7.strong_3": "from €1,900 excl. VAT / month",
@@ -97,7 +97,7 @@
   "faq.summary_5": "Which journey should we pick?",
   "faq.p_4": "The one that weighs most on your business. Sign-up, if many accounts drop off. First use, if customers don’t adopt the product. Demo screens, if your sales reps avoid them. We choose it together during the call.",
   "faq.summary_6": "What happens after the audit?",
-  "faq.p_5": "It’s up to you. Your team applies the recommendations, or we put them in place with you. Either as a set-price project, most between €2,500 and €8,000 excl. VAT, or with the Product Partners subscription.",
+  "faq.p_5": "It’s up to you. Your team applies the recommendations, or we put them in place with you. Either as a one-off project, most between €2,500 and €8,000 excl. VAT, or with the Product Partners subscription.",
   "faq.summary_7": "With AI, can’t we run the audit ourselves?",
   "faq.p_6": "AI spots the obvious flaws. It can’t tell which ones really matter to your users and your business, or in what order to fix them. That sorting is what you’re buying, done by people who design products every day.",
   "faq.summary_8": "Our product is confidential. Will you sign an NDA?",
@@ -176,7 +176,7 @@
           "name": "What happens after the audit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It’s up to you. Your team applies the recommendations, or we put them in place with you. Either as a set-price project, most between €2,500 and €8,000 excl. VAT, or with the Product Partners subscription."
+            "text": "It’s up to you. Your team applies the recommendations, or we put them in place with you. Either as a one-off project, most between €2,500 and €8,000 excl. VAT, or with the Product Partners subscription."
           }
         },
         {

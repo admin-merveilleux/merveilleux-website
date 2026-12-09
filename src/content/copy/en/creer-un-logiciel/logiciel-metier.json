@@ -1,6 +1,6 @@
 {
   "meta.title": "Custom business software for small businesses | merveilleUX",
-  "meta.description": "Internal software that follows your steps, your rules and your teams, with no per-user fees. Custom business software from €3,900 excl. VAT, at a set price, in Lyon and Paris.",
+  "meta.description": "Internal software that follows your steps, your rules and your teams, with no per-user fees. Custom business software from €3,900 excl. VAT, in Lyon and Paris.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/creer-un-logiciel\">Build software</a> / <span>Business software</span>",
   "s1.span": "Build software · Business software",
@@ -79,7 +79,7 @@
   "s7.h2": "What people often ask us.",
   "s7.a_t": "All questions",
   "s7.summary": "How much does custom business software cost?",
-  "s7.p_t": "Business software starts at €3,900 excl. VAT, at a set price. The price depends on the number of steps, rules and connections to your tools. After that, you pay nothing per user, because you own the software. Compared with off-the-shelf software billed per user, the maths changes fast. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
+  "s7.p_t": "Business software starts at €3,900 excl. VAT. The price depends on the number of steps, rules and connections to your tools. After that, you pay nothing per user, because you own the software. Compared with off-the-shelf software billed per user, the maths changes fast. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved.",
   "s7.a_t_2": "See pricing",
   "s7.summary_2": "How soon will the software be ready?",
   "s7.p": "Allow 2 weeks or more for a first piece of business software. You get your quote within 48 h of the second call. First deliveries arrive within 5 days of approving it. The exact timeline is written in the quote. It also depends on how quickly you give feedback.",
@@ -123,7 +123,7 @@
           "name": "How much does custom business software cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Business software starts at €3,900 excl. VAT, at a set price. The price depends on the number of steps, rules and connections to your tools. After that, you pay nothing per user, because you own the software. Compared with off-the-shelf software billed per user, the maths changes fast. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
+            "text": "Business software starts at €3,900 excl. VAT. The price depends on the number of steps, rules and connections to your tools. After that, you pay nothing per user, because you own the software. Compared with off-the-shelf software billed per user, the maths changes fast. For French companies, part of it can be funded by the Innovation Tax Credit (CII), for which we are approved."
           }
         },
         {

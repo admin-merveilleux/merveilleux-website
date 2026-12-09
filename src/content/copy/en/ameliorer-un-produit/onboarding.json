@@ -79,12 +79,12 @@
   "s5.span_8": "Rating given: 5 / 5 · our own end-of-project survey",
   "s6.span": "What it costs",
   "s6.h2": "An audit to find out, a project to fix it.",
-  "s6.p": "An audit of your onboarding, from €990 excl. VAT, tells you where new customers drop off. You know what to fix first. The fix itself is usually a set-price project.",
+  "s6.p": "An audit of your onboarding, from €990 excl. VAT, tells you where new customers drop off. You know what to fix first. The fix itself is usually a one-off project.",
   "s6.a_t": "See all pricing",
   "s6.a": "Key journey audit",
   "s6.em": "Most common here",
   "s6.strong": "from €990 excl. VAT",
-  "s6.span_2": "One-off set-price project",
+  "s6.span_2": "One-off project",
   "s6.strong_2": "€2,500 to €8,000 excl. VAT",
   "s6.span_3": "Product Partners subscription",
   "s6.strong_3": "from €1,900 excl. VAT / month",
@@ -92,7 +92,7 @@
   "faq.h2": "What people often ask us.",
   "faq.a_t": "All questions",
   "faq.summary": "How much does improving onboarding cost?",
-  "faq.p_t": "An audit of your onboarding starts at €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a set-price project, most between €2,500 and €8,000 excl. VAT.",
+  "faq.p_t": "An audit of your onboarding starts at €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a one-off project, most between €2,500 and €8,000 excl. VAT.",
   "faq.a_t_2": "See pricing",
   "faq.summary_2": "How do we measure the improvement?",
   "faq.p": "Before we start, we pick a metric together: activation rate, support tickets or use of a feature. We track it after release.",
@@ -138,7 +138,7 @@
           "name": "How much does improving onboarding cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An audit of your onboarding starts at €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a set-price project, most between €2,500 and €8,000 excl. VAT."
+            "text": "An audit of your onboarding starts at €990 excl. VAT. We review your sign-up and first screens against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority. The fix is then a one-off project, most between €2,500 and €8,000 excl. VAT."
           }
         },
         {

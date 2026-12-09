@@ -42,7 +42,7 @@
   "s3.li_2": "Daily backups and security updates",
   "s3.li_3": "Fixes and small improvements every month",
   "s3.h3_2": "What isn’t",
-  "s3.li_4": "Big improvements, quoted separately at a set price",
+  "s3.li_4": "Big improvements, quoted separately",
   "s3.li_5": "Redesigns that real use doesn’t justify",
   "s3.li_6": "Software built by someone else, until we’ve taken it over",
   "s4.span": "<b>03</b> · How it works",
@@ -56,7 +56,7 @@
   "s4.strong_4": "If something breaks",
   "s4.span_5": "We step in based on urgency",
   "s4.strong_5": "Big improvement",
-  "s4.span_6": "At a set price",
+  "s4.span_6": "Quoted separately",
   "s5.span": "<b>04</b> · Real example",
   "s5.h2": "An app we’ve maintained since launch.",
   "s5.img@alt": "Screens of the ADEMOVA app, designed and built by merveilleUX",
@@ -79,7 +79,7 @@
   "s6.span_3": "Website",
   "s6.strong_2": "from €90 excl. VAT / month",
   "s6.span_4": "Big improvements",
-  "s6.strong_3": "set price, on quote",
+  "s6.strong_3": "on quote",
   "s7.span": "<b>05</b> · FAQ",
   "s7.h2": "What people often ask us.",
   "s7.a_t": "All questions",
@@ -89,7 +89,7 @@
   "s7.summary_2": "What happens if the software goes down?",
   "s7.p": "It’s monitored continuously, and we get an automatic alert. You don’t need to tell us. If it’s urgent (software unreachable, payments blocked...), we step in within hours. For a less serious problem, we step in within the first few working days.",
   "s7.summary_3": "What is a “small improvement”?",
-  "s7.p_2": "An adjustment that doesn’t change how the software is organised. For example an extra field, a label, a calculation rule or an export. Beyond that, we give you a set price before we start.",
+  "s7.p_2": "An adjustment that doesn’t change how the software is organised. For example an extra field, a label, a calculation rule or an export. Beyond that, we send you a quote before we start.",
   "s7.summary_4": "Is my data backed up?",
   "s7.p_3": "Yes, every day. If something goes wrong, we can restore a recent version of your data.",
   "s7.summary_5": "Is there a minimum term?",
@@ -147,7 +147,7 @@
           "name": "What is a “small improvement”?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An adjustment that doesn’t change how the software is organised. For example an extra field, a label, a calculation rule or an export. Beyond that, we give you a set price before we start."
+            "text": "An adjustment that doesn’t change how the software is organised. For example an extra field, a label, a calculation rule or an export. Beyond that, we send you a quote before we start."
           }
         },
         {

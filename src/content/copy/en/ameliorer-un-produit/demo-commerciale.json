@@ -69,19 +69,19 @@
   "s5.p_2": "For Katech, we designed prototyped mockups of Propale: clickable screens that behave like the real product. With them, Ahmed Kanté, Katech’s CEO, signed his first customers. Development wasn’t even finished.",
   "s6.span": "What it costs",
   "s6.h2": "A project focused on your demo screens.",
-  "s6.p": "Reworking the 3 to 5 screens shown in demos is usually a set-price project. You can also start with an audit of your demo, from €990 excl. VAT.",
+  "s6.p": "Reworking the 3 to 5 screens shown in demos is usually a one-off project. You can also start with an audit of your demo, from €990 excl. VAT.",
   "s6.a_t": "See all pricing",
   "s6.a": "Key journey audit",
   "s6.strong": "from €990 excl. VAT",
-  "s6.span_2": "One-off set-price project <em class=\"price-tag\">Most common here</em>",
+  "s6.span_2": "One-off project",
   "s6.strong_2": "€2,500 to €8,000 excl. VAT",
-  "s6.span_3": "Product Partners subscription",
+  "s6.span_3": "Product Partners subscription <em class=\"price-tag\">Most common here</em>",
   "s6.strong_3": "from €1,900 excl. VAT / month",
   "faq.span": "<b>05</b> · FAQ",
   "faq.h2": "What people often ask us.",
   "faq.a_t": "All questions",
   "faq.summary": "How much does redesigning the demo screens cost?",
-  "faq.p_t": "Usually it’s a set-price project, most between €2,500 and €8,000 excl. VAT depending on the number of screens. You can also start with an audit of your demo, from €990 excl. VAT.",
+  "faq.p_t": "Usually it’s a one-off project, most between €2,500 and €8,000 excl. VAT depending on the number of screens. You can also start with an audit of your demo, from €990 excl. VAT.",
   "faq.a_t_2": "See pricing",
   "faq.summary_2": "How long before we see a difference in demos?",
   "faq.p": "You get first deliveries within 5 days of approving the quote. The first reworked screens can be in your demos within a few weeks. It all depends on how fast your developers build them in.",
@@ -129,7 +129,7 @@
           "name": "How much does redesigning the demo screens cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually it’s a set-price project, most between €2,500 and €8,000 excl. VAT depending on the number of screens. You can also start with an audit of your demo, from €990 excl. VAT."
+            "text": "Usually it’s a one-off project, most between €2,500 and €8,000 excl. VAT depending on the number of screens. You can also start with an audit of your demo, from €990 excl. VAT."
           }
         },
         {

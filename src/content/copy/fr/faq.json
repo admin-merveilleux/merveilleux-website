@@ -16,13 +16,13 @@
   "s1.a_7": "Travailler avec nous",
   "prix.h2": "Prix & financement",
   "prix.summary": "Combien coûte un logiciel sur mesure ?",
-  "prix.p": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours démarre à 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. <a href=\"/tarifs\">Voir les tarifs</a>.",
+  "prix.p": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours démarre à 990 € HT, une mission ponctuelle démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. <a href=\"/tarifs\">Voir les tarifs</a>.",
   "prix.summary_2": "Avec l’IA, un logiciel sur mesure ne devrait-il pas coûter moins cher ?",
   "prix.p_2": "Si, et c’est une bonne nouvelle. Les outils actuels, IA comprise, ont fait baisser le coût et le temps de développement. Un logiciel sur mesure n’est plus réservé aux grandes entreprises. C’est le bon moment pour se lancer. Ce qui fait la différence aujourd’hui, ce n’est plus le temps passé à coder. C’est de décider ce qu’il faut construire, et ce qu’il faut laisser de côté.",
   "prix.summary_3": "Comment se passe le paiement ?",
   "prix.p_3": "Un acompte au démarrage, puis le solde selon le calendrier écrit dans le devis. Les deux premiers appels sont gratuits.",
   "prix.summary_4": "Le prix peut-il augmenter en cours de route ?",
-  "prix.p_4": "Non, pour les missions au forfait. Le prix et ce qu’on livre, écrits dans le devis, ne bougent pas. Si de nouvelles demandes arrivent pendant le projet, on les estime à part, et c’est vous qui décidez. Une application qui doit encaisser se construit par étapes. On part alors d’une estimation, et on valide chaque étape avec vous avant de la lancer.",
+  "prix.p_4": "Pas sans votre accord. On se met d’accord au départ sur un budget et sur ce qui compte le plus, puis on avance par étapes : chaque étape est estimée et validée avec vous avant d’être lancée. Si une nouvelle idée arrive en route, on l’estime, et c’est vous qui choisissez de l’ajouter, d’en retirer une autre ou de la garder pour plus tard. Pour une mission ponctuelle bien cadrée, le prix est écrit dans le devis.",
   "prix.summary_5": "Le Crédit d’Impôt Innovation peut-il financer mon logiciel ?",
   "prix.p_5": "En partie, oui. merveilleUX est agréé CII. Si votre entreprise est une PME et que votre projet est innovant (un nouveau produit ou une nouvelle fonctionnalité), une partie de nos factures peut entrer dans votre CII. On vous fournit les documents nécessaires. Votre expert-comptable confirme l’éligibilité exacte.",
   "delais.h2": "Délais & déroulé",
@@ -106,7 +106,7 @@
           "name": "Combien coûte un logiciel sur mesure ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours démarre à 990 € HT, une mission au forfait démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. Voir les tarifs."
+            "text": "Nos prix de départ sont publics. Pour créer un logiciel, un prototype cliquable coûte 1 500 € HT. Un logiciel métier démarre à 3 900 € HT, la première version d’une application à vendre en ligne à 7 800 € HT, et une application complète tourne autour de 15 000 € HT. Pour améliorer un produit existant, l’audit d’un parcours démarre à 990 € HT, une mission ponctuelle démarre à 2 500 € HT, et l’abonnement Partenaires Produit à 1 900 € HT par mois. Le prix exact est écrit dans le devis. Voir les tarifs."
           }
         },
         {
@@ -130,7 +130,7 @@
           "name": "Le prix peut-il augmenter en cours de route ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Non, pour les missions au forfait. Le prix et ce qu’on livre, écrits dans le devis, ne bougent pas. Si de nouvelles demandes arrivent pendant le projet, on les estime à part, et c’est vous qui décidez. Une application qui doit encaisser se construit par étapes. On part alors d’une estimation, et on valide chaque étape avec vous avant de la lancer."
+            "text": "Pas sans votre accord. On se met d’accord au départ sur un budget et sur ce qui compte le plus, puis on avance par étapes : chaque étape est estimée et validée avec vous avant d’être lancée. Si une nouvelle idée arrive en route, on l’estime, et c’est vous qui choisissez de l’ajouter, d’en retirer une autre ou de la garder pour plus tard. Pour une mission ponctuelle bien cadrée, le prix est écrit dans le devis."
           }
         },
         {
