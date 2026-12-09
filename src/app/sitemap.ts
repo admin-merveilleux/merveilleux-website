@@ -34,26 +34,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  // Blog : la liste et les articles publiés (en français).
-  pages.push({ url: `${SITE_URL}/fr/blog`, changeFrequency: 'weekly', priority: 0.7 })
+  // Blog : la liste et les articles publiés, dans chaque langue.
   try {
     const payload = await getPayload({ config })
-    const { docs } = await payload.find({
-      collection: 'articles',
-      locale: 'fr',
-      where: { _status: { equals: 'published' } },
-      limit: 1000,
-      depth: 0,
-      select: { slug: true, updatedAt: true },
-    })
-    for (const a of docs as { slug?: string; updatedAt?: string }[]) {
-      if (!a.slug) continue
-      pages.push({
-        url: `${SITE_URL}/fr/blog/article/${encodeURIComponent(a.slug)}`,
-        lastModified: a.updatedAt ? new Date(a.updatedAt) : undefined,
-        changeFrequency: 'yearly',
-        priority: 0.6,
+    for (const locale of ['fr', 'en'] as const) {
+      pages.push({ url: `${SITE_URL}/${locale}/blog`, changeFrequency: 'weekly', priority: 0.7 })
+      const { docs } = await payload.find({
+        collection: 'articles',
+        locale,
+        where: { _status: { equals: 'published' } },
+        limit: 1000,
+        depth: 0,
+        select: { slug: true, updatedAt: true },
       })
+      for (const a of docs as { slug?: string; updatedAt?: string }[]) {
+        if (!a.slug) continue
+        pages.push({
+          url: `${SITE_URL}/${locale}/blog/article/${encodeURIComponent(a.slug)}`,
+          lastModified: a.updatedAt ? new Date(a.updatedAt) : undefined,
+          changeFrequency: 'yearly',
+          priority: 0.6,
+        })
+      }
     }
   } catch (e) {
     console.error('[sitemap] articles du blog indisponibles', e)

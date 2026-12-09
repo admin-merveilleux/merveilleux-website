@@ -88,7 +88,7 @@
           "name": "merveilleUX, studio in Lyon",
           "url": "https://www.merveilleux.design/en/lyon",
           "description": "Custom software design and development in Lyon.",
-          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "image": "https://www.merveilleux.design/home/assets/celestin-avatar.webp",
           "priceRange": "from €990 excl. VAT",
           "address": {
             "@type": "PostalAddress",

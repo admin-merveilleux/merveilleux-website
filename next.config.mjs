@@ -75,6 +75,17 @@ const nextConfig = {
       { source: '/realisations/katech', destination: '/realisations', permanent: true },
       { source: '/realisations/logiciels-internes', destination: '/realisations', permanent: true },
       { source: '/realisations/social-box', destination: '/realisations', permanent: true },
+      // Anciennes adresses de l'ancien site (EN)
+      { source: '/en/agency', destination: '/en/studio', permanent: true },
+      { source: '/en/legal-notices', destination: '/en/legal-notice', permanent: true },
+      { source: '/en/portfolio', destination: '/en/work', permanent: true },
+      { source: '/en/services/ux-audit', destination: '/en/improve-a-product/ux-audit', permanent: true },
+      { source: '/en/services/mockups', destination: '/en/improve-a-product/sales-demo', permanent: true },
+      { source: '/en/services/design-system', destination: '/en/improve-a-product/design-system', permanent: true },
+      { source: '/en/services/gamification', destination: '/en/improve-a-product/onboarding', permanent: true },
+      { source: '/en/tools/consultation', destination: '/en/contact', permanent: true },
+      { source: '/en/tools/e-book-saas-color-management', destination: '/en/resources/saas-color-ebook', permanent: true },
+      { source: '/en/tools/newsletter', destination: '/en/blog', permanent: true },
       {
         source: '/gamification',
         destination: '/ameliorer-un-produit/onboarding',

@@ -76,7 +76,7 @@
           "name": "merveilleUX, Agence à Paris",
           "url": "https://www.merveilleux.design/agence-paris/",
           "description": "Conception et développement de logiciels sur mesure à Paris.",
-          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "image": "https://www.merveilleux.design/home/assets/celestin-avatar.webp",
           "priceRange": "dès 990 € HT",
           "address": {
             "@type": "PostalAddress",

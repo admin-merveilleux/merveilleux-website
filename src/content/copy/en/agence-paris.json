@@ -76,7 +76,7 @@
           "name": "merveilleUX, studio in Paris",
           "url": "https://www.merveilleux.design/en/paris",
           "description": "Custom software design and development in Paris.",
-          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "image": "https://www.merveilleux.design/home/assets/celestin-avatar.webp",
           "priceRange": "from €990 excl. VAT",
           "address": {
             "@type": "PostalAddress",
