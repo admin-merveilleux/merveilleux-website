@@ -18,6 +18,7 @@ export default function robots(): MetadataRoute.Robots {
         '/auth/',
         '/geo', // détection du pays pour le bandeau de suggestion
         '/downloads/', // l'e-book PDF : on le donne contre une adresse e-mail
+        '/*?mx-ignore', // drapeau « ne pas me compter » de l'équipe (aucun lien ne pointe dessus)
       ],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
