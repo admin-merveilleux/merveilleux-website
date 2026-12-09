@@ -12,6 +12,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fr" data-theme="dark" className={fontClasses}>
       <head>
+        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+        <link rel="icon" href="/favicon.ico" sizes="32x32" type="image/png" />
         {siteStyles.map((s) => (
           <link key={s} rel="stylesheet" href={`/home/css/${s}.css`} />
         ))}
