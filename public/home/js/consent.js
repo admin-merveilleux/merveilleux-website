@@ -77,8 +77,23 @@
     document.head.appendChild(s);
   };
 
+  // Relectures de sessions : script d'enregistrement chargé UNIQUEMENT après accord (jamais pour l'équipe).
+  // Le taux d'échantillonnage (15 %), le masquage des champs et la durée max se règlent dans Umami.
+  let recorderLoaded = false;
+  const loadRecorder = () => {
+    if (recorderLoaded || ignored() || ls.get(OPTOUT)) return;
+    recorderLoaded = true;
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = UMAMI.src.replace('script.js', 'recorder.js');
+    s.dataset.websiteId = UMAMI.id;
+    s.dataset.domains = UMAMI.domains;
+    document.head.appendChild(s);
+  };
+
   const apply = (granted) => {
     if (granted) {
+      loadRecorder();
       const current = ss.get(PATH);
       if (current) ls.set(PATH, current);
     } else {
@@ -119,7 +134,7 @@
   const TEXT = {
     fr: {
       title: 'Votre vie privée',
-      body: 'Nous comptons les visites de façon anonyme, sans cookie, avec un outil hébergé chez nous. Avec votre accord, nous mesurons aussi les clics sur nos boutons et retenons la rubrique qui vous intéresse (créer ou améliorer) pour votre prochaine visite.',
+      body: 'Nous comptons les visites de façon anonyme, sans cookie, avec un outil hébergé chez nous. Avec votre accord, nous mesurons aussi les clics sur nos boutons et retenons la rubrique qui vous intéresse (créer ou améliorer) pour votre prochaine visite, et nous regardons parfois comment une visite se déroule pour repérer ce qui est confus et l’améliorer. Ce que vous écrivez dans les formulaires n’est jamais enregistré.',
       more: 'En savoir plus',
       deny: 'Refuser',
       accept: 'Accepter',
@@ -127,7 +142,7 @@
     },
     en: {
       title: 'Your privacy',
-      body: 'We count visits anonymously, without cookies, using a tool hosted by us. With your consent, we also measure clicks on our buttons and remember the section you care about (build or improve) for your next visit.',
+      body: 'We count visits anonymously, without cookies, using a tool hosted by us. With your consent, we also measure clicks on our buttons and remember the section you care about (build or improve) for your next visit, and we sometimes watch how a visit unfolds to spot what is confusing and improve it. What you type in forms is never recorded.',
       more: 'Learn more',
       deny: 'Decline',
       accept: 'Accept',
