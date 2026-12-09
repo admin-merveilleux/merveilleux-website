@@ -43,10 +43,25 @@
     },
   };
 
+  /* « Ne pas me compter » : l'équipe ouvre une fois /?mx-ignore sur chaque appareil. Le drapeau reste
+     dans le navigateur et prime sur l'accord du bandeau. Rien n'est lié à une personne. */
+  const IGNORE = 'mx-ignore';
+  try {
+    const q = new URLSearchParams(location.search);
+    if (q.has(IGNORE)) {
+      if (q.get(IGNORE) === 'off') ls.del(IGNORE); else ls.set(IGNORE, '1');
+      q.delete(IGNORE);
+      const rest = q.toString();
+      history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+    }
+  } catch {}
+  const ignored = () => ls.get(IGNORE) === '1';
+
   let umamiLoaded = false;
   const loadUmami = () => {
     if (umamiLoaded) return;
     umamiLoaded = true;
+    if (ignored()) { ls.set('umami.disabled', '1'); return; }
     ls.del('umami.disabled');
     const s = document.createElement('script');
     s.defer = true;
