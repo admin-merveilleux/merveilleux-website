@@ -283,8 +283,36 @@
       "Lyon",
       "Paris"
     ],
+    "legalName": "Merveilleux Design SAS",
+    "foundingDate": "2024-01",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "SIREN",
+      "value": "983067737"
+    },
+    "email": "hello@merveilleux.design",
+    "telephone": "+33695426341",
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Celestin Lebehot",
+        "jobTitle": "Co-founder · Strategy, business & profitability",
+        "image": "https://www.merveilleux.design/home/assets/celestin-avatar.webp",
+        "sameAs": ["https://www.linkedin.com/in/celestin-lebehot/"]
+      },
+      {
+        "@type": "Person",
+        "name": "Jessy Nankou",
+        "jobTitle": "Co-founder · Product design, art direction & Design System",
+        "image": "https://www.merveilleux.design/home/assets/jessy-avatar.webp",
+        "sameAs": ["https://www.linkedin.com/in/jessynankou-creation-de-siteweb/"]
+      }
+    ],
     "sameAs": [
-      "https://www.linkedin.com/company/merveilleux-design/"
+      "https://www.linkedin.com/company/merveilleux-design/",
+      "https://www.google.com/search?kgmid=/g/11vt5jf7qk",
+      "https://www.sortlist.fr/agency/merveilleux",
+      "https://annuaire-entreprises.data.gouv.fr/entreprise/merveilleux-design-merveilleux-983067737"
     ]
   }]
 }

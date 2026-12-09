@@ -224,7 +224,7 @@ async function run() {
       name: 'Jessy Nankou',
       role: 'Co-fondateur & Lead Product Designer',
       bio: 'Spécialiste en UX/UI pour logiciels SaaS et produits numériques.',
-      linkedinUrl: 'https://www.linkedin.com/in/jessy-nankou/',
+      linkedinUrl: 'https://www.linkedin.com/in/jessynankou-creation-de-siteweb/',
     },
     {
       name: 'Célestin Lebéhot',
