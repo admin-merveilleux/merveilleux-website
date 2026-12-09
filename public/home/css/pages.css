@@ -378,12 +378,21 @@
 .pg .clients img:hover { opacity: 1; }
 
 .pg .portraits { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-24); }
-.pg .portrait { margin: 0; display: flex; gap: var(--sp-28); align-items: flex-start; padding: var(--sp-28); border-radius: var(--r-xl); border: 1px solid var(--border); background: var(--card-bg); box-shadow: var(--card-edge); }
-.pg .portrait img { width: 140px; height: 176px; flex: none; object-fit: cover; object-position: top; border-radius: var(--r-lg); filter: grayscale(1) contrast(1.05); transition: filter var(--dur-slow); }
-.pg .portrait:hover img { filter: none; }
-.pg .portrait blockquote { font-weight: 500; margin-bottom: var(--sp-18); font-size: var(--fs-26); line-height: 1.2; color: var(--text); }
-.pg .portrait strong { display: block; font-weight: 600; color: var(--text); }
-.pg .portrait figcaption span { font-size: var(--fs-14); color: var(--text-3); }
+.pg .portraits { gap: var(--sp-24); padding-top: var(--sp-64); }
+/* Horizontal, sans carte : portrait détouré sur une forme arrondie (la tête dépasse), texte à côté */
+.pg .portrait { --c: var(--accent); position: relative; margin: 0; display: grid; grid-template-columns: minmax(0, 54%) 1fr; align-items: center; gap: var(--sp-24); padding: 0 var(--sp-28) 0 0; text-align: left; border-radius: var(--r-xl) var(--r-xl) var(--r-xl) 0; border: 1px solid var(--border); background: var(--card-bg); box-shadow: var(--card-edge); }
+.pg .portrait:nth-child(even) { --c: var(--highlight); }
+.pg .portrait-photo { position: relative; align-self: end; aspect-ratio: 1 / 1.08; margin-top: -40%; }
+.pg .portrait-photo::before { content: ""; position: absolute; inset: 36% 0 0; border-radius: 999px 999px 0 0; background: linear-gradient(165deg, var(--c), color-mix(in srgb, var(--c) 40%, var(--fond))); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 24px 48px -26px color-mix(in srgb, var(--c) 65%, transparent); }
+.pg .portrait-photo::after { content: ""; position: absolute; inset: 36% 0 0; border-radius: 999px 999px 0 0; background-image: radial-gradient(rgba(255,255,255,.3) 1px, transparent 1.5px); background-size: 14px 14px; -webkit-mask: linear-gradient(160deg, #000, transparent 55%); mask: linear-gradient(160deg, #000, transparent 55%); }
+.pg .portrait-photo img { position: absolute; z-index: 1; inset: auto -7% 0; display: block; width: 114%; max-width: none; height: auto; filter: grayscale(1) contrast(1.05); clip-path: inset(-60% 6.14% 0 6.14% round 0); transform-origin: 6.14% 100%; transition: filter var(--dur-slow), transform var(--dur-slow) cubic-bezier(.2,.8,.2,1); }
+.pg .portrait-photo:hover img { filter: none; transform: scale(1.06); }
+.pg .portrait figcaption { display: flex; flex-direction: column; align-items: flex-start; padding-block: var(--sp-24); }
+.pg .portrait blockquote { position: relative; margin: 0 0 var(--sp-20); padding-top: var(--sp-32); font-family: var(--serif); font-style: italic; font-weight: 400; font-size: var(--fs-26); line-height: 1.12; letter-spacing: -.01em; color: var(--text); text-wrap: balance; }
+.pg .portrait blockquote::before { content: "\201C"; position: absolute; top: -14px; left: -2px; font-family: var(--serif); font-style: normal; font-size: 84px; line-height: 1; color: var(--c); }
+.pg .portrait strong { display: flex; align-items: center; gap: var(--sp-10); font-size: var(--fs-17); font-weight: 700; letter-spacing: -.01em; color: var(--text); }
+.pg .portrait strong::before { content: ""; width: 22px; height: 2px; border-radius: 2px; background: var(--c); }
+.pg .portrait figcaption span { margin-top: var(--sp-8); text-wrap: balance; font-size: var(--fs-14); line-height: 1.5; color: var(--text-3); }
 
 .pg .venue { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-56); align-items: center; }
 .pg .venue-photo { aspect-ratio: 4 / 3; }
@@ -517,8 +526,10 @@
   .pg .client-quote { padding: var(--sp-28) var(--sp-22); }
   .pg .stats { grid-template-columns: 1fr 1fr; gap: var(--sp-24); }
   .pg .stats strong { font-size: var(--fs-44); }
-  .pg .portrait { flex-direction: column; padding: var(--sp-22); }
-  .pg .portrait img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  .pg .portrait { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; padding: 0 var(--sp-22); border-radius: var(--r-xl); }
+  .pg .portrait-photo { width: min(260px, 70%); }
+  .pg .portrait figcaption { align-items: center; }
+  .pg .portrait blockquote::before { left: 50%; translate: -50% 0; }
   .pg .faq-acc-item summary { font-size: var(--fs-16); padding: var(--sp-18) 0; }
   .pg .faq-acc-item p { padding-right: 0; }
   .pg .price-lines li { flex-direction: column; align-items: flex-start; gap: var(--sp-4); }
@@ -584,7 +595,7 @@
   .pg .pricer-stage { padding: var(--sp-32); min-height: 0; }
 }
 @media (max-width: 640px) {
-  .pg .pricer-stage { padding: var(--sp-24) var(--sp-22); }
+  .pg .pricer-stage { padding: 0 var(--sp-22); }
   .pg .pricer-list { grid-template-columns: minmax(0, 1fr); }
   .pg .pricer-cta .btn { width: 100%; }
 }
@@ -898,3 +909,10 @@
 .pg .venue-map-svg { display: block; width: 100%; height: 100%; }
 .pg .venue-map .vm-halo { fill: var(--highlight); opacity: .22; }
 .pg .venue-map .vm-dot { fill: var(--highlight); stroke: var(--bg); stroke-width: 2.5; }
+
+/* ---------- Photo avec crédit au survol (photo d'un tiers) ---------- */
+.pg .photo-credit { position: relative; margin: 0; overflow: hidden; border-radius: var(--r-xl); border: 1px solid var(--border); }
+.pg .photo-credit img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pg .photo-credit figcaption { position: absolute; inset: auto 0 0 0; padding: var(--sp-32) var(--sp-16) var(--sp-12); font-size: var(--fs-12); letter-spacing: .02em; color: #fff; text-align: right; background: linear-gradient(to top, rgba(0,14,41,.7), transparent); opacity: 0; transform: translateY(4px); transition: opacity var(--dur-fast), transform var(--dur-fast); pointer-events: none; }
+.pg .photo-credit:hover figcaption, .pg .photo-credit:focus-within figcaption { opacity: 1; transform: none; }
+@media (hover: none) { .pg .photo-credit figcaption { opacity: 1; transform: none; } }
