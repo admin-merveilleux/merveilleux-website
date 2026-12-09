@@ -79,7 +79,7 @@ export default async function BlogListingPage({
           const author = typeof art.author === 'object' && art.author ? art.author.name : 'merveilleUX'
 
           const dateStr = art.publishDate
-            ? new Date(art.publishDate).toLocaleDateString(currentLocale === 'en' ? 'en-US' : 'fr-FR', {
+            ? new Date(art.publishDate).toLocaleDateString(currentLocale === 'en' ? 'en-GB' : 'fr-FR', {
                 year: 'numeric',
                 month: 'short',
                 day: 'numeric',

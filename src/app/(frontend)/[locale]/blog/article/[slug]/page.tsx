@@ -42,6 +42,18 @@ const decodeSlug = (raw: string) => {
   }
 }
 
+const articleUrl = (locale: 'fr' | 'en', slug: string) => `${SITE_URL}/${locale}/blog/article/${encodeURIComponent(slug)}`
+
+/** Slug publié du même article dans l'autre langue (null si l'article n'y existe pas ou n'y est pas publié). */
+async function otherSlug(payload: Awaited<ReturnType<typeof getPayload>>, id: number | string, locale: 'fr' | 'en') {
+  try {
+    const doc = (await payload.findByID({ collection: 'articles', id, locale, fallbackLocale: false, depth: 0 } as any)) as any
+    return doc?._status === 'published' && doc?.slug ? (doc.slug as string) : null
+  } catch {
+    return null
+  }
+}
+
 /** Titre, description et adresse canonique propres à chaque article (champs SEO de Payload, sinon titre et intro). */
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug: rawSlug } = await params
@@ -58,19 +70,17 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     const market = currentLocale === 'en' ? 'en' : 'fr-FR'
     // Image de l'article si elle existe (champ SEO de Payload), sinon l'image de partage par défaut (A).
     const image = own ? (own.startsWith('/') ? SITE_URL + own : own) : ogImageUrl(market)
-    const url = `${SITE_URL}/${currentLocale}/blog/article/${encodeURIComponent(slug)}`
-    // Même article dans l'autre langue (un seul article Payload, plusieurs versions) : balises hreflang réciproques.
-    const urls: Record<string, string> = { [currentLocale]: url }
-    const other = currentLocale === 'en' ? 'fr' : 'en'
-    try {
-      const twin = (await payload.findByID({ collection: 'articles', id: a.id, locale: other, depth: 0 })) as any
-      if (twin?.slug && twin._status === 'published') urls[other] = `${SITE_URL}/${other}/blog/article/${encodeURIComponent(twin.slug)}`
-    } catch {}
-    const languages = Object.keys(urls).length > 1 ? { ...urls, 'x-default': urls.en } : undefined
+    const url = articleUrl(currentLocale, slug)
+    // Chaque langue est canonique sur elle-même et déclare sa version dans l'autre langue (hreflang).
+    const otherLocale = currentLocale === 'en' ? 'fr' : 'en'
+    const other = await otherSlug(payload, a.id, otherLocale)
+    const languages: Record<string, string> = { [currentLocale]: url }
+    if (other) languages[otherLocale] = articleUrl(otherLocale, other)
+    languages['x-default'] = languages.en ?? url
     return {
       title,
       description,
-      alternates: { canonical: url, ...(languages ? { languages } : {}) },
+      alternates: { canonical: url, ...(other ? { languages } : {}) },
       ...shareMetadata({ title, description: description ?? '', url, market, image, type: 'article' }),
     }
   } catch {
@@ -116,21 +126,21 @@ export default async function ArticleDetailPage({
 
   const author = typeof article.author === 'object' && article.author ? article.author : null
   const authorName = author?.name || 'Jessy Nankou'
-  const authorRole = author?.role || 'Lead Product Designer'
+  const en = currentLocale === 'en'
+  // Le rôle n'est saisi qu'une fois (en français) dans Payload : traduit ici pour le blog anglais.
+  const authorRole = (author?.role || 'Lead Product Designer').replace(/^Co-fondateur/, en ? 'Co-founder' : 'Co-fondateur')
 
   const dateStr = article.publishDate
-    ? new Date(article.publishDate).toLocaleDateString(currentLocale === 'en' ? 'en-US' : 'fr-FR', {
+    ? new Date(article.publishDate).toLocaleDateString(currentLocale === 'en' ? 'en-GB' : 'fr-FR', {
         year: 'numeric',
         month: 'long',
         day: 'numeric',
       })
     : null
 
-  const funnelLabels: Record<string, string> = {
-    tofu: 'Sensibilisation (TOFU)',
-    mofu: 'Méthodologie (MOFU)',
-    bofu: 'Décision (BOFU)',
-  }
+  const funnelLabels: Record<string, string> = en
+    ? { tofu: 'Discovery', mofu: 'Method', bofu: 'Decision' }
+    : { tofu: 'Découverte', mofu: 'Méthode', bofu: 'Décision' }
 
   // Resolve CTA (either custom CTA on article or default according to funnel segment)
   let cta: any = null
@@ -200,7 +210,7 @@ export default async function ArticleDetailPage({
           )}
           {article.readingTime && (
             <span className="card-time">
-              <svg className="i"><use href="#i-clock" /></svg>{article.readingTime} min de lecture
+              <svg className="i"><use href="#i-clock" /></svg>{article.readingTime} {en ? 'min read' : 'min de lecture'}
             </span>
           )}
         </div>
@@ -214,7 +224,7 @@ export default async function ArticleDetailPage({
           <div>
             <div className="author-info-name">{authorName}</div>
             <div className="author-info-meta">
-              {authorRole} {dateStr && `• Publié le ${dateStr}`}
+              {authorRole} {dateStr && `• ${en ? 'Published on' : 'Publié le'} ${dateStr}`}
             </div>
           </div>
         </div>

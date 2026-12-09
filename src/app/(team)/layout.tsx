@@ -1,9 +1,10 @@
 import React from 'react'
 import { fontClasses } from '@/components/site/fonts'
-import './blog.css'
 import { SiteFooter, SiteNav, siteStyles } from '@/components/site/SiteChrome'
 
+/** Pages de l'équipe (connexion Google), hors du site public. */
 export const metadata = {
+  robots: { index: false, follow: false },
   title: 'merveilleUX — Des logiciels merveilleusement simples | Lyon, Paris',
   description: 'Studio produit à Lyon et Paris : création, amélioration et maintenance de logiciels sur mesure.',
 }
