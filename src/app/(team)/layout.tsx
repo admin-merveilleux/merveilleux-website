@@ -1,4 +1,5 @@
 import React from 'react'
+import Script from 'next/script'
 import { fontClasses } from '@/components/site/fonts'
 import { SiteFooter, SiteNav, siteStyles } from '@/components/site/SiteChrome'
 
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         ))}
       </head>
       <body>
+        <Script src="/home/js/consent.js" strategy="beforeInteractive" />
         <SiteNav />
         <main>{children}</main>
         <SiteFooter />

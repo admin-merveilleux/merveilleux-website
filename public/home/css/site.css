@@ -127,3 +127,23 @@ section { position: relative; }
   .footer ul a { display: inline-block; padding: var(--sp-10) 0; }
   .footer-bottom nav { gap: var(--sp-16); flex-wrap: wrap; }
 }
+
+/* Bandeau de consentement (statistiques) : flottant en bas à gauche, ne décale pas la page. */
+.cookie-banner { position: fixed; z-index: 70; left: var(--sp-16); bottom: var(--sp-16); width: min(420px, calc(100vw - 32px)); display: flex; flex-direction: column; gap: var(--sp-10); padding: var(--sp-20); border-radius: var(--r-lg); border: 1px solid var(--border-strong); background: linear-gradient(180deg, var(--ardoise-haut), var(--ardoise-bas)); color: var(--text); box-shadow: 0 12px 40px rgba(0,0,0,.35); }
+.cookie-banner[hidden] { display: none; }
+.cookie-title { margin: 0; font-size: var(--fs-16); font-weight: 700; letter-spacing: -.01em; }
+.cookie-text { margin: 0; font-size: var(--fs-14); line-height: 1.5; color: var(--text-2); }
+.cookie-text a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.cookie-actions { display: flex; gap: var(--sp-10); margin-top: var(--sp-6); }
+/* « Refuser » et « Accepter » ont la même taille et la même place : le refus est aussi simple que l'accord. */
+.cookie-btn { flex: 1; height: 44px; padding: 0 var(--sp-16); border-radius: var(--r-full); border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text); font-size: var(--fs-14); font-weight: 600; cursor: pointer; transition: background var(--dur-base), transform var(--dur-fast); }
+.cookie-btn:hover { transform: translateY(-1px); background: var(--surface-raised); }
+.cookie-btn--accept { background: var(--accent); border-color: transparent; color: var(--on-accent); }
+.cookie-btn--accept:hover { background: var(--accent-hover); }
+/* Tant que le visiteur n'a pas choisi, le bandeau de pays attend. */
+.mx-consent-open .geo-banner { display: none; }
+.footer-cookies { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.footer-cookies:hover { color: var(--text); }
+@media (max-width: 520px) {
+  .cookie-banner { left: var(--sp-12); right: var(--sp-12); bottom: var(--sp-12); width: auto; padding: var(--sp-16); }
+}
