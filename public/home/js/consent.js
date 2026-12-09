@@ -74,7 +74,26 @@
     apply(granted);
   };
 
-  window.mx = { consent: { state }, path };
+  /* Événements de mesure (Umami). Sans accord, window.umami n'existe pas : l'appel ne fait rien.
+     Aucune donnée personnelle n'est jamais envoyée : seulement le nom de l'action et la page. */
+  const track = (name, data) => { try { window.umami?.track(name, data); } catch {} };
+  const pageId = () => document.querySelector('main[data-page]')?.dataset.page || location.pathname;
+
+  window.mx = { consent: { state }, path, track };
+
+  // Clics sur les appels à l'action principaux : de quelle page part-on vers la réservation, l'e-book, l'espace client ?
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    const h = (a.getAttribute('href') || '').split('?')[0].split('#')[0];
+    const data = { page: pageId() };
+    if (/^mailto:/i.test(h)) track('clic-email', data);
+    else if (/^tel:/i.test(h)) track('clic-telephone', data);
+    else if (/partners\.merveilleux\.design/.test(h)) track('clic-espace-client', data);
+    else if (/\/(rdv-celestin|rdv-jessy|book-celestin|book-jessy)\/?$/.test(h)) track('clic-rdv', { ...data, avec: /jessy/.test(h) ? 'jessy' : 'celestin' });
+    else if (/\/contact\/?$/.test(h)) track('clic-reserver', data);
+    else if (/(e-book-gestion-couleurs-saas|saas-color-ebook)\/?$/.test(h)) track('clic-ebook', data);
+  });
 
   const TEXT = {
     fr: {

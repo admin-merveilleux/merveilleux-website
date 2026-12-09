@@ -261,6 +261,7 @@
           body: JSON.stringify({ ...data, host: T.host || '', date: slot.d, time: slot.p, lang: document.documentElement.lang }),
         });
         if (res.ok) {
+          window.mx?.track('rdv-reserve', { page: page, avec: T.host || 'studio' });
           step3.querySelector('[data-confirm-when]').textContent = fill(T.when, { day: fmtDay(picked), time: fmtTime(time) });
           step3.querySelector('[data-confirm-email]').textContent = data.email || '';
           step2.style.display = 'none';
@@ -333,6 +334,7 @@
         const data = await res.json().catch(() => ({}));
         if (!res.ok || !data.ok) throw new Error(data.error || String(res.status));
         if (data.url) done.querySelector('[data-ebook-link]').href = data.url;
+        window.mx?.track('ebook-telecharge', { page: page });
         ebook.hidden = true;
         done.hidden = false;
       } catch {
