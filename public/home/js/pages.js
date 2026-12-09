@@ -259,7 +259,7 @@
         const res = await fetch('/api/booking/create', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ ...data, host: T.host || '', date: slot.d, time: slot.p }),
+          body: JSON.stringify({ ...data, host: T.host || '', date: slot.d, time: slot.p, lang: document.documentElement.lang }),
         });
         if (res.ok) {
           step3.querySelector('[data-confirm-when]').textContent = fill(T.when, { day: fmtDay(picked), time: fmtTime(time) });
@@ -309,5 +309,37 @@
     const map = { creer: 0, ameliorer: 2 };
     const radios = form.querySelectorAll('.choice-list input[type="radio"]');
     if (sujet in map && radios[map[sujet]]) radios[map[sujet]].checked = true;
+  }
+  /* E-book : envoie le guide par e-mail, puis propose le téléchargement direct. */
+  const ebook = document.getElementById('ebook-form');
+  if (ebook) {
+    const done = document.querySelector('[data-ebook-done]');
+    const error = ebook.querySelector('[data-ebook-error]');
+    const submit = ebook.querySelector('button[type="submit"]');
+    ebook.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!ebook.checkValidity()) { ebook.reportValidity(); return; }
+      error.hidden = true;
+      submit.disabled = true;
+      const f = new FormData(ebook);
+      try {
+        const res = await fetch('/api/ebook', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: f.get('name'), email: f.get('email'), company: f.get('company'),
+            recontact: f.get('recontact') === 'on', website: f.get('website'),
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) throw new Error(data.error || String(res.status));
+        if (data.url) done.querySelector('[data-ebook-link]').href = data.url;
+        ebook.hidden = true;
+        done.hidden = false;
+      } catch {
+        error.hidden = false;
+        submit.disabled = false;
+      }
+    });
   }
 })();

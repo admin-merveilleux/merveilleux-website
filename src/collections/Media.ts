@@ -23,7 +23,9 @@ export const Media: CollectionConfig = {
     delete: authenticated,
   },
   upload: {
-    staticDir: path.resolve(dirname, '../../public/media'),
+    // En production (Coolify) UPLOAD_DIR pointe vers un volume persistant ;
+    // en local, les fichiers vont dans public/media.
+    staticDir: process.env.UPLOAD_DIR || path.resolve(dirname, '../../public/media'),
     adminThumbnail: ({ doc }) => (doc?.url as string) || null,
     mimeTypes: ['image/*', 'application/pdf', 'image/svg+xml'],
   },

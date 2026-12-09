@@ -5,6 +5,7 @@ import { getPayload } from 'payload'
 
 import { createEvent, notifyHost } from '@/lib/booking/google'
 import { UnknownHostError } from '@/lib/booking/hosts'
+import { resendEnabled, sendBookingMails } from '@/lib/booking/mail'
 import { getBookingConfig } from '@/lib/booking/settings'
 import { invalidateAvailability, resolveSlot } from '@/lib/booking/slots'
 
@@ -64,21 +65,40 @@ export async function POST(request: Request) {
     const budget = oneLine(body.budget, 100)
     const company = oneLine(body.company, 200)
     const message = clean(body.message, 2000)
-    const description = [
-      'Rendez-vous réservé depuis le site merveilleUX.',
-      '',
-      `Nom : ${name}`,
-      `E-mail : ${email}`,
-      company ? `Entreprise / produit : ${company}` : null,
-      situation ? `Situation : ${situation}` : null,
-      budget ? `Budget envisagé : ${budget}` : null,
-      message ? `\nProjet :\n${message}` : null,
-    ]
-      .filter((l): l is string => l !== null)
-      .join('\n')
+    const lang = clean(body.lang, 5) === 'fr' ? 'fr' : 'en'
+    // Le prospect voit cette description dans son invitation : on l'écrit pour lui.
+    // Ses réponses (situation, budget, projet) vont à l'associé par e-mail et dans le back-office.
+    const hostFirst = cfg.hostName.split(' ')[0]
+    const description = (
+      lang === 'fr'
+        ? [
+            `Votre rendez-vous de ${cfg.slotMinutes} minutes avec ${hostFirst}, de merveilleUX. Le lien de la visio Google Meet est dans cette invitation.`,
+            '',
+            'Pour préparer l’appel :',
+            '• Montrez-nous ce que vous avez : une idée, un tableur, des maquettes ou votre produit.',
+            '• Pensez à ce que vous voulez gagner : des ventes, du temps, moins d’erreurs.',
+            '• Pas besoin de cahier des charges.',
+            '',
+            `Un empêchement ? Écrivez à ${cfg.calendarOwner} et on trouve un autre créneau.`,
+            '',
+            'https://merveilleux.design',
+          ]
+        : [
+            `Your ${cfg.slotMinutes}-minute call with ${hostFirst} from merveilleUX. The Google Meet link is in this invitation.`,
+            '',
+            'To prepare for the call:',
+            '• Show us what you have: an idea, a spreadsheet, mock-ups or your product.',
+            '• Think about what you want to gain: sales, time, fewer mistakes.',
+            '• No specification needed.',
+            '',
+            `Can’t make it? Write to ${cfg.calendarOwner} and we’ll find another slot.`,
+            '',
+            'https://merveilleux.design',
+          ]
+    ).join('\n')
 
     const event = await createEvent(cfg, {
-      summary: `Rendez-vous merveilleUX · ${name}`,
+      summary: `${name} × merveilleUX`,
       description,
       start: slot.start,
       end: slot.end,
@@ -86,21 +106,24 @@ export async function POST(request: Request) {
     })
     invalidateAvailability()
 
-    // Mail à l'associé. Un échec (autorisation Gmail manquante, etc.) ne doit pas annuler la réservation.
+    // E-mails : confirmation et rappel au prospect, notification à l'associé (Resend).
+    // Sans clé Resend, l'associé est prévenu par Gmail comme avant. Un échec ne doit jamais annuler la réservation.
+    const notice = {
+      name,
+      email,
+      company,
+      situation,
+      budget,
+      message,
+      start: slot.start,
+      meetLink: event.meetLink,
+      eventLink: event.htmlLink,
+    }
     try {
-      await notifyHost(cfg, {
-        name,
-        email,
-        company,
-        situation,
-        budget,
-        message,
-        start: slot.start,
-        meetLink: event.meetLink,
-        eventLink: event.htmlLink,
-      })
+      if (resendEnabled()) await sendBookingMails(cfg, { ...notice, lang })
+      else await notifyHost(cfg, notice)
     } catch (error) {
-      console.error('[booking] mail à l’associé non envoyé', error instanceof Error ? error.message : error)
+      console.error('[booking] e-mails non envoyés', error instanceof Error ? error.message : error)
     }
 
     // Trace dans le back-office. Un échec ici ne doit pas annuler un rendez-vous déjà créé.

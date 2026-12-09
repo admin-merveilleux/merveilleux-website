@@ -17,16 +17,16 @@ const nextConfig = {
   },
   // Adresses des marchés préfixés (/en/pricing…) servies par src/app/(i18n)/l/[market]
   async rewrites() {
-    return { beforeFiles: localizedRewrites(markets) }
+    return {
+      beforeFiles: localizedRewrites(markets),
+      // Les médias du build sont servis tels quels depuis public/media ; tout autre
+      // /media/… (téléversé après le build) est lu par Payload dans le volume UPLOAD_DIR.
+      fallback: [{ source: '/media/:path*', destination: '/api/media/file/:path*' }],
+    }
   },
-  // Redirect old URLs for SEO preservation and route local media to static assets
+  // Redirect old URLs for SEO preservation
   async redirects() {
     return [
-      {
-        source: '/api/media/file/:path*',
-        destination: '/media/:path*',
-        permanent: false,
-      },
       {
         source: '/audit',
         destination: '/ameliorer-un-produit/audit-ux',

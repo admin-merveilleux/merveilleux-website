@@ -70,6 +70,12 @@ Pour conserver l'intégralité du trafic organique et du référencement histori
 
 ---
 
+## ✉️ E-mails
+
+Rendez-vous et e-book : templates Resend, variables d'environnement et décisions (dont l'absence d'e-mails prospect en anglais) dans [docs/emails.md](docs/emails.md).
+
+---
+
 ## 🚀 Démarrage Rapide
 
 ### 1. Variables d'environnement

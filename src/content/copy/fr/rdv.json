@@ -32,6 +32,7 @@
   "booking.recap@data": "{day} à {time}",
   "booking.change": "Modifier le créneau",
   "booking.note": "Gratuit · En visio · Sans engagement",
+  "form.privacy": "merveilleUX utilise vos coordonnées uniquement pour organiser ce rendez-vous et vous recontacter à ce sujet. Pour en savoir plus et exercer vos droits : <a href=\"/politique-de-confidentialite\">politique de confidentialité</a>.",
   "form.name@placeholder": "Prénom et nom *",
   "form.name@aria-label": "Prénom et nom",
   "form.email@placeholder": "Email *",

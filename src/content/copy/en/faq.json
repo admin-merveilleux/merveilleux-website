@@ -31,7 +31,7 @@
   "delais.summary_2": "How does a project work?",
   "delais.p_2": "First, a free 30-minute call with Célestin. If we can help, a second call with Jessy and Célestin to clarify your needs, then your quote. After the deposit, we show you the first screens within a few days. The software then moves forward step by step, until launch.",
   "delais.summary_3": "What if I don’t sign after the first call?",
-  "delais.p_3": "No problem. You leave with concrete ideas, whether we work together or not. And if we’re not the right people for you, we’ll tell you.",
+  "delais.p_3": "No problem. The call is there to help you see more clearly. And if we’re not the right people for you, we’ll tell you.",
   "delais.summary_4": "I don’t have a specification. Is that a problem?",
   "delais.p_4": "No. That’s exactly what the first two calls are for: understanding your business, what the software needs to do and who it’s for. You don’t need to write anything. Just show us how you work today.",
   "creer.h2": "Build software",
@@ -88,7 +88,7 @@
   "contact.span": "30 minutes with Célestin · By video",
   "contact.h2": "Another question? Ask us directly.",
   "contact.p": "Show us where you are: an idea, mockups, the way you work today or your live product. In 30 minutes, we’ll tell you honestly what we would simplify first.",
-  "contact.span_2": "<strong>Ideas you can use right away,</strong> even if we don’t end up working together.",
+  "contact.span_2": "<strong>No commitment:</strong> we get to grips with your project and look together at how to move forward.",
   "contact.span_3": "<strong>An honest opinion:</strong> if we’re not the right people for you, we’ll tell you.",
   "contact.span_4": "<strong>If we can help,</strong> a second call with Jessy, then your quote.",
   "contact.img@alt": "Célestin Lebéhot",
@@ -162,7 +162,7 @@
           "name": "What if I don’t sign after the first call?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No problem. You leave with concrete ideas, whether we work together or not. And if we’re not the right people for you, we’ll tell you."
+            "text": "No problem. The call is there to help you see more clearly. And if we’re not the right people for you, we’ll tell you."
           }
         },
         {
