@@ -182,5 +182,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og.chip": "Improve a product",
+  "og.title": "Your product is solid.",
+  "og.title_2": "Your demo should show it.",
+  "og.foot": "From €990 excl. VAT"
 }

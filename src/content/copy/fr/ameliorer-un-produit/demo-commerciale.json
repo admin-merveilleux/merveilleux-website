@@ -182,5 +182,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og.chip": "Améliorer un produit",
+  "og.title": "Votre produit est solide.",
+  "og.title_2": "Votre démo doit le montrer.",
+  "og.foot": "Dès 990 € HT"
 }

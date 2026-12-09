@@ -26,5 +26,9 @@
   "done.a": "Download the PDF",
   "s1.img@alt": "E-book: managing colours in a SaaS product",
   "s2.p": "Want to go further? See how we build the <a href=\"/ameliorer-un-produit/design-system\">Design System for your product</a>.",
-  "meta.jsonLd": []
+  "meta.jsonLd": [],
+  "og.chip": "Free e-book",
+  "og.title": "Managing colours",
+  "og.title_2": "in a SaaS product.",
+  "og.foot": "Free PDF guide (in French)"
 }

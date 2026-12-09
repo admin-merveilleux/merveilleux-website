@@ -170,5 +170,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og.chip": "Build software",
+  "og.title": "An online service",
+  "og.title_2": "your customers pay for.",
+  "og.foot": "From €7,800 excl. VAT"
 }

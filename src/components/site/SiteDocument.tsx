@@ -5,7 +5,7 @@ import { siteStyles } from './SiteChrome'
 /** Squelette HTML commun aux pages du site, quelle que soit la langue. */
 export function SiteDocument({ lang, children }: { lang: string; children: React.ReactNode }) {
   return (
-    <html lang={lang} data-theme="dark" className={fontClasses}>
+    <html lang={lang} data-theme="dark" className={fontClasses} suppressHydrationWarning>
       <head>
         <link rel="icon" href="/icon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" type="image/png" />

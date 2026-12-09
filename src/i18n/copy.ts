@@ -192,12 +192,36 @@ export function pageMetadata(id: string, market: MarketId): Metadata {
   // Francophones hors des pays listés → France ; tous les autres → l'international en anglais.
   if (hasPage(id, 'fr-FR')) languages.fr = SITE_URL + pageUrl(id, 'fr-FR')
   languages['x-default'] = SITE_URL + pageUrl(id, hasPage(id, internationalMarket) ? internationalMarket : 'fr-FR')
+  const title = copy['meta.title'] as string
+  const description = copy['meta.description'] as string
+  const url = SITE_URL + pageUrl(id, market)
   return {
-    title: copy['meta.title'] as string,
-    description: copy['meta.description'] as string,
-    alternates: { canonical: SITE_URL + pageUrl(id, market), languages },
+    title,
+    description,
+    alternates: { canonical: url, languages },
+    ...shareMetadata({ title, description, url, market, image: ogImageUrl(market, copy['og.title'] ? id : undefined) }),
     // Pages à partager par lien (ex. /rdv) : hors des moteurs de recherche.
     ...(copy['meta.noindex'] === true ? { robots: { index: false, follow: false } } : {}),
+  }
+}
+
+/** Image de partage générée par /og (A sans page, C pour une page qui a ses textes « og.* »). */
+export const ogImageUrl = (market: MarketId, id?: string) => `${SITE_URL}/og/${market}${id ? '/' + id : ''}`
+
+/** Balises Open Graph et Twitter communes (aperçu des liens sur LinkedIn, Slack, WhatsApp…). */
+export function shareMetadata(o: { title: string; description: string; url: string; market: MarketId; image: string; type?: 'website' | 'article' }): Metadata {
+  const image = { url: o.image, width: 1200, height: 630, alt: o.title }
+  return {
+    openGraph: {
+      type: o.type ?? 'website',
+      siteName: 'merveilleUX',
+      locale: ({ en: 'en_GB', fr: 'fr_FR' } as Record<string, string>)[markets[o.market].hreflang] ?? markets[o.market].hreflang.replace('-', '_'),
+      url: o.url,
+      title: o.title,
+      description: o.description,
+      images: [image],
+    },
+    twitter: { card: 'summary_large_image', title: o.title, description: o.description, images: [o.image] },
   }
 }
 

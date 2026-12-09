@@ -69,5 +69,9 @@
   "booking.error_load@data": "Impossible de charger les disponibilités. Écrivez-nous :",
   "booking.error_book@data": "La réservation a échoué. Écrivez-nous :",
   "booking.empty@data": "Aucun créneau disponible pour le moment. Écrivez-nous :",
-  "meta.jsonLd": []
+  "meta.jsonLd": [],
+  "og.chip": "30 minutes, en visio",
+  "og.title": "Réservez vos 30 minutes",
+  "og.title_2": "avec Célestin.",
+  "og.foot": "Gratuit et sans engagement"
 }

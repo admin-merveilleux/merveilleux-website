@@ -262,5 +262,29 @@
   "rendez-vous.p_3": "Sharing your screen, we spot what slows you down or costs you time.",
   "rendez-vous.b_4": "We tell you what to simplify first",
   "rendez-vous.p_4": "We look together at where to start.",
-  "rendez-vous.p_5": "If we can help, we set up a second call with Jessy to prepare your quote."
+  "rendez-vous.p_5": "If we can help, we set up a second call with Jessy to prepare your quote.",
+  "meta.jsonLd": [{
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://www.merveilleux.design/#studio",
+    "name": "merveilleUX",
+    "url": "https://www.merveilleux.design/",
+    "logo": "https://www.merveilleux.design/logo.svg",
+    "image": "https://www.merveilleux.design/home/assets/og.webp",
+    "description": "Product studio in Lyon and Paris: we build, improve and maintain custom software. Work directly with the two founders.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "8 place Antonin Poncet",
+      "postalCode": "69002",
+      "addressLocality": "Lyon",
+      "addressCountry": "FR"
+    },
+    "areaServed": [
+      "Lyon",
+      "Paris"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/company/merveilleux-design/"
+    ]
+  }]
 }

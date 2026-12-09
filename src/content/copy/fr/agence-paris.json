@@ -76,7 +76,7 @@
           "name": "merveilleUX, Agence à Paris",
           "url": "https://www.merveilleux.design/agence-paris/",
           "description": "Conception et développement de logiciels sur mesure à Paris.",
-          "image": "https://www.merveilleux.design/assets/celestin.png",
+          "image": "https://www.merveilleux.design/home/assets/celestin-avatar.webp",
           "priceRange": "dès 990 € HT",
           "address": {
             "@type": "PostalAddress",
@@ -151,5 +151,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og.chip": "Agence à Paris",
+  "og.title": "Vos logiciels sur mesure,",
+  "og.title_2": "conçus à Paris.",
+  "og.foot": "Avec Jessy Nankou"
 }

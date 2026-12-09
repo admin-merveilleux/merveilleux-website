@@ -97,5 +97,9 @@
   "contact.span_6": "Gratuit · En visio · Sans engagement",
   "contact.span_t": "Pas encore de produit en ligne ?",
   "contact.a_t_2": "Voir Créer un logiciel",
-  "meta.jsonLd": []
+  "meta.jsonLd": [],
+  "og.chip": "Améliorer un produit",
+  "og.title": "Votre produit est en ligne.",
+  "og.title_2": "Son UX décide de la suite.",
+  "og.foot": "Dès 990 € HT"
 }

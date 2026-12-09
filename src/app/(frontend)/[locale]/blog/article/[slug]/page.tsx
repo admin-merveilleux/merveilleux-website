@@ -5,6 +5,9 @@ import { getPayload } from 'payload'
 import config from '@payload-config'
 import { RichText, type JSXConvertersFunction } from '@payloadcms/richtext-lexical/react'
 import { getMediaUrl } from '@/utilities/getMediaUrl'
+import type { Metadata } from 'next'
+import { SITE_URL } from '@/i18n/markets'
+import { ogImageUrl, shareMetadata } from '@/i18n/copy'
 
 export const revalidate = 60
 
@@ -31,12 +34,50 @@ const customConverters: JSXConvertersFunction = ({ defaultConverters }) => ({
   },
 })
 
+const decodeSlug = (raw: string) => {
+  try {
+    return decodeURIComponent(raw).normalize('NFC')
+  } catch {
+    return raw
+  }
+}
+
+/** Titre, description et adresse canonique propres à chaque article (champs SEO de Payload, sinon titre et intro). */
+export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
+  const { locale, slug: rawSlug } = await params
+  const slug = decodeSlug(rawSlug)
+  const currentLocale = (locale === 'en' ? 'en' : 'fr') as 'fr' | 'en'
+  try {
+    const payload = await getPayload({ config })
+    const { docs } = await payload.find({ collection: 'articles', locale: currentLocale, where: { slug: { equals: slug } }, depth: 1, limit: 1 })
+    const a = docs[0] as any
+    if (!a) return { title: 'Page introuvable | merveilleUX', robots: { index: false } }
+    const title = a.meta?.title || `${a.title} | merveilleUX`
+    const description = a.meta?.description || (a.intro ? String(a.intro).slice(0, 160) : undefined)
+    const own = typeof a.meta?.image === 'object' && a.meta.image?.url ? getMediaUrl(a.meta.image.url) : undefined
+    const market = currentLocale === 'en' ? 'en' : 'fr-FR'
+    // Image de l'article si elle existe (champ SEO de Payload), sinon l'image de partage par défaut (A).
+    const image = own ? (own.startsWith('/') ? SITE_URL + own : own) : ogImageUrl(market)
+    const url = `${SITE_URL}/${currentLocale}/blog/article/${encodeURIComponent(slug)}`
+    return {
+      title,
+      description,
+      alternates: { canonical: url },
+      ...shareMetadata({ title, description: description ?? '', url, market, image, type: 'article' }),
+    }
+  } catch {
+    return {}
+  }
+}
+
 export default async function ArticleDetailPage({
   params,
 }: {
   params: Promise<{ locale: string; slug: string }>
 }) {
-  const { locale, slug } = await params
+  const { locale, slug: rawSlug } = await params
+  // Next transmet le segment encodé (é → %C3%A9) : on le décode pour retrouver les slugs accentués.
+  const slug = decodeSlug(rawSlug)
   const currentLocale = (locale === 'en' ? 'en' : 'fr') as 'fr' | 'en'
 
   const payload = await getPayload({ config })

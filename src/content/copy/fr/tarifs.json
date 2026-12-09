@@ -199,5 +199,9 @@
   "contact.span_5": "Stratégie, métier & rentabilité",
   "contact.a_t": "Réserver mes 30 minutes",
   "contact.span_6": "Gratuit · En visio · Sans engagement",
-  "meta.jsonLd": []
+  "meta.jsonLd": [],
+  "og.chip": "Tarifs",
+  "og.title": "Combien coûte votre logiciel,",
+  "og.title_2": "à créer ou à améliorer ?",
+  "og.foot": "Prix publics, dès 990 € HT"
 }

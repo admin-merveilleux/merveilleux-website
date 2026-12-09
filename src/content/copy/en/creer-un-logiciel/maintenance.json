@@ -184,5 +184,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og.chip": "Build software",
+  "og.title": "Your software kept up to date,",
+  "og.title_2": "without lifting a finger.",
+  "og.foot": "Monthly maintenance"
 }

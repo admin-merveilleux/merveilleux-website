@@ -3,8 +3,28 @@ import Link from 'next/link'
 import { getPayload } from 'payload'
 import config from '@payload-config'
 import { getMediaUrl } from '@/utilities/getMediaUrl'
+import type { Metadata } from 'next'
+import { SITE_URL } from '@/i18n/markets'
+import { ogImageUrl, shareMetadata } from '@/i18n/copy'
 
 export const revalidate = 60 // Revalidate every minute
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params
+  const en = locale === 'en'
+  const title = en ? 'Blog: SaaS product and UX insights | merveilleUX' : 'Blog : produit SaaS, UX et design | merveilleUX'
+  const description = en
+    ? 'Practical guides and UX strategies to grow adoption and scale your SaaS product.'
+    : 'Guides pratiques et stratégies UX pour faire adopter, retenir et grandir votre produit SaaS.'
+  const url = `${SITE_URL}/${en ? 'en' : 'fr'}/blog`
+  const market = en ? 'en' : 'fr-FR'
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    ...shareMetadata({ title, description, url, market, image: ogImageUrl(market, 'blog') }),
+  }
+}
 
 export default async function BlogListingPage({
   params,

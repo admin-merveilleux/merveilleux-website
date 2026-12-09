@@ -199,5 +199,9 @@
   "contact.span_5": "Strategy, business & profitability",
   "contact.a_t": "Book my 30 minutes",
   "contact.span_6": "Free · By video · No commitment",
-  "meta.jsonLd": []
+  "meta.jsonLd": [],
+  "og.chip": "Pricing",
+  "og.title": "What does your software cost,",
+  "og.title_2": "to build or to improve?",
+  "og.foot": "Public prices, from €990 excl. VAT"
 }
