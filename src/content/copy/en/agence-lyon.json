@@ -189,5 +189,9 @@
         }
       ]
     }
-  ]
+  ],
+  "og.chip": "Studio in Lyon",
+  "og.title": "Custom software,",
+  "og.title_2": "designed in Lyon.",
+  "og.foot": "With Célestin Lebéhot"
 }

@@ -3,9 +3,36 @@ import { markets } from './src/i18n/markets.mjs'
 import { localizedRewrites } from './src/i18n/routes.mjs'
 
 /** @type {import('next').NextConfig} */
+// Ancien site → nouveau site. Chaque adresse est redirigée avec et sans le préfixe /fr
+// (les articles du blog contiennent encore des liens en /fr/services/…).
+const OLD_SITE = {
+  '/services': '/ameliorer-un-produit',
+  '/services/audit-ux': '/ameliorer-un-produit/audit-ux',
+  '/services/design-system': '/ameliorer-un-produit/design-system',
+  '/services/maquettes': '/ameliorer-un-produit/demo-commerciale',
+  '/services/gamification': '/ameliorer-un-produit/onboarding',
+  '/services/partenaires': '/tarifs',
+  '/portfolio': '/realisations',
+  '/outils': '/outils/e-book-gestion-couleurs-saas',
+  '/outils/consultation': '/contact',
+  '/outils/newsletter': '/fr/blog',
+  '/agence': '/agence',
+  '/contact': '/contact',
+  '/tarifs': '/tarifs',
+  '/mentions-legales': '/mentions-legales',
+  '/outils/e-book-gestion-couleurs-saas': '/outils/e-book-gestion-couleurs-saas',
+}
+function oldSiteRedirects() {
+  return Object.entries(OLD_SITE).flatMap(([from, to]) => [
+    ...(from === to ? [] : [{ source: from, destination: to, permanent: true }]),
+    { source: '/fr' + from, destination: to, permanent: true },
+  ])
+}
+
 const nextConfig = {
   experimental: {
     agentUpgrade: 'security',
+    globalNotFound: true,
   },
   images: {
     remotePatterns: [
@@ -53,6 +80,8 @@ const nextConfig = {
         destination: '/ameliorer-un-produit/onboarding',
         permanent: true,
       },
+      // Adresses de l'ancien site (sitemap de www.merveilleux.design, déc. 2026), avec ou sans /fr
+      ...oldSiteRedirects(),
     ]
   },
 }

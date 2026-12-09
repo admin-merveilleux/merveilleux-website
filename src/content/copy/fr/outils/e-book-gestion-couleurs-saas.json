@@ -26,5 +26,9 @@
   "done.a": "Télécharger le PDF",
   "s1.img@alt": "E-book Gestion des couleurs SaaS",
   "s2.p": "Besoin d'aller plus loin ? Découvrez comment nous créons le <a href=\"/ameliorer-un-produit/design-system\">Design System de votre produit</a>.",
-  "meta.jsonLd": []
+  "meta.jsonLd": [],
+  "og.chip": "E-book gratuit",
+  "og.title": "Gérer les couleurs",
+  "og.title_2": "d’un produit SaaS.",
+  "og.foot": "Guide gratuit en PDF"
 }

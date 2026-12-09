@@ -69,5 +69,9 @@
   "booking.error_load@data": "Couldn’t load availability. Write to us:",
   "booking.error_book@data": "Booking failed. Write to us:",
   "booking.empty@data": "No slots available right now. Write to us:",
-  "meta.jsonLd": []
+  "meta.jsonLd": [],
+  "og.chip": "30 minutes, by video",
+  "og.title": "Book your 30 minutes",
+  "og.title_2": "with Célestin.",
+  "og.foot": "Free, no commitment"
 }
