@@ -3,7 +3,7 @@
   "meta.description": "A Design System so your developers, and their AI tools, ship consistent screens faster. Designed with your team, ready to build. Most between €2,500 and €8,000 excl. VAT.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>Design System</span>",
-  "s1.span": "Improve a product · Design System",
+  "s1.span": "SaaS Design System · Components & tokens",
   "s1.h1": "A Design System so your product <span class=\"serif\">stays simple as it grows.</span>",
   "s1.p": "Without a shared base, every new feature adds its own buttons, colours and rules. A Design System is the library of your product’s interface components, with rules for using them. We build it so your developers, and the AI tools they use, ship consistent screens faster.",
   "s1.a_t": "Book my 30 minutes",
