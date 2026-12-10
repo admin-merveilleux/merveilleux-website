@@ -62,16 +62,16 @@ export type SupportedTimezones =
   | 'Pacific/Fiji';
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "LexicalNodes_5E529696".
+ * via the `definition` "LexicalNodes_BC1FF2F2".
  */
-export type LexicalNodes_5E529696 =
+export type LexicalNodes_BC1FF2F2 =
   | SerializedTextNode
   | SerializedTabNode
   | SerializedLineBreakNode
-  | SerializedParagraphNode<LexicalNodes_5E529696>
+  | SerializedParagraphNode<LexicalNodes_BC1FF2F2>
   | SerializedHorizontalRuleNode
   | SerializedUploadNode<'media'>
-  | SerializedQuoteNode<LexicalNodes_5E529696>
+  | SerializedQuoteNode<LexicalNodes_BC1FF2F2>
   | SerializedRelationshipNode<
       | 'users'
       | 'pages'
@@ -80,8 +80,6 @@ export type LexicalNodes_5E529696 =
       | 'tags'
       | 'authors'
       | 'article-ctas'
-      | 'services'
-      | 'case-studies'
       | 'booking-hosts'
       | 'reservations'
       | 'payload-kv'
@@ -89,24 +87,24 @@ export type LexicalNodes_5E529696 =
       | 'payload-preferences'
       | 'payload-migrations'
     >
-  | SerializedAutoLinkNode<LexicalNodes_5E529696, LexicalLinkFields>
-  | SerializedLinkNode<LexicalNodes_5E529696, LexicalLinkFields>
-  | SerializedListNode<LexicalNodes_5E529696>
-  | SerializedListItemNode<LexicalNodes_5E529696>
-  | SerializedHeadingNode<LexicalNodes_5E529696>;
+  | SerializedAutoLinkNode<LexicalNodes_BC1FF2F2, LexicalLinkFields>
+  | SerializedLinkNode<LexicalNodes_BC1FF2F2, LexicalLinkFields>
+  | SerializedListNode<LexicalNodes_BC1FF2F2>
+  | SerializedListItemNode<LexicalNodes_BC1FF2F2>
+  | SerializedHeadingNode<LexicalNodes_BC1FF2F2>;
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "LexicalNodes_20C959C8".
+ * via the `definition` "LexicalNodes_A4FCF16A".
  */
-export type LexicalNodes_20C959C8 =
+export type LexicalNodes_A4FCF16A =
   | SerializedTextNode
   | SerializedTabNode
   | SerializedLineBreakNode
-  | SerializedParagraphNode<LexicalNodes_20C959C8>
+  | SerializedParagraphNode<LexicalNodes_A4FCF16A>
   | SerializedHorizontalRuleNode
-  | SerializedHeadingNode<LexicalNodes_20C959C8, 'h2' | 'h3' | 'h4'>
+  | SerializedHeadingNode<LexicalNodes_A4FCF16A, 'h2' | 'h3' | 'h4'>
   | SerializedUploadNode<'media'>
-  | SerializedQuoteNode<LexicalNodes_20C959C8>
+  | SerializedQuoteNode<LexicalNodes_A4FCF16A>
   | SerializedRelationshipNode<
       | 'users'
       | 'pages'
@@ -115,8 +113,6 @@ export type LexicalNodes_20C959C8 =
       | 'tags'
       | 'authors'
       | 'article-ctas'
-      | 'services'
-      | 'case-studies'
       | 'booking-hosts'
       | 'reservations'
       | 'payload-kv'
@@ -124,10 +120,10 @@ export type LexicalNodes_20C959C8 =
       | 'payload-preferences'
       | 'payload-migrations'
     >
-  | SerializedAutoLinkNode<LexicalNodes_20C959C8, LexicalLinkFields>
-  | SerializedLinkNode<LexicalNodes_20C959C8, LexicalLinkFields>
-  | SerializedListNode<LexicalNodes_20C959C8>
-  | SerializedListItemNode<LexicalNodes_20C959C8>;
+  | SerializedAutoLinkNode<LexicalNodes_A4FCF16A, LexicalLinkFields>
+  | SerializedLinkNode<LexicalNodes_A4FCF16A, LexicalLinkFields>
+  | SerializedListNode<LexicalNodes_A4FCF16A>
+  | SerializedListItemNode<LexicalNodes_A4FCF16A>;
 /**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "LexicalNodes_3DE324E4".
@@ -155,8 +151,6 @@ export interface Config {
     tags: Tag;
     authors: Author;
     'article-ctas': ArticleCta;
-    services: Service;
-    'case-studies': CaseStudy;
     'booking-hosts': BookingHost;
     reservations: Reservation;
     'payload-kv': PayloadKv;
@@ -175,8 +169,6 @@ export interface Config {
     tags: TagsSelect<false> | TagsSelect<true>;
     authors: AuthorsSelect<false> | AuthorsSelect<true>;
     'article-ctas': ArticleCtasSelect<false> | ArticleCtasSelect<true>;
-    services: ServicesSelect<false> | ServicesSelect<true>;
-    'case-studies': CaseStudiesSelect<false> | CaseStudiesSelect<true>;
     'booking-hosts': BookingHostsSelect<false> | BookingHostsSelect<true>;
     reservations: ReservationsSelect<false> | ReservationsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
@@ -364,7 +356,7 @@ export interface Page {
     ctaLabel?: string | null;
     ctaLink?: string | null;
   };
-  content?: LexicalRichText<LexicalNodes_5E529696> | null;
+  content?: LexicalRichText<LexicalNodes_BC1FF2F2> | null;
   meta?: {
     title?: string | null;
     description?: string | null;
@@ -421,7 +413,7 @@ export interface Article {
   intro?: string | null;
   mainImage?: (number | null) | Media;
   altImage?: string | null;
-  content?: LexicalRichText<LexicalNodes_20C959C8> | null;
+  content?: LexicalRichText<LexicalNodes_A4FCF16A> | null;
   /**
    * Si aucun article n’est sélectionné, la sélection automatique par tags/catégorie prendra le relais.
    */
@@ -550,106 +542,6 @@ export interface Tag {
   id: number;
   name: string;
   slug: string;
-  createdBy?: {
-    relationTo: 'users';
-    value: number | User;
-  } | null;
-  updatedBy?: {
-    relationTo: 'users';
-    value: number | User;
-  } | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "services".
- */
-export interface Service {
-  id: number;
-  title: string;
-  slug: string;
-  shortDescription?: string | null;
-  icon?: (number | null) | Media;
-  heroImage?: (number | null) | Media;
-  content?: LexicalRichText<LexicalNodes_5E529696> | null;
-  benefits?:
-    | {
-        title: string;
-        description?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  deliverables?:
-    | {
-        title: string;
-        description?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  order?: number | null;
-  meta?: {
-    title?: string | null;
-    description?: string | null;
-    /**
-     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
-     */
-    image?: (number | null) | Media;
-  };
-  createdBy?: {
-    relationTo: 'users';
-    value: number | User;
-  } | null;
-  updatedBy?: {
-    relationTo: 'users';
-    value: number | User;
-  } | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "case-studies".
- */
-export interface CaseStudy {
-  id: number;
-  clientName: string;
-  title: string;
-  slug: string;
-  featured?: boolean | null;
-  order?: number | null;
-  services?: (number | Service)[] | null;
-  coverImage?: (number | null) | Media;
-  clientLogo?: (number | null) | Media;
-  summary?: string | null;
-  metrics?:
-    | {
-        value: string;
-        label: string;
-        id?: string | null;
-      }[]
-    | null;
-  challenge?: LexicalRichText<LexicalNodes_5E529696> | null;
-  solution?: LexicalRichText<LexicalNodes_5E529696> | null;
-  results?: LexicalRichText<LexicalNodes_5E529696> | null;
-  testimonialQuote?: string | null;
-  testimonialAuthor?: string | null;
-  testimonialRole?: string | null;
-  screens?:
-    | {
-        image: number | Media;
-        caption?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  meta?: {
-    title?: string | null;
-    description?: string | null;
-    /**
-     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
-     */
-    image?: (number | null) | Media;
-  };
   createdBy?: {
     relationTo: 'users';
     value: number | User;
@@ -808,14 +700,6 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'article-ctas';
         value: number | ArticleCta;
-      } | null)
-    | ({
-        relationTo: 'services';
-        value: number | Service;
-      } | null)
-    | ({
-        relationTo: 'case-studies';
-        value: number | CaseStudy;
       } | null)
     | ({
         relationTo: 'booking-hosts';
@@ -1130,90 +1014,6 @@ export interface ArticleCtasSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "services_select".
- */
-export interface ServicesSelect<T extends boolean = true> {
-  title?: T;
-  slug?: T;
-  shortDescription?: T;
-  icon?: T;
-  heroImage?: T;
-  content?: T;
-  benefits?:
-    | T
-    | {
-        title?: T;
-        description?: T;
-        id?: T;
-      };
-  deliverables?:
-    | T
-    | {
-        title?: T;
-        description?: T;
-        id?: T;
-      };
-  order?: T;
-  meta?:
-    | T
-    | {
-        title?: T;
-        description?: T;
-        image?: T;
-      };
-  createdBy?: T;
-  updatedBy?: T;
-  updatedAt?: T;
-  createdAt?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "case-studies_select".
- */
-export interface CaseStudiesSelect<T extends boolean = true> {
-  clientName?: T;
-  title?: T;
-  slug?: T;
-  featured?: T;
-  order?: T;
-  services?: T;
-  coverImage?: T;
-  clientLogo?: T;
-  summary?: T;
-  metrics?:
-    | T
-    | {
-        value?: T;
-        label?: T;
-        id?: T;
-      };
-  challenge?: T;
-  solution?: T;
-  results?: T;
-  testimonialQuote?: T;
-  testimonialAuthor?: T;
-  testimonialRole?: T;
-  screens?:
-    | T
-    | {
-        image?: T;
-        caption?: T;
-        id?: T;
-      };
-  meta?:
-    | T
-    | {
-        title?: T;
-        description?: T;
-        image?: T;
-      };
-  createdBy?: T;
-  updatedBy?: T;
-  updatedAt?: T;
-  createdAt?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "booking-hosts_select".
  */
 export interface BookingHostsSelect<T extends boolean = true> {
@@ -1511,8 +1311,6 @@ export interface CollectionQueryWidget {
       | 'tags'
       | 'authors'
       | 'article-ctas'
-      | 'services'
-      | 'case-studies'
       | 'booking-hosts'
       | 'reservations';
     where?:
@@ -1546,8 +1344,6 @@ export interface ActivityWidget {
           | 'tags'
           | 'authors'
           | 'article-ctas'
-          | 'services'
-          | 'case-studies'
           | 'booking-hosts'
           | 'reservations'
         )[]

@@ -14,8 +14,6 @@ import { Articles } from '@/collections/Articles'
 import { Categories } from '@/collections/Categories'
 import { Tags } from '@/collections/Tags'
 import { Authors } from '@/collections/Authors'
-import { Services } from '@/collections/Services'
-import { CaseStudies } from '@/collections/CaseStudies'
 import { ArticleCTAs } from '@/collections/ArticleCTAs'
 import { BookingHosts } from '@/collections/BookingHosts'
 import { Reservations } from '@/collections/Reservations'
@@ -62,8 +60,6 @@ export default buildConfig({
     Tags,
     Authors,
     ArticleCTAs,
-    Services,
-    CaseStudies,
     BookingHosts,
     Reservations,
   ],
@@ -129,9 +125,9 @@ export default buildConfig({
 
   plugins: [
     seoPlugin({
-      collections: ['pages', 'articles', 'services', 'case-studies'],
+      collections: ['pages', 'articles'],
       uploadsCollection: 'media',
-      generateTitle: ({ doc }) => `${doc?.title} | Merveilleux Design`,
+      generateTitle: ({ doc }) => `${doc?.title} | merveilleUX`,
       generateDescription: ({ doc }) => doc?.meta?.description || '',
       generateURL: ({ doc, collectionSlug, locale }) => {
         const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.merveilleux.design'
