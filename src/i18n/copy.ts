@@ -179,8 +179,101 @@ export function renderTemplate(name: string, market: MarketId, page: string = na
 }
 
 export function jsonLd(id: string, market: MarketId): unknown[] {
-  const v = loadCopy(id, market)['meta.jsonLd']
-  return Array.isArray(v) ? v : []
+  const copy = loadCopy(id, market)
+  const v = copy['meta.jsonLd']
+  const own = Array.isArray(v) ? v : []
+  return copy['meta.noindex'] === true ? own : [siteGraph(id, market, copy), ...own]
+}
+
+/** Identifiants partagés par toutes les données structurées du site (accueil, articles, pages auteur). */
+export const STUDIO_ID = `${SITE_URL}/#studio`
+export const WEBSITE_ID = `${SITE_URL}/#website`
+
+/** Pages d'offre : décrites comme un service (Service) fourni par le studio. */
+const isOffer = (id: string) => /^(creer-un-logiciel|ameliorer-un-produit)\/.+/.test(id)
+
+/** Titre court : « Audit UX de votre SaaS, dès 990 € HT | merveilleUX » → « Audit UX de votre SaaS, dès 990 € HT ». */
+const shortTitle = (t: unknown) => String(t ?? '').split(' | ')[0].trim()
+
+/** Nom court pour le fil d'Ariane et le service : « Tarifs : prix d’un logiciel… » → « Tarifs ». */
+const crumbName = (t: unknown) => shortTitle(t).split(/\s?:\s|,\s/)[0].trim()
+
+const AREA: Partial<Record<CountryId | 'INT', string>> = { FR: 'France', BE: 'Belgium', CH: 'Switzerland', CA: 'Canada', US: 'United States' }
+
+/**
+ * Données structurées communes à chaque page : le site (WebSite), la page (WebPage), son fil d'Ariane
+ * (BreadcrumbList) et, sur les pages d'offre, le service. Tout renvoie au studio décrit sur l'accueil (#studio),
+ * pour que moteurs et IA relient chaque page à la même entreprise.
+ */
+function siteGraph(id: string, market: MarketId, copy: Copy) {
+  const { lang, hreflang, country } = markets[market]
+  const url = SITE_URL + pageUrl(id, market)
+  const homeUrl = SITE_URL + pageUrl('home', market)
+  const nav = loadCopy('_nav', market)
+  const graph: Record<string, unknown>[] = [
+    {
+      '@type': 'WebSite',
+      '@id': WEBSITE_ID,
+      url: `${SITE_URL}/`,
+      name: 'merveilleUX',
+      publisher: { '@id': STUDIO_ID },
+      inLanguage: ['fr', 'en'],
+    },
+  ]
+  // L'accueil décrit déjà le studio en entier ; ailleurs, une référence suffit à relier la page.
+  if (id !== 'home') graph.push({ '@type': 'ProfessionalService', '@id': STUDIO_ID, name: 'merveilleUX', url: `${SITE_URL}/` })
+
+  const crumbs: { name: string; url: string }[] = []
+  if (id !== 'home') {
+    crumbs.push({ name: lang === 'fr' ? 'Accueil' : 'Home', url: homeUrl })
+    const parent = id.includes('/') ? id.split('/')[0] : undefined
+    const hubLabel: Record<string, unknown> = {
+      'creer-un-logiciel': nav['nav-links.a'],
+      'ameliorer-un-produit': nav['nav-links.a_2'],
+      realisations: nav['nav-links.a_3'],
+      tarifs: nav['nav-links.a_4'],
+      agence: nav['nav-links.a_5'],
+    }
+    if (parent && parent in routes && hasPage(parent, market)) {
+      crumbs.push({ name: String(hubLabel[parent] ?? crumbName(loadCopy(parent, market)['meta.title'])), url: SITE_URL + pageUrl(parent, market) })
+    }
+    crumbs.push({ name: String(hubLabel[id] ?? crumbName(copy['meta.title'])), url })
+  }
+
+  graph.push({
+    '@type': 'WebPage',
+    '@id': `${url}#page`,
+    url,
+    name: shortTitle(copy['meta.title']),
+    description: copy['meta.description'],
+    inLanguage: hreflang,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': STUDIO_ID },
+    ...(crumbs.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
+    ...(isOffer(id) ? { mainEntity: { '@id': `${url}#service` } } : {}),
+  })
+  if (crumbs.length) {
+    graph.push({
+      '@type': 'BreadcrumbList',
+      '@id': `${url}#breadcrumb`,
+      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })),
+    })
+  }
+  if (isOffer(id)) {
+    const area = AREA[country as CountryId]
+    graph.push({
+      '@type': 'Service',
+      '@id': `${url}#service`,
+      name: crumbName(copy['meta.title']),
+      description: copy['meta.description'],
+      url,
+      provider: { '@id': STUDIO_ID },
+      ...(crumbs.length > 2 ? { category: crumbs[1].name } : {}),
+      areaServed: area ? { '@type': 'Country', name: area } : { '@type': 'Place', name: 'Europe' },
+      availableLanguage: ['fr', 'en'],
+    })
+  }
+  return { '@context': 'https://schema.org', '@graph': graph }
 }
 
 export function pageMetadata(id: string, market: MarketId): Metadata {

@@ -292,6 +292,8 @@
     },
     "email": "hello@merveilleux.design",
     "telephone": "+33695426341",
+    "slogan": "Des logiciels merveilleusement simples",
+    "knowsAbout": ["Conception de logiciels sur mesure", "Logiciel métier", "Application web", "SaaS B2B", "Design produit", "UX design", "UI design", "Audit UX", "Refonte UX", "Design system", "Onboarding SaaS", "Remplacer Excel par un logiciel", "Maintenance et hébergement de logiciels", "Crédit d'Impôt Innovation"],
     "founder": [
       {
         "@type": "Person",
