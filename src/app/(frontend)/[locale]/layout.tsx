@@ -16,7 +16,24 @@ export function generateStaticParams() {
 }
 
 // Le sélecteur de langue du menu suit les balises hreflang de la page (ex. l'article dans l'autre langue).
-const langLinks = `document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.nav-lang a[data-market],.lang-switch-menu a[data-market]').forEach(function(a){var l=document.querySelector('link[rel="alternate"][hreflang="'+a.getAttribute('hreflang')+'"]')||document.querySelector('link[rel="alternate"][hreflang="'+a.getAttribute('lang')+'"]');if(l)a.href=new URL(l.href).pathname})})`
+// Recalculé à chaque changement de page sans rechargement (navigation Next) et juste avant le clic.
+// Sans version dans l'autre langue : le blog de cette langue. Pour la langue affichée : la page elle-même.
+const langLinks = `(function(){
+var SEL='.nav-lang a[data-market],.lang-switch-menu a[data-market]';
+function alt(h){return h?document.querySelector('link[rel="alternate"][hreflang="'+h+'"]'):null}
+function sync(){
+  var cur=document.documentElement.lang;
+  document.querySelectorAll(SEL).forEach(function(a){
+    var lang=a.getAttribute('lang')||'';
+    var l=alt(a.getAttribute('hreflang'))||alt(lang);
+    if(l){a.setAttribute('href',new URL(l.href).pathname);return}
+    a.setAttribute('href',lang===cur?location.pathname:(lang==='en'?'/en/blog':'/fr/blog'));
+  });
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sync);else sync();
+new MutationObserver(sync).observe(document.documentElement,{childList:true,subtree:true});
+['pointerdown','focusin','keydown'].forEach(function(t){document.addEventListener(t,function(e){if(e.target.closest&&e.target.closest(SEL))sync()},true)});
+})()`
 
 export default async function BlogLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params
