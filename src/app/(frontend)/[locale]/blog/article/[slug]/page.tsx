@@ -78,9 +78,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     if (!a) return { title: 'Page introuvable | merveilleUX', robots: { index: false } }
     const title = a.meta?.title || `${a.title} | merveilleUX`
     const description = a.meta?.description || (a.intro ? String(a.intro).slice(0, 160) : undefined)
-    const own = typeof a.meta?.image === 'object' && a.meta.image?.url ? getMediaUrl(a.meta.image.url) : undefined
+    // Image de partage : celle du champ SEO si elle est renseignée, sinon l'image principale de l'article.
+    // Les SVG ne s'affichent pas sur les réseaux sociaux : dans ce cas on garde l'image par défaut.
+    const pick = (m: any) => (typeof m === 'object' && m?.url && !/\.svg(\?|$)/i.test(m.url) ? getMediaUrl(m.url) : undefined)
+    const own = pick(a.meta?.image) ?? pick(a.mainImage)
     const market = currentLocale === 'en' ? 'en' : 'fr-FR'
-    // Image de l'article si elle existe (champ SEO de Payload), sinon l'image de partage par défaut (A).
+    // Image de l'article si elle existe, sinon l'image de partage par défaut (A).
     const image = own ? (own.startsWith('/') ? SITE_URL + own : own) : ogImageUrl(market)
     const url = articleUrl(currentLocale, slug)
     // Chaque langue est canonique sur elle-même et déclare sa version dans l'autre langue (hreflang).

@@ -46,7 +46,7 @@
 .article-cover { border-radius: var(--r-2xl); overflow: hidden; margin-bottom: var(--sp-40); }
 .article-cover img { width: 100%; height: auto; display: block; }
 
-.article-chapeau { font-weight: 400; font-size: var(--fs-h3); line-height: 1.4; color: var(--text); padding: var(--sp-4) 0 var(--sp-4) var(--sp-24); border-left: 2px solid var(--highlight); margin-bottom: 52px; }
+.article-chapeau { font-weight: 400; font-size: var(--fs-20); line-height: 1.55; color: var(--text); padding: var(--sp-4) 0 var(--sp-4) var(--sp-24); border-left: 2px solid var(--highlight); margin-bottom: 52px; }
 
 /* Corps (Lexical) */
 .rich-text-content { font-size: var(--fs-17); line-height: 1.8; color: var(--text-2); font-weight: 300; }

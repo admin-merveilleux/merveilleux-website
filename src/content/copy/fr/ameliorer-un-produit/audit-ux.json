@@ -46,7 +46,7 @@
   "s3.li_6": "L’audit de tout le produit d’un coup (sur devis si vous en avez besoin)",
   "s4.span": "<b>03</b> · Ce que vous recevez",
   "s4.h2": "Un écran, le principe en cause, notre recommandation.",
-  "s4.figcaption": "À fournir : extrait anonymisé d’un livrable d’audit (écran annoté, heuristique, recommandation)<code>assets/audit-extrait.webp</code>",
+  "s4.img@alt": "Extrait d’un livrable d’audit UX pour un client exemple : une ligne de tableau avec la capture annotée, le problème, sa criticité, sa catégorie Nielsen et la recommandation",
   "s5.span": "<b>04</b> · Comment ça se passe",
   "s5.h2": "Un parcours analysé, des priorités claires.",
   "s5.strong": "Appel de 30 min",

@@ -493,6 +493,11 @@
   .pg .faq-group > h2 { position: static; }
   .pg .contact-form-box { position: static; }
 }
+/* Tablette : une carte par ligne, photo plus étroite pour que la tête ne recouvre pas la carte précédente. */
+@media (min-width: 641px) and (max-width: 860px) {
+  .pg .portrait { grid-template-columns: minmax(0, 36%) 1fr; }
+  .pg .portraits { gap: calc(16vw + 8px); padding-top: calc(14vw + 8px); }
+}
 @media (max-width: 860px) {
   .pg section { padding-top: var(--sp-72); }
   .pg > section:last-of-type { padding-bottom: var(--sp-72); }
@@ -529,6 +534,8 @@
   .pg .portrait { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; padding: 0 var(--sp-22); border-radius: var(--r-xl); }
   .pg .portrait-photo { width: min(260px, 70%); }
   .pg .portrait figcaption { align-items: center; }
+  /* La tête dépasse d’environ 130 px au-dessus de la carte : on garde assez de place pour ne pas recouvrir le texte de la carte précédente. */
+  .pg .portraits { gap: 160px; padding-top: 140px; }
   .pg .portrait blockquote::before { left: 50%; translate: -50% 0; }
   .pg .faq-acc-item summary { font-size: var(--fs-16); padding: var(--sp-18) 0; }
   .pg .faq-acc-item p { padding-right: 0; }

@@ -46,7 +46,7 @@
   "s3.li_6": "Auditing the whole product at once (quoted separately if you need it)",
   "s4.span": "<b>03</b> · What you get",
   "s4.h2": "A screen, the principle at stake, our recommendation.",
-  "s4.figcaption": "To supply: anonymised extract of an audit deliverable (annotated screen, heuristic, recommendation)<code>assets/audit-extrait.webp</code>",
+  "s4.img@alt": "Extract of a UX audit deliverable for an example client: one table row with the annotated screenshot, the issue, its severity, its Nielsen category and the recommendation",
   "s5.span": "<b>04</b> · How it works",
   "s5.h2": "One journey reviewed, clear priorities.",
   "s5.strong": "30-min call",
