@@ -7,6 +7,7 @@ import { RichText, type JSXConvertersFunction } from '@payloadcms/richtext-lexic
 import { getMediaUrl } from '@/utilities/getMediaUrl'
 import type { Metadata } from 'next'
 import { SITE_URL } from '@/i18n/markets'
+import { routes } from '@/i18n/routes.mjs'
 import { ogImageUrl, shareMetadata } from '@/i18n/copy'
 import { AUTHOR_AVATARS, AUTHOR_COLORS, authorName as displayName, authorRole as displayRole } from '@/lib/authors'
 import { authorPath, profileByName } from '@/lib/author-profiles'
@@ -101,6 +102,20 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   } catch {
     return {}
   }
+}
+
+/**
+ * L'adresse du bouton d'un encart n'est pas traduite dans Payload : on la convertit vers la langue de la page
+ * quand elle correspond à une page du site (ex. /en/improve-a-product/onboarding → /ameliorer-un-produit/onboarding en FR).
+ */
+function localizeCtaUrl(url: string, locale: 'fr' | 'en'): string {
+  if (!url.startsWith('/')) return url
+  const [pathPart, hash = ''] = url.split('#')
+  const path = pathPart.replace(/^\/en(?=\/|$)/, '') || '/'
+  const r = Object.values(routes as Record<string, { fr: string; en: string }>).find((x) => x.fr === path || x.en === path)
+  if (!r) return url
+  const out = locale === 'en' ? (r.en === '/' ? '/en' : '/en' + r.en) : r.fr
+  return hash ? `${out}#${hash}` : out
 }
 
 export default async function ArticleDetailPage({
@@ -353,7 +368,7 @@ export default async function ArticleDetailPage({
       )}
 
       {/* Call To Action Encart (Article-CTA) */}
-      {cta && (
+      {cta && (cta.title || cta.subtitle || cta.text) && (
         <aside className="article-cta-box glass" aria-label="Call to action">
           {cta.badge && <span className="article-cta-badge">{cta.badge}</span>}
           {cta.title && <p className="article-cta-title">{cta.title}</p>}
@@ -361,7 +376,7 @@ export default async function ArticleDetailPage({
           {cta.text && <p className="article-cta-text">{cta.text}</p>}
           {cta.buttonText && cta.buttonUrl && (
             <a
-              href={cta.buttonUrl}
+              href={localizeCtaUrl(cta.buttonUrl, currentLocale)}
               className="btn btn--primary article-cta-btn"
               target={cta.buttonUrl.startsWith('http') ? '_blank' : undefined}
               rel={cta.buttonUrl.startsWith('http') ? 'noopener noreferrer' : undefined}

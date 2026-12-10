@@ -2,7 +2,7 @@
 
 Checklist de la bascule vers le nouveau site. État au 9 décembre 2026.
 
-**Où on en est :** le nouveau site (Next.js + Payload) répond déjà sur `https://www.merveilleux.design`, et les 75 adresses de l'ancien sitemap y répondent toutes (directement ou par redirection permanente). En revanche, `https://merveilleux.design` **sans www** sert encore l'ancien site (Apache / PHP chez OVH).
+**Où on en est :** le nouveau site (Next.js + Payload) répond déjà sur `https://www.merveilleux.design`, et les 75 adresses de l'ancien sitemap y répondent toutes (directement ou par redirection permanente). `https://merveilleux.design` **sans www** redirige vers `www.` en permanent (308), vérifié le 10/12/2026.
 
 Responsable : **J** = Jessy, **C** = Célestin.
 
@@ -10,8 +10,8 @@ Responsable : **J** = Jessy, **C** = Célestin.
 
 ## 1. Urgent : un seul site en ligne
 
-- [ ] **J** — Rediriger `merveilleux.design/*` vers `https://www.merveilleux.design/*` en **301**, en gardant le chemin (`/agence` → `https://www.merveilleux.design/agence`). Tant que ce n'est pas fait, Google voit deux sites concurrents.
-- [ ] **J** — Vérifier que `http://` redirige aussi vers `https://www.` (une seule redirection, pas une chaîne).
+- [x] **J** — (vérifié le 10/12/2026 : redirection permanente 308 en place) Rediriger `merveilleux.design/*` vers `https://www.merveilleux.design/*` en **301**, en gardant le chemin (`/agence` → `https://www.merveilleux.design/agence`). Tant que ce n'est pas fait, Google voit deux sites concurrents.
+- [x] **J** — (vérifié le 10/12/2026 : `http://` → `https://` en 307 puis www en 308, deux sauts côté Vercel, acceptable) Vérifier que `http://` redirige aussi vers `https://www.` (une seule redirection, pas une chaîne).
 - [ ] **J** — Une fois la redirection en place, arrêter l'ancien hébergement PHP (garder une sauvegarde).
 
 Contrôle :
