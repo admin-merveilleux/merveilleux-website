@@ -2,6 +2,7 @@ import { buildConfig } from 'payload'
 import { postgresAdapter } from '@payloadcms/db-postgres'
 import { lexicalEditor } from '@payloadcms/richtext-lexical'
 import { seoPlugin } from '@payloadcms/plugin-seo'
+import { payloadMcp } from '@/plugins/mcp'
 import { sharpTransformer } from '@payloadcms/transformer-sharp'
 import path from 'path'
 import { fileURLToPath } from 'url'
@@ -137,6 +138,7 @@ export default buildConfig({
         return `${baseUrl}/${doc?.slug || ''}`
       },
     }),
+    payloadMcp,
   ],
 
   // Internationalization — FR primary, EN secondary

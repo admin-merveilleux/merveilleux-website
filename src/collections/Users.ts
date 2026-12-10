@@ -14,6 +14,8 @@ export const Users: CollectionConfig = {
   },
   auth: {
     useSessions: false,
+    // Clé API par utilisateur (utilisée par le serveur MCP /api/mcp)
+    useAPIKey: true,
   },
   access: {
     admin: authenticated,
