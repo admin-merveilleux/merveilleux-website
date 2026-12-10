@@ -292,6 +292,8 @@
     },
     "email": "hello@merveilleux.design",
     "telephone": "+33695426341",
+    "slogan": "Wonderfully simple software",
+    "knowsAbout": ["Custom software design and development", "Business software", "Web applications", "B2B SaaS", "Product design", "UX design", "UI design", "UX audit", "UX redesign", "Design systems", "SaaS onboarding", "Replacing spreadsheets with custom software", "Software hosting and maintenance"],
     "founder": [
       {
         "@type": "Person",

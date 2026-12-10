@@ -3,7 +3,7 @@
   "meta.description": "A UX audit of one journey in your SaaS, using Nielsen’s 10 heuristics. You get recommendations you can use right away, ranked by priority. From €990 excl. VAT. UX studio in Lyon and Paris.",
   "top.div@aria-label": "Breadcrumb",
   "top.div": "<a href=\"/\">Home</a> / <a href=\"/ameliorer-un-produit\">Improve a product</a> / <span>UX audit</span>",
-  "s1.span": "Improve a product · UX audit",
+  "s1.span": "SaaS UX audit · Nielsen heuristics",
   "s1.h1": "A UX audit of your SaaS, <span class=\"serif\">to know what to fix first.</span>",
   "s1.p": "A UX audit checks whether your product is easy to use. We pick one journey with you, like sign-up, the first project or the demo. Then we review it against Nielsen’s 10 heuristics, the core principles of usability. You get recommendations you can use right away, ranked by priority.",
   "s1.a_t": "Book my 30 minutes",

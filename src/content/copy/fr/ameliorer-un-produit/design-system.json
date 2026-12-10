@@ -3,7 +3,7 @@
   "meta.description": "Un Design System pour que vos développeurs, et leurs outils d’IA, livrent plus vite des écrans cohérents. Conçu avec votre équipe, prêt à intégrer. La plupart entre 2 500 et 8 000 € HT.",
   "top.div@aria-label": "Fil d’Ariane",
   "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/ameliorer-un-produit\">Améliorer un produit</a> / <span>Design System</span>",
-  "s1.span": "Améliorer un produit · Design System",
+  "s1.span": "Design System SaaS · Composants & tokens",
   "s1.h1": "Un Design System pour que votre produit <span class=\"serif\">reste simple en grandissant.</span>",
   "s1.p": "Sans base commune, chaque nouvelle fonctionnalité ajoute ses propres boutons, couleurs et règles. Un Design System, c’est la bibliothèque des éléments d’interface de votre produit, avec leurs règles d’usage. On le crée pour que vos développeurs, et les outils d’IA qu’ils utilisent, livrent plus vite des écrans cohérents.",
   "s1.a_t": "Réserver mes 30 minutes",

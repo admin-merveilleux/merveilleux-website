@@ -3,7 +3,7 @@
   "meta.description": "Audit UX d’un parcours de votre SaaS avec les 10 heuristiques de Nielsen. Vous recevez des recommandations directement utilisables, classées par priorité. Dès 990 € HT. Studio UX à Lyon et Paris.",
   "top.div@aria-label": "Fil d’Ariane",
   "top.div": "<a href=\"/\">Accueil</a> / <a href=\"/ameliorer-un-produit\">Améliorer un produit</a> / <span>Audit UX</span>",
-  "s1.span": "Améliorer un produit · Audit UX",
+  "s1.span": "Audit UX SaaS · Heuristiques de Nielsen",
   "s1.h1": "Un audit UX de votre SaaS, <span class=\"serif\">pour savoir quoi corriger en premier.</span>",
   "s1.p": "Un audit UX vérifie si votre produit est simple à utiliser. On choisit avec vous un parcours, comme l’inscription, le premier projet ou la démo. Puis on l’analyse avec les 10 heuristiques de Nielsen, les grands principes de l’ergonomie. Vous recevez des recommandations directement utilisables, classées par priorité.",
   "s1.a_t": "Réserver mes 30 minutes",
