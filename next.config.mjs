@@ -12,6 +12,8 @@ const OLD_SITE = {
   '/services/maquettes': '/ameliorer-un-produit/demo-commerciale',
   '/services/gamification': '/ameliorer-un-produit/onboarding',
   '/services/partenaires': '/tarifs',
+  '/services/product-builder': '/creer-un-logiciel',
+  '/outils/diagnostic-produit': '/ameliorer-un-produit/audit-ux',
   '/portfolio': '/realisations',
   '/outils': '/outils/e-book-gestion-couleurs-saas',
   '/outils/consultation': '/contact',
@@ -29,6 +31,8 @@ const OLD_SITE_EN = {
   '/en/services/partners': '/en/pricing',
   '/en/tools': '/en/resources/saas-color-ebook',
   '/en/tools/consultation/:path*': '/en/contact',
+  '/en/services/product-builder': '/en/build-software',
+  '/en/tools/product-diagnostic': '/en/improve-a-product/ux-audit',
 }
 function oldSiteRedirects() {
   return [
