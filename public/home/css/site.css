@@ -1,4 +1,6 @@
 /* ---------- Navigation ---------- */
+/* Le conteneur React ne doit pas borner le menu : sans cela, « sticky » s’arrête à la hauteur du conteneur (82 px) et le menu disparaît au défilement. */
+.site-nav-slot { display: contents; }
 .nav-wrap { position: sticky; top: 16px; z-index: var(--z-nav); padding-top: var(--sp-16); }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-24); padding: var(--sp-10) var(--sp-10) var(--sp-10) var(--sp-28); border-radius: var(--r-full); }
 .nav .logo img { height: 22px; width: auto; }
