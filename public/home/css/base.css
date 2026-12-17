@@ -21,7 +21,7 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.035em; line-height: 1.05; }
 .lead { font-size: var(--fs-lead); font-weight: 300; color: var(--text-2); line-height: 1.55; }
 .small { font-size: var(--fs-14); color: var(--text-2); }
 .muted { color: var(--text-3); }
-.serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -.01em; color: var(--text-highlight); font-size: 1.12em; line-height: .9; }
+.serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -.01em; color: var(--text-highlight); font-size: 1.1em; line-height: .9; }
 .eyebrow { font-size: var(--fs-11); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-highlight); }
 
 /* Grain */

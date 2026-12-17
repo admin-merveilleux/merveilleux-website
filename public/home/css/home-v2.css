@@ -34,7 +34,7 @@
 
 .stage { position: relative; margin: var(--sp-72) 0 var(--sp-64); }
 .v2-title { font-size: var(--fs-display); font-weight: 600; letter-spacing: -.05em; line-height: .96; }
-.v2-title .serif { font-size: 1.1em; line-height: .8; letter-spacing: -.02em; padding-right: .04em; }
+.v2-title .serif { line-height: .8; letter-spacing: -.02em; padding-right: .04em; }
 
 /* Cadre de sélection façon Figma */
 .frame { position: relative; display: inline-block; padding: var(--sp-20) var(--sp-36) 26px; border: 1px solid var(--highlight); }
@@ -314,7 +314,6 @@
 .call-copy { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-24); padding: var(--sp-72) var(--sp-64); }
 .call-copy .v2-num { margin-bottom: 0; }
 .call-title { font-size: var(--fs-display); font-weight: 600; letter-spacing: -.055em; word-spacing: .1em; line-height: .9; }
-.call-title .serif { font-size: 1.05em; }
 .call-copy .lead { max-width: 28em; }
 .call-actions { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-24); margin-top: var(--sp-12); }
 .call-host { display: flex; align-items: center; gap: var(--sp-14); }
