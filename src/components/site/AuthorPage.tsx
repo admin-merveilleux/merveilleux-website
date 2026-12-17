@@ -73,9 +73,24 @@ export async function AuthorPage({ locale, segment, slug }: { locale: string; se
         collection: 'articles',
         locale: r.locale,
         where: { author: { equals: author.id } },
-        depth: 2,
+        depth: 1,
         limit: 200,
         sort: '-publishDate',
+        select: {
+          title: true,
+          slug: true,
+          intro: true,
+          mainImage: true,
+          categories: true,
+          author: true,
+          publishDate: true,
+          readingTime: true,
+        },
+        populate: {
+          media: { url: true, filename: true, alt: true },
+          categories: { name: true },
+          authors: { name: true },
+        },
       })
     : { docs: [] as any[] }
 

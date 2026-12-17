@@ -7,7 +7,8 @@ import { SITE_URL } from '@/i18n/markets'
 import { ogImageUrl, shareMetadata } from '@/i18n/copy'
 import { ArticleCard } from '@/components/site/ArticleCard'
 
-export const revalidate = 60 // Revalidate every minute
+// Cache 1 h : les hooks des collections (src/hooks/revalidateBlog.ts) rafraîchissent la page dès qu'on publie.
+export const revalidate = 3600
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
@@ -39,9 +40,25 @@ export default async function BlogListingPage({
   const { docs: articles } = await payload.find({
     collection: 'articles',
     locale: currentLocale,
-    depth: 2,
+    depth: 1,
     limit: 100,
     sort: '-publishDate',
+    // Les cartes n'affichent que ces champs : on ne lit pas le corps des articles.
+    select: {
+      title: true,
+      slug: true,
+      intro: true,
+      mainImage: true,
+      categories: true,
+      author: true,
+      publishDate: true,
+      readingTime: true,
+    },
+    populate: {
+      media: { url: true, filename: true, alt: true },
+      categories: { name: true },
+      authors: { name: true },
+    },
   })
 
   return (

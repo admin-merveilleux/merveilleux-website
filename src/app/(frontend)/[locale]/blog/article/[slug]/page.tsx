@@ -12,7 +12,7 @@ import { ogImageUrl, shareMetadata } from '@/i18n/copy'
 import { AUTHOR_AVATARS, AUTHOR_COLORS, authorName as displayName, authorRole as displayRole } from '@/lib/authors'
 import { authorPath, profileByName } from '@/lib/author-profiles'
 
-export const revalidate = 60
+export const revalidate = 3600
 
 const customConverters: JSXConvertersFunction = ({ defaultConverters }) => ({
   ...defaultConverters,

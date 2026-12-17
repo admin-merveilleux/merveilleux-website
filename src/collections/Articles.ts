@@ -2,6 +2,7 @@ import type { CollectionConfig } from 'payload'
 import { anyone } from '@/access/anyone'
 import { authenticated } from '@/access/authenticated'
 import { authenticatedOrPublished } from '@/access/authenticatedOrPublished'
+import { revalidateAfterArticleChange, revalidateAfterArticleDelete } from '@/hooks/revalidateBlog'
 import {
   BlocksFeature,
   FixedToolbarFeature,
@@ -30,6 +31,10 @@ export const Articles: CollectionConfig = {
   },
   versions: {
     drafts: true,
+  },
+  hooks: {
+    afterChange: [revalidateAfterArticleChange],
+    afterDelete: [revalidateAfterArticleDelete],
   },
   fields: [
     {

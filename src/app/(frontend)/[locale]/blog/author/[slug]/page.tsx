@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { AuthorPage, authorMetadata, authorStaticParams } from '@/components/site/AuthorPage'
 
-export const revalidate = 60
+export const revalidate = 3600
 
 type Params = { params: Promise<{ locale: string; slug: string }> }
 

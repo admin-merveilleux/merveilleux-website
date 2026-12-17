@@ -1,6 +1,7 @@
 import type { CollectionConfig } from 'payload'
 import { anyone } from '@/access/anyone'
 import { authenticated } from '@/access/authenticated'
+import { revalidateAfterRelatedChange } from '@/hooks/revalidateBlog'
 
 export const Categories: CollectionConfig = {
   slug: 'categories',
@@ -17,6 +18,9 @@ export const Categories: CollectionConfig = {
     create: authenticated,
     update: authenticated,
     delete: authenticated,
+  },
+  hooks: {
+    afterChange: [revalidateAfterRelatedChange],
   },
   fields: [
     {
