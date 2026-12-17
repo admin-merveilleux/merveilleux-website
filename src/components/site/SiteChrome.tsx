@@ -7,7 +7,8 @@ type ChromeProps = { market?: MarketId; page?: string }
 export function SiteNav({ market = defaultMarket, page = 'home' }: ChromeProps) {
   return (
     <>
-      <div className="site-nav-slot" dangerouslySetInnerHTML={{ __html: renderTemplate('_nav', market, page) }} />
+      {/* nav.js ajuste le sélecteur de langue avant l'hydratation : écart voulu entre serveur et client. */}
+      <div className="site-nav-slot" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: renderTemplate('_nav', market, page) }} />
       <Script src="/home/js/nav.js" strategy="afterInteractive" />
     </>
   )
