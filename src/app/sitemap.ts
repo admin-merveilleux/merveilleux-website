@@ -6,7 +6,8 @@ import { routes } from '@/i18n/routes.mjs'
 import { markets, SITE_URL, internationalMarket, type MarketId } from '@/i18n/markets'
 import { hasPage, loadCopy, pageUrl } from '@/i18n/copy'
 
-export const revalidate = 3600
+// Lu à la demande : la base n'est pas joignable à la construction.
+export const dynamic = 'force-dynamic'
 
 const ids = Object.keys(routes)
 const marketIds = Object.keys(markets) as MarketId[]

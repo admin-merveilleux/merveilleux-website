@@ -10,6 +10,11 @@ import { ArticleCard } from '@/components/site/ArticleCard'
 // Cache 1 h : les hooks des collections (src/hooks/revalidateBlog.ts) rafraîchissent la page dès qu'on publie.
 export const revalidate = 3600
 
+// Rien à la construction (la base n'y est pas joignable) : page créée à la première visite, puis mise en cache.
+export function generateStaticParams() {
+  return []
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
   const en = locale === 'en'

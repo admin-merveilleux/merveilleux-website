@@ -9,7 +9,8 @@ import { SITE_URL, type MarketId } from '@/i18n/markets'
  * Tout vient de la copy du site (titres et descriptions des pages) et des articles publiés :
  * rien à mettre à jour à la main quand une page change.
  */
-export const revalidate = 3600
+// Lu à la demande : la base n'est pas joignable à la construction.
+export const dynamic = 'force-dynamic'
 
 const clean = (t: unknown) => String(t ?? '').split(' | ')[0].trim()
 

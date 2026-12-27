@@ -11,10 +11,6 @@ export const metadata = {
   description: 'Studio produit à Lyon et Paris : création, amélioration et maintenance de logiciels sur mesure.',
 }
 
-export function generateStaticParams() {
-  return [{ locale: 'fr' }, { locale: 'en' }]
-}
-
 // Le sélecteur de langue du menu suit les balises hreflang de la page (ex. l'article dans l'autre langue).
 // Recalculé à chaque changement de page sans rechargement (navigation Next) et juste avant le clic.
 // Sans version dans l'autre langue : le blog de cette langue. Pour la langue affichée : la page elle-même.
