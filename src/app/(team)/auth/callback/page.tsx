@@ -6,7 +6,9 @@ import { authClient, ALLOWED_DOMAIN } from '@/lib/auth-client'
 
 function AuthCallbackContent() {
   const searchParams = useSearchParams()
-  const redirectUrl = searchParams.get('redirect') || '/admin'
+  // Uniquement un chemin de ce site : jamais de redirection vers une adresse externe.
+  const requested = searchParams.get('redirect') || ''
+  const redirectUrl = /^\/(?![\/\\])[\w\-\/]*$/.test(requested) ? requested : '/admin'
 
   const [status, setStatus] = useState<'checking' | 'forbidden' | 'error'>('checking')
   const [userEmail, setUserEmail] = useState<string | null>(null)
@@ -61,13 +63,7 @@ function AuthCallbackContent() {
 
       // ─── 2. SYNCHRONISATION DIRECTE AVEC PAYLOAD CMS ───────────
       try {
-        const res = await fetch('/api/auth/sync-payload', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify({ email: normalizedEmail }),
-        })
+        const res = await fetch('/api/auth/sync-payload', { method: 'POST' })
 
         if (!res.ok) {
           const errData = await res.json().catch(() => ({}))

@@ -5,41 +5,21 @@ import { getPayload, jwtSign, generatePayloadCookie } from 'payload'
 import config from '@payload-config'
 import { auth } from '@/lib/auth'
 
-export async function POST(req: Request) {
+export async function POST() {
   try {
-    let email: string | undefined
-    let name: string | undefined
+    // L'identité vient uniquement de la session vérifiée par Neon Auth, jamais de la requête.
+    // L'adresse doit être vérifiée : l'inscription par mot de passe ne prouve pas qu'on la possède.
+    const { data: session } = await auth.getSession()
+    const sessionUser = session?.user
 
-    // 1. Tenter d'obtenir la session serveur via Neon Auth
-    try {
-      const { data: session } = await auth.getSession()
-      if (session?.user?.email) {
-        email = session.user.email
-        name = session.user.name || undefined
-      }
-    } catch (e) {
-      console.warn('getSession() serveur non disponible, vérification du body...', e)
-    }
-
-    // 2. Si non présent dans la session serveur, lire le body
-    if (!email) {
-      try {
-        const body = await req.json()
-        if (body?.email && typeof body.email === 'string') {
-          email = body.email
-        }
-      } catch {
-        // Body vide ou non JSON
-      }
-    }
-
-    if (!email) {
+    if (!sessionUser?.email || sessionUser.emailVerified !== true) {
       return NextResponse.json({ error: 'Non authentifié' }, { status: 401 })
     }
 
-    const normalizedEmail = email.toLowerCase().trim()
+    const name = sessionUser.name || undefined
+    const normalizedEmail = sessionUser.email.toLowerCase().trim()
 
-    // 3. Restriction stricte au domaine de l'entreprise
+    // Restriction stricte au domaine de l'entreprise
     if (!normalizedEmail.endsWith('@merveilleux.design')) {
       return NextResponse.json(
         { error: 'Accès refusé : domaine non autorisé (@merveilleux.design requis)' },
@@ -111,7 +91,6 @@ export async function POST(req: Request) {
     const response = NextResponse.json({
       success: true,
       email: user.email,
-      token,
       user: {
         id: user.id,
         email: user.email,
