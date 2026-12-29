@@ -1,38 +1,25 @@
 'use client'
 
 import React, { useEffect, useState } from 'react'
-import { authClient, signInWithGoogle } from '@/lib/auth-client'
+
+const ERRORS: Record<string, string> = {
+  forbidden: 'Accès réservé aux comptes Google @merveilleux.design.',
+  failed: 'La connexion Google n’a pas abouti. Veuillez recliquer.',
+  config: 'La connexion Google n’est pas encore configurée.',
+}
 
 export const BeforeLogin: React.FC = () => {
   const [loading, setLoading] = useState(false)
-  const [statusMessage, setStatusMessage] = useState<string | null>(null)
   const [errorMessage, setErrorMessage] = useState<string | null>(null)
 
-  // Pré-réveil automatique et transparent du backend Neon dès l'affichage de la page de login
   useEffect(() => {
-    authClient.getSession().catch(() => {})
+    const error = new URLSearchParams(window.location.search).get('error')
+    if (error) setErrorMessage(ERRORS[error] ?? ERRORS.failed)
   }, [])
 
-  const handleGoogleClick = async () => {
-    try {
-      setErrorMessage(null)
-      setLoading(true)
-      setStatusMessage('Connexion à Google en cours...')
-      await signInWithGoogle('/admin')
-    } catch (err: any) {
-      console.warn('Erreur connexion Google:', err)
-      setLoading(false)
-      setStatusMessage(null)
-
-      const errStr = String(err?.message || err || '')
-      if (errStr.includes('502') || err?.status === 502) {
-        setErrorMessage(
-          'La base de données était en veille et vient d’être réveillée. Veuillez recliquer pour vous connecter.'
-        )
-      } else {
-        setErrorMessage('Impossible d’initialiser la connexion Google. Veuillez recliquer ou utiliser vos identifiants.')
-      }
-    }
+  const handleGoogleClick = () => {
+    setLoading(true)
+    window.location.assign('/api/auth/google?redirect=/admin')
   }
 
   return (
@@ -107,7 +94,7 @@ export const BeforeLogin: React.FC = () => {
           />
         </svg>
         <span>
-          {statusMessage || 'Continuer avec Google'}
+          {loading ? 'Redirection vers Google...' : 'Continuer avec Google'}
         </span>
       </button>
 

@@ -1,7 +1,7 @@
 'use client'
 
 import React, { useState } from 'react'
-import { signInWithGoogle, ALLOWED_DOMAIN } from '@/lib/auth-client'
+import { ALLOWED_DOMAIN } from '@/lib/google-auth'
 
 export function GoogleLoginButton({
   redirectTo = '/admin',
@@ -12,14 +12,9 @@ export function GoogleLoginButton({
 }) {
   const [isLoading, setIsLoading] = useState(false)
 
-  const handleLogin = async () => {
-    try {
-      setIsLoading(true)
-      await signInWithGoogle(redirectTo)
-    } catch (error) {
-      console.error('Erreur lancement connexion Google:', error)
-      setIsLoading(false)
-    }
+  const handleLogin = () => {
+    setIsLoading(true)
+    window.location.assign(`/api/auth/google?redirect=${encodeURIComponent(redirectTo)}`)
   }
 
   return (
