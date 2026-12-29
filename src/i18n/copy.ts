@@ -58,8 +58,8 @@ export const hasPage = (id: string, market: MarketId) =>
 const plain = (s: string) => s.replace(/<[^>]+>/g, '').replace(/ /g, ' ').trim()
 
 /** Applique l'adaptation du marché à toutes les chaînes, y compris dans les données structurées (JSON-LD). */
-function localizeDeep(v: unknown, market: MarketId, page: string, swaps: Map<string, string>): unknown {
-  if (typeof v === 'string') return swaps.get(plain(v)) ?? localizeText(v, market, page)
+function localizeDeep(v: unknown, market: MarketId, page: string, swaps: Map<string, string>, key?: string): unknown {
+  if (typeof v === 'string') return swaps.get(plain(v)) ?? localizeText(v, market, page, key)
   if (Array.isArray(v)) return v.map((x) => localizeDeep(x, market, page, swaps))
   if (v && typeof v === 'object') {
     return Object.fromEntries(
@@ -85,13 +85,13 @@ export function loadCopy(id: string, market: MarketId): Copy {
   // Les textes réécrits (marchés lointains, marché) remplacent aussi leur double dans le JSON-LD (questions de FAQ).
   const swaps = new Map<string, string>()
   for (const [k, v] of Object.entries(remote)) {
-    if (typeof v === 'string' && typeof orig[k] === 'string') swaps.set(plain(orig[k] as string), plain(localizeText(v, market, id)))
+    if (typeof v === 'string' && typeof orig[k] === 'string') swaps.set(plain(orig[k] as string), plain(localizeText(v, market, id, k)))
   }
   for (const [k, v] of Object.entries(local)) {
     if (typeof v === 'string' && typeof orig[k] === 'string') swaps.set(plain(orig[k] as string), plain(v))
   }
   const out: Copy = {}
-  for (const [k, v] of Object.entries(base)) out[k] = k in local ? local[k] : localizeDeep(v, market, id, swaps)
+  for (const [k, v] of Object.entries(base)) out[k] = k in local ? local[k] : localizeDeep(v, market, id, swaps, k)
   return out
 }
 

@@ -140,6 +140,15 @@
       accept: 'Accepter',
       label: 'Cookies et mesure d’audience',
     },
+    // Québec : témoins (OQLF) plutôt que cookies.
+    'fr-ca': {
+      title: 'Témoins',
+      body: 'Avec votre accord, on mesure les clics, on retient la rubrique qui vous intéresse et on revoit parfois des visites pour améliorer le site. Sinon, on compte seulement les visites, sans témoin.',
+      more: 'En savoir plus',
+      deny: 'Refuser',
+      accept: 'Accepter',
+      label: 'Témoins et mesure d’audience',
+    },
     en: {
       title: 'Cookies',
       body: 'With your consent, we measure clicks, remember the section you care about and sometimes replay visits to improve the site. Otherwise, we only count visits, without cookies.',
@@ -159,7 +168,7 @@
   const open = () => {
     // Le blog garde lang="fr" sur ses pages anglaises : l'adresse (/en/…) fait foi.
     const en = /^\/en(-[a-z]+)?(\/|$)/i.test(location.pathname) || (document.documentElement.lang || '').toLowerCase().startsWith('en');
-    const t = TEXT[en ? 'en' : 'fr'];
+    const t = TEXT[en ? 'en' : /^\/fr-ca(\/|$)/i.test(location.pathname) ? 'fr-ca' : 'fr'];
     if (!banner) {
       const privacy = document.querySelector('a[href*="confidentialite"], a[href*="privacy"]');
       banner = document.createElement('div');

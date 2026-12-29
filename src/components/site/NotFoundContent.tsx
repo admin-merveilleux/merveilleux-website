@@ -5,7 +5,7 @@ import React from 'react'
  * (/en, /en-us, /en-ca → anglais), avant l'affichage, par le petit script en tête.
  * Version provisoire : à peaufiner (illustration, ton, liens).
  */
-const pick = `(function(){var en=/^\\/en(-[a-z]{2})?(\\/|$)/.test(location.pathname);document.documentElement.lang=en?'en':'fr';document.documentElement.dataset.nf=en?'en':'fr';var m=location.pathname.match(/^\\/(fr-be|fr-ch|fr-ca|en-us|en-ca)(\\/|$)/);if(m){var P='/'+m[1];document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.nf-'+(en?'en':'fr')+' a[data-p]').forEach(function(a){var h=a.getAttribute('href');a.setAttribute('href',en?h.replace(/^\\/en/,P):(h==='/'?P:P+h))})})}if(en){var T='Page not found | merveilleUX',t=function(){if(document.title!==T)document.title=T};t();new MutationObserver(t).observe(document.head,{subtree:true,childList:true,characterData:true});}})();`
+const pick = `(function(){var en=/^\\/en(-[a-z]{2})?(\\/|$)/.test(location.pathname);document.documentElement.lang=en?'en':'fr';document.documentElement.dataset.nf=en?'en':'fr';var m=location.pathname.match(/^\\/(fr-be|fr-ch|fr-ca|en-us|en-ca)(\\/|$)/);if(m){var P='/'+m[1];document.addEventListener('DOMContentLoaded',function(){if(m[1]==='fr-ca')document.querySelectorAll('.nf-fr a[data-ca]').forEach(function(a){a.textContent=a.getAttribute('data-ca')});document.querySelectorAll('.nf-'+(en?'en':'fr')+' a[data-p]').forEach(function(a){var h=a.getAttribute('href');a.setAttribute('href',en?h.replace(/^\\/en/,P):(h==='/'?P:P+h))})})}if(en){var T='Page not found | merveilleUX',t=function(){if(document.title!==T)document.title=T};t();new MutationObserver(t).observe(document.head,{subtree:true,childList:true,characterData:true});}})();`
 
 const css = `
 .nf{min-height:100vh;display:grid;place-items:center;padding:48px 24px;text-align:center}
@@ -52,7 +52,7 @@ function Block({ lang }: { lang: 'fr' | 'en' }) {
         <a data-p href={fr ? '/ameliorer-un-produit' : '/en/improve-a-product'}>{fr ? 'Améliorer un produit' : 'Improve a product'}</a>
         <a data-p href={fr ? '/realisations' : '/en/work'}>{fr ? 'Réalisations' : 'Work'}</a>
         <a data-p href={fr ? '/tarifs' : '/en/pricing'}>{fr ? 'Tarifs' : 'Pricing'}</a>
-        <a href={fr ? '/fr/blog' : '/en/blog'}>Blog</a>
+        <a href={fr ? '/fr/blog' : '/en/blog'} data-ca={fr ? 'Blogue' : undefined}>Blog</a>
       </nav>
     </div>
   )
