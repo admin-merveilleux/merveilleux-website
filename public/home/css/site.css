@@ -148,5 +148,9 @@ section { position: relative; }
 .footer-cookies { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 .footer-cookies:hover { color: var(--text); }
 @media (max-width: 520px) {
-  .cookie-banner { left: var(--sp-12); right: var(--sp-12); bottom: var(--sp-12); width: auto; padding: var(--sp-16); }
+  /* Version compacte : le bandeau ne doit pas cacher le bouton principal. Le titre reste lu par les lecteurs d'écran. */
+  .cookie-banner { left: var(--sp-12); right: var(--sp-12); bottom: var(--sp-12); width: auto; padding: var(--sp-12); gap: var(--sp-8); }
+  .cookie-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cookie-text { font-size: var(--fs-12); line-height: 1.4; }
+  .cookie-actions { margin-top: 0; }
 }

@@ -392,10 +392,6 @@ export default async function ArticleDetailPage({
         <Link href={`/${currentLocale}/blog`} className="btn btn--glass btn--sm btn-back">
           <svg className="i"><use href="#i-arrow-left" /></svg>{currentLocale === 'en' ? 'Back to all articles' : 'Retour à tous les articles'}
         </Link>
-
-        <Link href="/admin/collections/articles" className="btn-admin small">
-          Éditer dans Payload <svg className="i"><use href="#i-arrow-up-right" /></svg>
-        </Link>
       </div>
     </article>
   )

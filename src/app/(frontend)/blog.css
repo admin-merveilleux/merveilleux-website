@@ -79,9 +79,6 @@
 
 .article-back-nav { margin-top: var(--sp-56); padding-top: var(--sp-32); border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: var(--sp-16); flex-wrap: wrap; }
 .btn-back .i { width: 16px; height: 16px; }
-.btn-admin { display: inline-flex; align-items: center; gap: var(--sp-6); color: var(--text-3); }
-.btn-admin:hover { color: var(--text); }
-.btn-admin .i { width: 14px; height: 14px; }
 
 /* Contenu migré : des suites d'espaces insécables empêchent le retour à la ligne et élargissent la page sur mobile */
 .rich-text-content, .article-h1, .article-chapeau, .article-cta-text, .card-title, .card-intro { overflow-wrap: anywhere; }

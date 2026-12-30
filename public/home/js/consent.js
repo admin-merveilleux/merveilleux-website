@@ -207,8 +207,23 @@
     document.body.classList.add('mx-consent-open');
   };
 
+  /* Sur mobile, le bandeau attend le premier défilement : à l'arrivée, il cacherait le bouton principal.
+     Rien de plus n'est mesuré en attendant (sans accord, seules les visites sont comptées). */
+  const SCROLL_MIN = 200;
+  const openWhenReady = () => {
+    const room = document.documentElement.scrollHeight - innerHeight;
+    if (!matchMedia('(max-width: 520px)').matches || room <= SCROLL_MIN || scrollY >= SCROLL_MIN) { open(); return; }
+    document.body.classList.add('mx-consent-open'); // le bandeau de pays attend aussi
+    const onScroll = () => {
+      if (scrollY < SCROLL_MIN) return;
+      removeEventListener('scroll', onScroll);
+      if (!state()) open();
+    };
+    addEventListener('scroll', onScroll, { passive: true });
+  };
+
   const start = () => {
-    if (!state()) open();
+    if (!state()) openWhenReady();
     document.addEventListener('click', (e) => {
       if (e.target.closest('[data-mx-cookies]')) { e.preventDefault(); open(); banner.querySelector('.cookie-btn--accept').focus(); }
       // Opposition à la mesure d'audience (lien de la politique de confidentialité).
