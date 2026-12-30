@@ -126,7 +126,7 @@ function languageItems(page: string, market: MarketId) {
     .join('')
 }
 
-/** Sélecteur de pays (footer) : chaque pays mène à la même page, dans la langue du visiteur si possible. */
+/** Sélecteur de pays (footer) : chaque pays mène à la même page, dans la langue du visiteur si le pays l'a. */
 function countryItems(page: string, market: MarketId, copy: Copy) {
   const { lang, country } = markets[market]
   return (Object.keys(countries) as CountryId[])

@@ -33,14 +33,15 @@ export const markets = {
 /**
  * Pays du sélecteur du footer, dans l'ordre d'affichage : le menu s'ouvre au-dessus du bouton,
  * donc les pays les plus importants sont en bas, au plus près du curseur.
- * Pour chaque langue, le marché vers lequel mène le pays (on garde la langue du visiteur quand elle existe).
+ * Pour chaque langue, le marché vers lequel mène le pays. Le pays choisi l'emporte : on garde la langue
+ * du visiteur si le pays l'a (Canada), sinon on passe dans la langue du pays (France depuis l'anglais → français).
  */
 export const countries = {
-  BE: { fr: 'fr-BE', en: 'en' },
-  CH: { fr: 'fr-CH', en: 'en' },
+  BE: { fr: 'fr-BE', en: 'fr-BE' },
+  CH: { fr: 'fr-CH', en: 'fr-CH' },
   CA: { fr: 'fr-CA', en: 'en-CA' },
   US: { fr: 'en-US', en: 'en-US' },
-  FR: { fr: 'fr-FR', en: 'en' },
+  FR: { fr: 'fr-FR', en: 'fr-FR' },
   INT: { fr: 'en', en: 'en' },
 }
 
