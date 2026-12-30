@@ -68,31 +68,43 @@
   let chosen; try { chosen = localStorage.getItem(KEY); } catch {}
   if (chosen) return;
   const speaksFr = (navigator.languages || [navigator.language]).some((l) => /^fr\b/i.test(l || ''));
-  const pick = ({ country, region }) => {
+  // Pays déduit du fuseau horaire du navigateur : aucun appel au serveur, aucune adresse IP utilisée.
+  const US = /^(US\/.+|Pacific\/Honolulu|America\/(New_York|Detroit|Louisville|Indianapolis|Fort_Wayne|(Kentucky|Indiana|North_Dakota)\/.+|Chicago|Menominee|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Metlakatla|Yakutat|Nome|Adak))$/;
+  const CA = /^(Canada\/.+|America\/(Toronto|Montreal|Halifax|Glace_Bay|Moncton|Goose_Bay|St_Johns|Blanc-Sablon|Winnipeg|Regina|Swift_Current|Edmonton|Cambridge_Bay|Yellowknife|Inuvik|Vancouver|Dawson_Creek|Fort_Nelson|Creston|Whitehorse|Dawson|Iqaluit|Pangnirtung|Rankin_Inlet|Resolute|Coral_Harbour|Atikokan|Nipigon|Thunder_Bay|Rainy_River))$/;
+  const countryOf = (zone) => {
+    if (zone === 'Europe/Paris' || zone === 'Europe/Monaco') return 'FR';
+    if (zone === 'Europe/Brussels') return 'BE';
+    if (zone === 'Europe/Zurich') return 'CH';
+    if (US.test(zone)) return 'US';
+    if (CA.test(zone)) return 'CA';
+    // Fuseau absent ou neutre (UTC : robots, navigateurs qui masquent leur position) : on ne propose rien.
+    return /^[A-Z][A-Za-z]+\/.+/.test(zone) && !zone.startsWith('Etc/') ? 'INT' : '';
+  };
+  const pick = (country) => {
     switch (country) {
-      case 'FR': case 'MC': return speaksFr ? 'fr-FR' : 'en';
+      // Les textes disent « Vous êtes en France ? » ou « Are you outside France? » : on se tait quand ce serait faux.
+      case 'FR': return speaksFr ? 'fr-FR' : null;
       case 'BE': return speaksFr ? 'fr-BE' : 'en';
       case 'CH': return speaksFr ? 'fr-CH' : 'en';
-      case 'CA': return region === 'QC' || speaksFr ? 'fr-CA' : 'en-CA';
+      // Le Québec partage son fuseau avec l'Ontario : c'est la langue du navigateur qui tranche.
+      case 'CA': return speaksFr ? 'fr-CA' : 'en-CA';
       case 'US': return 'en-US';
-      case '': return null;
-      default: return speaksFr ? 'fr-FR' : 'en';
+      case 'INT': return speaksFr ? null : 'en';
+      default: return null;
     }
   };
-  const test = new URLSearchParams(location.search);
-  const qs = test.get('geo') ? `?country=${encodeURIComponent(test.get('geo'))}&region=${encodeURIComponent(test.get('region') || '')}` : '';
-  fetch('/geo' + qs).then((r) => r.json()).then((geo) => {
-    const target = pick(geo);
-    if (!target || target === current || !data[target]) return;
-    const d = data[target];
-    bar.lang = d.lang;
-    bar.querySelector('.geo-banner-text').textContent = d.text;
-    const cta = bar.querySelector('.geo-banner-cta');
-    cta.textContent = d.cta; cta.href = d.href; cta.hreflang = d.lang;
-    cta.addEventListener('click', () => remember(target));
-    const stay = bar.querySelector('.geo-banner-stay');
-    stay.textContent = d.stay;
-    stay.addEventListener('click', () => { remember(current); bar.hidden = true; });
-    bar.hidden = false;
-  }).catch(() => {});
+  // ?geo=BE (FR, CH, CA, US, INT) force le pays, pour tester le bandeau.
+  let zone = ''; try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch {}
+  const target = pick(new URLSearchParams(location.search).get('geo') || countryOf(zone));
+  if (!target || target === current || !data[target]) return;
+  const d = data[target];
+  bar.lang = d.lang;
+  bar.querySelector('.geo-banner-text').textContent = d.text;
+  const cta = bar.querySelector('.geo-banner-cta');
+  cta.textContent = d.cta; cta.href = d.href; cta.hreflang = d.lang;
+  cta.addEventListener('click', () => remember(target));
+  const stay = bar.querySelector('.geo-banner-stay');
+  stay.textContent = d.stay;
+  stay.addEventListener('click', () => { remember(current); bar.hidden = true; });
+  bar.hidden = false;
 })();

@@ -8,7 +8,6 @@ const PRIVATE = [
   '/l/', // routes internes des marchés (les vraies adresses sont /en/…, /fr-be/…)
   '/login',
   '/auth/',
-  '/geo', // détection du pays pour le bandeau de suggestion
   '/downloads/', // l'e-book PDF : on le donne contre une adresse e-mail
   '/*?mx-ignore', // drapeau « ne pas me compter » de l'équipe (aucun lien ne pointe dessus)
 ]
