@@ -126,14 +126,17 @@ function languageItems(page: string, market: MarketId) {
     .join('')
 }
 
-/** Sélecteur de pays (footer) : chaque pays mène à la même page, dans la langue du visiteur si le pays l'a. */
+/**
+ * Sélecteur de pays (footer) : chaque pays mène à la même page, dans la langue du visiteur si le pays l'a.
+ * La langue d'arrivée est écrite à côté du pays : « Canada (FR) », « Canada (EN) ».
+ */
 function countryItems(page: string, market: MarketId, copy: Copy) {
   const { lang, country } = markets[market]
   return (Object.keys(countries) as CountryId[])
     .map((c) => {
       const target = countries[c][lang as Lang]
       const current = c === country ? ' aria-current="true"' : ''
-      return `<li><a href="${sameOrHome(page, target)}" hreflang="${markets[target].hreflang}" data-market="${target}"${current}>${flags[c]}<span>${copy[`country.${c}`] ?? c}</span></a></li>`
+      return `<li><a href="${sameOrHome(page, target)}" hreflang="${markets[target].hreflang}" data-market="${target}"${current}>${flags[c]}<span>${copy[`country.${c}`] ?? c} <small>(${languages[markets[target].lang].label})</small></span></a></li>`
     })
     .join('')
 }
@@ -163,6 +166,8 @@ export function renderTemplate(name: string, market: MarketId, page: string = na
     '$country.items': () => countryItems(page, market, copy),
     '$geo.data': () => geoData(page),
     '$market': () => market,
+    // Renvoi ** vers la note sur le CII : absent là où la note est retirée.
+    '$cii.mark': () => (markets[market].cii ? '<sup>**</sup>' : ''),
     // Bandeau Crédit d'Impôt Innovation (templates/_cii.html) : seulement en France, en français.
     '$cii': () => (markets[market].cii && markets[market].lang === 'fr' ? renderTemplate('_cii', market, page) : ''),
   }

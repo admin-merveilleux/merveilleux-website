@@ -23,9 +23,10 @@
 export const markets = {
   'fr-FR': { lang: 'fr', country: 'FR', prefix: '', hreflang: 'fr-FR', pair: 'en', currency: 'EUR', tax: 'HT', cii: true, place: 'en France' },
   'fr-BE': { lang: 'fr', country: 'BE', prefix: '/fr-be', hreflang: 'fr-BE', pair: 'en', currency: 'EUR', tax: 'HTVA', cii: false, place: 'en Belgique' },
-  'fr-CH': { lang: 'fr', country: 'CH', prefix: '/fr-ch', hreflang: 'fr-CH', pair: 'en', currency: 'CHF', tax: 'HT', cii: false, place: 'en Suisse' },
+  'fr-CH': { lang: 'fr', country: 'CH', prefix: '/fr-ch', hreflang: 'fr-CH', pair: 'en-CH', currency: 'CHF', tax: 'HT', cii: false, place: 'en Suisse' },
   'fr-CA': { lang: 'fr', country: 'CA', prefix: '/fr-ca', hreflang: 'fr-CA', pair: 'en-CA', currency: 'CAD', tax: 'avant taxes', cii: false, place: 'au Canada', remote: true },
   en: { lang: 'en', country: 'INT', prefix: '/en', hreflang: 'en', pair: 'fr-FR', currency: 'EUR', tax: 'excl. VAT', cii: true, place: 'outside France', remote: true },
+  'en-CH': { lang: 'en', country: 'CH', prefix: '/en-ch', hreflang: 'en-CH', pair: 'fr-CH', currency: 'CHF', tax: 'excl. VAT', cii: false, place: 'in Switzerland', remote: true },
   'en-US': { lang: 'en', country: 'US', prefix: '/en-us', hreflang: 'en-US', pair: 'fr-FR', currency: 'USD', tax: '', cii: false, place: 'in the United States', remote: true },
   'en-CA': { lang: 'en', country: 'CA', prefix: '/en-ca', hreflang: 'en-CA', pair: 'fr-CA', currency: 'CAD', tax: 'before tax', cii: false, place: 'in Canada', remote: true },
 }
@@ -34,11 +35,11 @@ export const markets = {
  * Pays du sélecteur du footer, dans l'ordre d'affichage : le menu s'ouvre au-dessus du bouton,
  * donc les pays les plus importants sont en bas, au plus près du curseur.
  * Pour chaque langue, le marché vers lequel mène le pays. Le pays choisi l'emporte : on garde la langue
- * du visiteur si le pays l'a (Canada), sinon on passe dans la langue du pays (France depuis l'anglais → français).
+ * du visiteur si le pays l'a (Canada, Suisse), sinon on passe dans la langue du pays (France depuis l'anglais → français).
  */
 export const countries = {
   BE: { fr: 'fr-BE', en: 'fr-BE' },
-  CH: { fr: 'fr-CH', en: 'fr-CH' },
+  CH: { fr: 'fr-CH', en: 'en-CH' },
   CA: { fr: 'fr-CA', en: 'en-CA' },
   US: { fr: 'en-US', en: 'en-US' },
   FR: { fr: 'fr-FR', en: 'fr-FR' },

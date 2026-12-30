@@ -85,7 +85,7 @@
       // Les textes disent « Vous êtes en France ? » ou « Are you outside France? » : on se tait quand ce serait faux.
       case 'FR': return speaksFr ? 'fr-FR' : null;
       case 'BE': return speaksFr ? 'fr-BE' : 'en';
-      case 'CH': return speaksFr ? 'fr-CH' : 'en';
+      case 'CH': return speaksFr ? 'fr-CH' : 'en-CH';
       // Le Québec partage son fuseau avec l'Ontario : c'est la langue du navigateur qui tranche.
       case 'CA': return speaksFr ? 'fr-CA' : 'en-CA';
       case 'US': return 'en-US';

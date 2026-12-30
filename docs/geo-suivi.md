@@ -64,7 +64,7 @@ Elles reprennent ce que vendent les pages du site. Les numéros servent à compa
 | D2 | merveilleUX avis | Avis repris, sources citées |
 | D3 | Qui sont les fondateurs de merveilleUX ? | Célestin et Jessy, pages auteur citées |
 
-### E. Anglais (marchés /en, /en-us, /en-ca)
+### E. Anglais (marchés /en, /en-us, /en-ca, /en-ch)
 
 | # | Question | Page visée |
 |---|---|---|

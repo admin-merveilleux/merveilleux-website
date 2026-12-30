@@ -180,6 +180,7 @@ const WORDS: Partial<Record<MarketId, [RegExp, string][]>> = {
   'fr-CA': [...QUEBEC, ...QUEBEC_SAAS],
   // En anglais, les noms s'écrivent sans accents (Celestin Lebehot).
   en: NO_ACCENTS,
+  'en-CH': NO_ACCENTS,
   // Aux USA et au Canada anglophone, Célestin se fait appeler « Cel ». Le nom complet reste,
   // pour qu'on le retrouve sur Google et LinkedIn ; seul le prénom employé seul devient « Cel ».
   'en-US': [[/Célestin(?! Lebéhot)/g, 'Cel'], ...NO_ACCENTS, ...US_SPELLING],
@@ -199,6 +200,7 @@ const COMPANIES: Partial<Record<MarketId, Company>> = {
   'fr-CH': { names: ['Favre', 'Rochat', 'Perret', 'Pittet', 'Bovet', 'Rey'], forms: ['Sàrl', 'SA'] },
   'fr-CA': { names: ['Tremblay', 'Gagnon', 'Bouchard', 'Côté', 'Gauthier', 'Roy'], forms: ['inc.', 'ltée'] },
   en: { names: ['Smith', 'Taylor', 'Walker', 'Wright', 'Evans', 'Clarke'], forms: ['Ltd', 'Ltd'] },
+  'en-CH': { names: ['Keller', 'Meier', 'Weber', 'Huber', 'Frei', 'Graf'], forms: ['GmbH', 'AG'] },
   'en-US': { names: ['Miller', 'Johnson', 'Carter', 'Hayes', 'Brooks', 'Parker'], forms: ['LLC', 'Inc.'] },
   'en-CA': { names: ['Thompson', 'MacDonald', 'Campbell', 'Wilson', 'Stewart', 'Robinson'], forms: ['Inc.', 'Ltd.'] },
 }
@@ -231,6 +233,7 @@ const FIRST_NAMES: Partial<Record<MarketId, [string, string, string]>> = {
   'fr-CH': ['Yannick', 'Mélanie', 'Sandrine'],
   'fr-CA': ['Marc-André', 'Geneviève', 'Josée'],
   en: ['James', 'Emma', 'Sarah'],
+  'en-CH': ['Lukas', 'Laura', 'Sandra'],
   'en-US': ['Mike', 'Jessica', 'Ashley'],
   'en-CA': ['Ryan', 'Megan', 'Lauren'],
 }
