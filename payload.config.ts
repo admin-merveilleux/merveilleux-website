@@ -24,6 +24,8 @@ import { SiteSettings } from '@/globals/SiteSettings'
 import { Navigation } from '@/globals/Navigation'
 import { Footer } from '@/globals/Footer'
 
+import { migrations } from './src/migrations'
+
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
@@ -86,7 +88,11 @@ export default buildConfig({
         rejectUnauthorized: false,
       },
     },
+    // Structure de la base : jamais poussée automatiquement, uniquement par les migrations commitées.
     push: false,
+    migrationDir: path.resolve(dirname, 'src/migrations'),
+    // En production, les migrations manquantes sont appliquées au démarrage du site.
+    prodMigrations: migrations,
   }),
 
   upload: {
