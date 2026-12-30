@@ -63,7 +63,7 @@ function localizeDeep(v: unknown, market: MarketId, page: string, swaps: Map<str
   if (Array.isArray(v)) return v.map((x) => localizeDeep(x, market, page, swaps))
   if (v && typeof v === 'object') {
     return Object.fromEntries(
-      Object.entries(v).map(([k, x]) => [k, k.startsWith('@') || k === 'url' || k === 'sameAs' ? x : localizeDeep(x, market, page, swaps)]),
+      Object.entries(v).map(([k, x]) => [k, (k.startsWith('@') && k !== '@graph') || k === 'url' || k === 'sameAs' ? x : localizeDeep(x, market, page, swaps)]),
     )
   }
   return v

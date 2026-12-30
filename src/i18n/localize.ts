@@ -50,6 +50,8 @@ const sloppy: Record<Currency, { fr: (n: number) => string; en: (n: number) => s
 function localizePrices(s: string, market: MarketId) {
   const { lang, currency } = markets[market]
   if (currency === 'EUR') return s
+  // « 990&nbsp;€ » : l'espace insécable écrite en HTML compte comme une espace.
+  s = s.replace(/(\d)&nbsp;(?=[\d€])/g, `$1${NB}`)
   s = s.replace(/(?<![\d  ,.])(\d{4,})€/g, (_, n) => sloppy[currency][lang as 'fr' | 'en'](convert(Number(n), currency)))
   if (lang === 'fr') {
     // Premier nombre d'une fourchette (« 2 500 à 8 000 € ») : il n'a pas son propre symbole.
@@ -65,7 +67,8 @@ function localizeTax(s: string, market: MarketId) {
   if ((lang === 'fr' && tax === 'HT') || (lang === 'en' && tax === 'excl. VAT')) return s
   s = s.replace(from, tax)
   // Mention vide : on nettoie les espaces restants (« 1 700 $ / month », « to get started »).
-  return s.replace(/[  ]{2,}/g, ' ').replace(/(^|>)[  ]+/g, '$1')
+  return s.replace(/\s*\(\s*\)/g, '')
+    .replace(/[  ]{2,}/g, ' ').replace(/(^|>)[  ]+/g, '$1')
     // « <strong>$4,500 </strong> » : l'espace restante sort de la balise fermante.
     .replace(/[  ]+(<\/[a-z]+>)/g, '$1')
     .replace(/[  ]+([.,)])/g, '$1')
@@ -165,13 +168,21 @@ const QUEBEC_SAAS: [RegExp, string][] = [
 const SEO_KEEP = new Set(QUEBEC_SAAS)
 const SEO_KEYS = new Set(['meta.title', 'meta.description'])
 
+/** États-Unis : orthographe américaine (la copy anglaise est écrite à la britannique). */
+const US_SPELLING: [RegExp, string][] = [
+  [/\b([Cc])olour/g, '$1olor'],
+  [/\b([Ff])avour/g, '$1avor'],
+  [/\b([Oo])rganis(?=e|ing|ation)/g, '$1rganiz'],
+  [/\b([Rr])ecognis(?=e|ing)/g, '$1ecogniz'],
+]
+
 const WORDS: Partial<Record<MarketId, [RegExp, string][]>> = {
   'fr-CA': [...QUEBEC, ...QUEBEC_SAAS],
   // En anglais, les noms s'écrivent sans accents (Celestin Lebehot).
   en: NO_ACCENTS,
   // Aux USA et au Canada anglophone, Célestin se fait appeler « Cel ». Le nom complet reste,
   // pour qu'on le retrouve sur Google et LinkedIn ; seul le prénom employé seul devient « Cel ».
-  'en-US': [[/Célestin(?! Lebéhot)/g, 'Cel'], ...NO_ACCENTS],
+  'en-US': [[/Célestin(?! Lebéhot)/g, 'Cel'], ...NO_ACCENTS, ...US_SPELLING],
   'en-CA': [[/Célestin(?! Lebéhot)/g, 'Cel'], ...NO_ACCENTS],
 }
 
